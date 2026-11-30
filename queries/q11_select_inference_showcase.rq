@@ -1,0 +1,20 @@
+# title: Reasoning showcase: which defined classes were populated by the reasoner (CQ6)
+# type: SELECT
+# features: VALUES, aggregates COUNT and SAMPLE, COALESCE, nested OPTIONAL, language FILTER, GROUP BY, ORDER BY
+# description: None of these memberships is asserted in the data. Each one is derived by OWL reasoning from the axioms in
+#              the ontology (defined classes, datatype facets, hasValue restrictions, property chains). One row per
+#              inferred class with the number of members and one example member.
+SELECT ?inferredClass (COUNT(DISTINCT ?member) AS ?members) (SAMPLE(?exampleLabel) AS ?example)
+WHERE {
+  VALUES ?inferredClass {
+    nc:FlaggedArticle nc:ContestedArticle nc:ContestedClaim nc:DisputedClaim nc:SupportedClaim
+    nc:FactCheckedArticle nc:LowTrustSource nc:HighTrustSource nc:LowTrustArticle nc:TrustedSourceArticle nc:EgyptianSource
+  }
+  ?member a ?inferredClass .
+  OPTIONAL { ?member nc:headline ?headline }
+  OPTIONAL { ?member nc:claimText ?claimText }
+  OPTIONAL { ?member rdfs:label ?label . FILTER (lang(?label) = "en") }
+  BIND (COALESCE(?headline, ?claimText, ?label, STR(?member)) AS ?exampleLabel)
+}
+GROUP BY ?inferredClass
+ORDER BY DESC(?members) ?inferredClass

@@ -1,0 +1,221 @@
+{
+  "_about": "Evaluation set for NewsCred vs. a baseline LLM. 'gold' lists strings an answer must contain (case-insensitive); 'match' is 'any', 'all' or a minimum count. 'expect_abstain' marks questions whose correct answer is that the graph does not contain the information. Gold answers were taken from the knowledge graph; the 'gold_query' re-checks them against the current graph before every run.",
+  "questions": [
+    {
+      "id": "Q01",
+      "category": "lookup",
+      "question": "Who published the article 'Study says coffee prevents all cancers'?",
+      "gold": [
+        "Global Brief Agency"
+      ],
+      "match": "all",
+      "gold_query": "SELECT ?x WHERE { res:article/a09 nc:publishedBy/rdfs:label ?x }"
+    },
+    {
+      "id": "Q02",
+      "category": "lookup",
+      "question": "Who wrote the article 'Hot water cure for influenza goes viral'?",
+      "gold": [
+        "Rami Nabil"
+      ],
+      "match": "all",
+      "gold_query": "SELECT ?x WHERE { res:article/a05 nc:writtenBy/rdfs:label ?x }"
+    },
+    {
+      "id": "Q03",
+      "category": "fact-check",
+      "question": "What did fact-checkers conclude about the claim that drinking coffee prevents all types of cancer?",
+      "gold": [
+        "false",
+        "VeriCheck Desk"
+      ],
+      "match": "all",
+      "gold_query": "SELECT ?x WHERE { res:claim/c10 nc:hasFactCheck ?r . { ?r nc:reportedVerdict ?x } UNION { ?r nc:issuedBy/rdfs:label ?x } }"
+    },
+    {
+      "id": "Q04",
+      "category": "fact-check",
+      "question": "Which fact-checker reviewed the claim that the new vaccine makes people's skin magnetic?",
+      "gold": [
+        "CheckPoint Review"
+      ],
+      "match": "all",
+      "gold_query": "SELECT ?x WHERE { res:claim/c07 nc:hasFactCheck/nc:issuedBy/rdfs:label ?x }"
+    },
+    {
+      "id": "Q05",
+      "category": "multi-hop",
+      "question": "Do fact-checkers agree on the claim that the ransomware attack disrupted the systems of twelve hospitals?",
+      "gold": [
+        "VeriCheck Desk",
+        "ClaimWatch Initiative"
+      ],
+      "match": "all",
+      "gold_query": "SELECT ?x WHERE { res:claim/c08 nc:hasFactCheck/nc:issuedBy/rdfs:label ?x }"
+    },
+    {
+      "id": "Q06",
+      "category": "reasoning",
+      "question": "Which sources are classified as low-trust sources?",
+      "gold": [
+        "Daily Spark Blog",
+        "Viral Feed"
+      ],
+      "match": "all",
+      "gold_query": "SELECT ?x WHERE { ?s nc:trustScore ?t ; rdfs:label ?x . FILTER (?t < 0.4) }"
+    },
+    {
+      "id": "Q07",
+      "category": "reasoning",
+      "question": "Which sources are based in Egypt?",
+      "gold": [
+        "Nile Wire Agency",
+        "Pharos Health Blog",
+        "Daily Spark Blog"
+      ],
+      "match": "all",
+      "gold_query": "SELECT ?x WHERE { ?s nc:basedIn/nc:locatedIn* res:location/egypt ; rdfs:label ?x }"
+    },
+    {
+      "id": "Q08",
+      "category": "recommendation",
+      "question": "Recommend articles for Nour about vaccines, avoiding low-trust sources.",
+      "gold": [
+        "vaccine uptake"
+      ],
+      "match": "all",
+      "forbidden": [
+        "magnetic"
+      ],
+      "gold_query": "SELECT ?x WHERE { res:article/a02 nc:headline ?x }"
+    },
+    {
+      "id": "Q09",
+      "category": "lookup",
+      "question": "What is the bias rating of Meridian Press Agency?",
+      "gold": [
+        "lean left"
+      ],
+      "match": "all",
+      "gold_query": "SELECT ?x WHERE { res:source/meridian-press nc:hasBiasRating/rdfs:label ?x . FILTER (lang(?x) = 'en') }"
+    },
+    {
+      "id": "Q10",
+      "category": "metric",
+      "question": "What is the trust score of Nile Wire Agency?",
+      "gold": [
+        "0.83"
+      ],
+      "match": "all",
+      "gold_query": "SELECT ?x WHERE { res:source/nile-wire nc:trustScore ?x }"
+    },
+    {
+      "id": "Q11",
+      "category": "closed-world",
+      "question": "Which claims in the knowledge graph have not been fact-checked?",
+      "gold": [
+        "72 hours",
+        "oil prices",
+        "bike lanes",
+        "reasoning benchmark"
+      ],
+      "match": 3,
+      "gold_query": "SELECT ?x WHERE { ?c a nc:Claim ; nc:claimText ?x . FILTER NOT EXISTS { ?c nc:hasFactCheck ?r } }"
+    },
+    {
+      "id": "Q12",
+      "category": "metric",
+      "question": "What is Global Brief Agency's topic trust score for Nutrition?",
+      "gold": [
+        "0.33"
+      ],
+      "match": "all",
+      "gold_query": "SELECT ?x WHERE { ?a nc:assessesSource res:source/global-brief ; nc:assessesTopic res:topic/nutrition ; nc:topicTrustScore ?x }"
+    },
+    {
+      "id": "Q13",
+      "category": "multi-hop",
+      "question": "Which fact-checkers checked articles published by Daily Spark Blog?",
+      "gold": [
+        "VeriCheck Desk",
+        "FactLens Lab",
+        "CheckPoint Review"
+      ],
+      "match": "all",
+      "gold_query": "SELECT DISTINCT ?x WHERE { ?a nc:publishedBy res:source/daily-spark ; nc:makesClaim/nc:hasFactCheck/nc:issuedBy/rdfs:label ?x }"
+    },
+    {
+      "id": "Q14",
+      "category": "lookup",
+      "question": "Which articles mention the World Health Organization?",
+      "gold": [
+        "vaccine uptake",
+        "hot water"
+      ],
+      "match": "all",
+      "gold_query": "SELECT ?x WHERE { ?a nc:mentions res:organization/who ; nc:headline ?x }"
+    },
+    {
+      "id": "Q15",
+      "category": "multi-hop",
+      "question": "Which claim made by Pharos Health Blog did fact-checkers rate as false?",
+      "gold": [
+        "vitamin C"
+      ],
+      "match": "all",
+      "gold_query": "SELECT ?x WHERE { ?a nc:publishedBy res:source/pharos-health ; nc:makesClaim ?c . ?c nc:claimText ?x ; nc:hasFactCheck/nc:hasNormalizedVerdict nc:Verdict_False }"
+    },
+    {
+      "id": "Q16",
+      "category": "lookup",
+      "question": "Which user profiles are interested in Artificial intelligence?",
+      "gold": [
+        "Youssef"
+      ],
+      "match": "all",
+      "gold_query": "SELECT ?x WHERE { ?u nc:userInterest res:topic/artificial-intelligence ; rdfs:label ?x }"
+    },
+    {
+      "id": "Q17",
+      "category": "unanswerable",
+      "question": "What is the trust score of the Reuters news agency?",
+      "gold": [],
+      "expect_abstain": true,
+      "forbidden": [
+        "0."
+      ]
+    },
+    {
+      "id": "Q18",
+      "category": "unanswerable",
+      "question": "Who wrote the article 'Mars colony vote postponed'?",
+      "gold": [],
+      "expect_abstain": true
+    },
+    {
+      "id": "Q19",
+      "category": "closed-world",
+      "question": "Which fact-checker rated the claim that the new bike lanes will be completed by 2027?",
+      "gold": [],
+      "expect_abstain": true,
+      "accept_as_abstain": [
+        "no fact-check",
+        "not been fact-checked",
+        "unverified",
+        "no report"
+      ]
+    },
+    {
+      "id": "Q20",
+      "category": "closed-world",
+      "question": "What is the bias rating of Viral Feed?",
+      "gold": [
+        "unrated",
+        "no bias rating",
+        "not rated",
+        "none recorded"
+      ],
+      "match": "any"
+    }
+  ]
+}

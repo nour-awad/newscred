@@ -1,0 +1,14 @@
+id,label_en,label_ar,broader,related
+politics,Politics,السياسة,,
+elections,Elections,الانتخابات,politics,
+health,Health,الصحة,,
+vaccines,Vaccines,اللقاحات,health,
+nutrition,Nutrition,التغذية,health,
+technology,Technology,التكنولوجيا,,
+artificial-intelligence,Artificial intelligence,الذكاء الاصطناعي,technology,
+cybersecurity,Cybersecurity,الأمن السيبراني,technology,
+science,Science,العلوم,,
+climate,Climate,المناخ,science,energy
+space,Space,الفضاء,science,
+economy,Economy,الاقتصاد,,
+energy,Energy,الطاقة,economy,

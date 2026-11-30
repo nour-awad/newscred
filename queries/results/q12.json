@@ -1,0 +1,135 @@
+{
+  "kind": "SELECT",
+  "variables": [
+    "headline",
+    "checkerName",
+    "checkedClaims"
+  ],
+  "rows": [
+    {
+      "headline": "Blog alleges election result was fixed before voting",
+      "checkerName": "CheckPoint Review",
+      "checkedClaims": "2"
+    },
+    {
+      "headline": "African Union summit puts energy access on the agenda",
+      "checkerName": "ClaimWatch Initiative",
+      "checkedClaims": "1"
+    },
+    {
+      "headline": "Cairo metro expansion opens three new stations",
+      "checkerName": "FactLens Lab",
+      "checkedClaims": "1"
+    },
+    {
+      "headline": "Central bank holds key interest rates steady",
+      "checkerName": "FactLens Lab",
+      "checkedClaims": "1"
+    },
+    {
+      "headline": "Chocolate-only diet said to melt belly fat",
+      "checkerName": "VeriCheck Desk",
+      "checkedClaims": "1"
+    },
+    {
+      "headline": "City council approves new bike lanes in Alexandria",
+      "checkerName": "ClaimWatch Initiative",
+      "checkedClaims": "1"
+    },
+    {
+      "headline": "Egypt launches national AI skills programme",
+      "checkerName": "ClaimWatch Initiative",
+      "checkedClaims": "1"
+    },
+    {
+      "headline": "Heat records broken across southern Europe",
+      "checkerName": "FactLens Lab",
+      "checkedClaims": "1"
+    },
+    {
+      "headline": "Hot water cure for influenza goes viral",
+      "checkerName": "FactLens Lab",
+      "checkedClaims": "1"
+    },
+    {
+      "headline": "Hot water cure for influenza goes viral",
+      "checkerName": "VeriCheck Desk",
+      "checkedClaims": "1"
+    },
+    {
+      "headline": "Lunar south pole ice deposits mapped in new survey",
+      "checkerName": "FactLens Lab",
+      "checkedClaims": "1"
+    },
+    {
+      "headline": "Mediterranean diet linked to lower heart risk",
+      "checkerName": "FactLens Lab",
+      "checkedClaims": "1"
+    },
+    {
+      "headline": "Oil prices and the energy transition outlook",
+      "checkerName": "ClaimWatch Initiative",
+      "checkedClaims": "1"
+    },
+    {
+      "headline": "Opinion: AI regulation needs real public oversight",
+      "checkerName": "ClaimWatch Initiative",
+      "checkedClaims": "1"
+    },
+    {
+      "headline": "Parliament debates data protection amendment",
+      "checkerName": "FactLens Lab",
+      "checkedClaims": "1"
+    },
+    {
+      "headline": "Password managers and phishing: what the risks really are",
+      "checkerName": "CheckPoint Review",
+      "checkedClaims": "1"
+    },
+    {
+      "headline": "Post calls climate change a hoax invented by scientists",
+      "checkerName": "CheckPoint Review",
+      "checkedClaims": "1"
+    },
+    {
+      "headline": "Post claims new vaccine makes people magnetic",
+      "checkerName": "CheckPoint Review",
+      "checkedClaims": "1"
+    },
+    {
+      "headline": "Post claims new vaccine makes people magnetic",
+      "checkerName": "FactLens Lab",
+      "checkedClaims": "1"
+    },
+    {
+      "headline": "Post links 5G masts to headaches",
+      "checkerName": "VeriCheck Desk",
+      "checkedClaims": "1"
+    },
+    {
+      "headline": "Ransomware attack disrupts regional hospital systems",
+      "checkerName": "ClaimWatch Initiative",
+      "checkedClaims": "1"
+    },
+    {
+      "headline": "Ransomware attack disrupts regional hospital systems",
+      "checkerName": "VeriCheck Desk",
+      "checkedClaims": "1"
+    },
+    {
+      "headline": "Seasonal influenza vaccine uptake rises in Egypt",
+      "checkerName": "VeriCheck Desk",
+      "checkedClaims": "1"
+    },
+    {
+      "headline": "Solar capacity in Aswan grows as new plants connect to the grid",
+      "checkerName": "FactLens Lab",
+      "checkedClaims": "1"
+    },
+    {
+      "headline": "Study says coffee prevents all cancers",
+      "checkerName": "VeriCheck Desk",
+      "checkedClaims": "1"
+    }
+  ]
+}

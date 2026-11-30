@@ -1,0 +1,32 @@
+# title: Credibility evidence subgraph for one article (GraphRAG context)
+# type: CONSTRUCT
+# features: CONSTRUCT, multiple OPTIONAL blocks, property paths, language FILTER
+# param: article | Article | res:article/a09
+# description: Extracts the local neighbourhood the LLM needs to explain an article's credibility: source, trust,
+#              bias, topics, claims, fact-check reports and verdicts. The agent linearises these triples into the prompt.
+CONSTRUCT {
+  ?article nc:headline ?headline ; nc:publishedBy ?source ; nc:reportsOn ?topic ; nc:makesClaim ?claim .
+  ?source rdfs:label ?sourceName ; nc:trustScore ?trust ; nc:hasBiasRating ?bias .
+  ?topic rdfs:label ?topicLabel .
+  ?claim nc:claimText ?claimText ; nc:hasFactCheck ?report .
+  ?report nc:reportedVerdict ?reportedVerdict ; nc:hasNormalizedVerdict ?verdict ; nc:issuedBy ?checker ; nc:reviewURL ?url .
+  ?checker rdfs:label ?checkerName .
+  ?assessment nc:assessesSource ?source ; nc:assessesTopic ?topic ; nc:topicTrustScore ?topicTrust .
+}
+WHERE {
+  #PARAMS
+  ?article nc:headline ?headline ; nc:publishedBy ?source ; nc:reportsOn ?topic .
+  ?source rdfs:label ?sourceName ; nc:trustScore ?trust .
+  ?topic rdfs:label ?topicLabel . FILTER (lang(?topicLabel) = "en")
+  OPTIONAL { ?source nc:hasBiasRating ?bias }
+  OPTIONAL { ?assessment nc:assessesSource ?source ; nc:assessesTopic ?topic ; nc:topicTrustScore ?topicTrust . }
+  OPTIONAL {
+    ?article nc:makesClaim ?claim . ?claim nc:claimText ?claimText .
+    OPTIONAL {
+      ?claim nc:hasFactCheck ?report .
+      ?report nc:reportedVerdict ?reportedVerdict ; nc:hasNormalizedVerdict ?verdict ;
+              nc:issuedBy ?checker ; nc:reviewURL ?url .
+      ?checker rdfs:label ?checkerName .
+    }
+  }
+}

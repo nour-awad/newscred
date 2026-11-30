@@ -1,0 +1,3518 @@
+{
+  "$schema": "https://www.factum-orm.com/schema/orm-model-2.schema.json",
+  "version": 2,
+  "name": "NewsCred — ORM 2 Conceptual Model",
+  "lang": "en",
+  "objectTypes": [
+    {
+      "id": "user_profile",
+      "name": "UserProfile",
+      "kind": "entity",
+      "refMode": "id",
+      "dataType": "string",
+      "note": "A reader profile used to store selected topics. Test profiles should be clearly labelled.",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#UserProfile"
+      }
+    },
+    {
+      "id": "topic",
+      "name": "Topic",
+      "kind": "entity",
+      "refMode": "id",
+      "dataType": "string",
+      "note": "A topic used for personalization and article classification.",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#Topic"
+      }
+    },
+    {
+      "id": "article",
+      "name": "Article",
+      "kind": "entity",
+      "refMode": "id",
+      "dataType": "string",
+      "note": "A news article record; keep the article separate from the individual claims it contains.",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#Article"
+      }
+    },
+    {
+      "id": "source",
+      "name": "Source",
+      "kind": "entity",
+      "refMode": "id",
+      "dataType": "string",
+      "note": "The publisher or platform associated with an article.",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#Source"
+      }
+    },
+    {
+      "id": "news_agency",
+      "name": "NewsAgency",
+      "kind": "entity",
+      "refMode": "id",
+      "dataType": "string",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#NewsAgency"
+      }
+    },
+    {
+      "id": "blog",
+      "name": "Blog",
+      "kind": "entity",
+      "refMode": "id",
+      "dataType": "string",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#Blog"
+      }
+    },
+    {
+      "id": "social_platform",
+      "name": "SocialMediaPlatform",
+      "kind": "entity",
+      "refMode": "id",
+      "dataType": "string",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#SocialMediaPlatform"
+      }
+    },
+    {
+      "id": "author",
+      "name": "Author",
+      "kind": "entity",
+      "refMode": "id",
+      "dataType": "string",
+      "note": "The writer associated with an article; not the same concept as its publisher.",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#Author"
+      }
+    },
+    {
+      "id": "named_entity",
+      "name": "Entity",
+      "kind": "entity",
+      "refMode": "id",
+      "dataType": "string",
+      "note": "A person, organization or location that an article mentions or a claim is about (nc:Entity).",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#Entity"
+      }
+    },
+    {
+      "id": "person",
+      "name": "Person",
+      "kind": "entity",
+      "refMode": "id",
+      "dataType": "string",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#Person"
+      }
+    },
+    {
+      "id": "organization",
+      "name": "Organization",
+      "kind": "entity",
+      "refMode": "id",
+      "dataType": "string",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#Organization"
+      }
+    },
+    {
+      "id": "location",
+      "name": "Location",
+      "kind": "entity",
+      "refMode": "id",
+      "dataType": "string",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#Location"
+      }
+    },
+    {
+      "id": "claim",
+      "name": "Claim",
+      "kind": "entity",
+      "refMode": "id",
+      "dataType": "string",
+      "note": "A factual statement associated with an article.",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#Claim"
+      }
+    },
+    {
+      "id": "fact_check_report",
+      "name": "FactCheckReport",
+      "kind": "entity",
+      "refMode": "id",
+      "dataType": "string",
+      "note": "A published review of a claim; retain the original publisher and rating.",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#FactCheckReport"
+      }
+    },
+    {
+      "id": "article_url",
+      "name": "ArticleURL",
+      "kind": "value",
+      "dataType": "string",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#articleURL"
+      },
+      "note": "xsd:anyURI in OWL; SHACL requires an http(s) URL."
+    },
+    {
+      "id": "publication_date",
+      "name": "PublicationDate",
+      "kind": "value",
+      "dataType": "dateTime",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#publicationDate"
+      }
+    },
+    {
+      "id": "source_name",
+      "name": "SourceName",
+      "kind": "value",
+      "dataType": "string",
+      "meta": {
+        "uri": "http://www.w3.org/2000/01/rdf-schema#label"
+      }
+    },
+    {
+      "id": "author_name",
+      "name": "AuthorName",
+      "kind": "value",
+      "dataType": "string",
+      "meta": {
+        "uri": "http://www.w3.org/2000/01/rdf-schema#label"
+      }
+    },
+    {
+      "id": "topic_label",
+      "name": "TopicLabel",
+      "kind": "value",
+      "dataType": "string",
+      "meta": {
+        "uri": "http://www.w3.org/2000/01/rdf-schema#label"
+      },
+      "note": "rdfs:label / skos:prefLabel, one per language (EN and AR)."
+    },
+    {
+      "id": "entity_label",
+      "name": "EntityLabel",
+      "kind": "value",
+      "dataType": "string",
+      "meta": {
+        "uri": "http://www.w3.org/2000/01/rdf-schema#label"
+      }
+    },
+    {
+      "id": "claim_text",
+      "name": "ClaimText",
+      "kind": "value",
+      "dataType": "text",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#claimText"
+      }
+    },
+    {
+      "id": "fact_check_verdict",
+      "name": "ReportedVerdict",
+      "kind": "value",
+      "dataType": "string",
+      "note": "Store the rating as reported by the fact-check publisher; do not normalize across publishers without a documented mapping.",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#reportedVerdict"
+      }
+    },
+    {
+      "id": "review_url",
+      "name": "ReviewURL",
+      "kind": "value",
+      "dataType": "string",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#reviewURL"
+      },
+      "note": "xsd:anyURI in OWL; SHACL requires an http(s) URL."
+    },
+    {
+      "id": "review_date",
+      "name": "ReviewDate",
+      "kind": "value",
+      "dataType": "dateTime",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#reviewDate"
+      }
+    },
+    {
+      "id": "article_type_news",
+      "name": "NewsReport",
+      "kind": "entity",
+      "refMode": "id",
+      "dataType": "string",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#NewsReport"
+      }
+    },
+    {
+      "id": "article_type_opinion",
+      "name": "OpinionArticle",
+      "kind": "entity",
+      "refMode": "id",
+      "dataType": "string",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#OpinionArticle"
+      }
+    },
+    {
+      "id": "fact_checker",
+      "name": "FactChecker",
+      "kind": "entity",
+      "refMode": "id",
+      "dataType": "string",
+      "note": "The organisation that issues a fact-check report (prov:Agent).",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#FactChecker"
+      }
+    },
+    {
+      "id": "trust_assessment",
+      "name": "TrustAssessment",
+      "kind": "entity",
+      "refMode": "id",
+      "dataType": "string",
+      "note": "A computed, provenance-tracked trust score for one source on one topic. Never entered by hand.",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#TrustAssessment"
+      }
+    },
+    {
+      "id": "verdict_category",
+      "name": "VerdictCategory",
+      "kind": "entity",
+      "refMode": "code",
+      "dataType": "string",
+      "note": "Normalised verdict: True, MostlyTrue, Mixture, MostlyFalse, False or Unproven (owl:oneOf).",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#VerdictCategory"
+      }
+    },
+    {
+      "id": "bias_category",
+      "name": "BiasCategory",
+      "kind": "entity",
+      "refMode": "code",
+      "dataType": "string",
+      "note": "Bias rating reported by an external rater: Left, LeanLeft, Center, LeanRight or Right (owl:oneOf).",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#BiasCategory"
+      }
+    },
+    {
+      "id": "headline_v",
+      "name": "Headline",
+      "kind": "value",
+      "dataType": "string",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#headline"
+      }
+    },
+    {
+      "id": "language_code",
+      "name": "LanguageCode",
+      "kind": "value",
+      "dataType": "string",
+      "note": "BCP 47 tag, e.g. en or ar.",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#inLanguage"
+      }
+    },
+    {
+      "id": "homepage_v",
+      "name": "Homepage",
+      "kind": "value",
+      "dataType": "string",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#homepage"
+      }
+    },
+    {
+      "id": "trust_score_v",
+      "name": "TrustScore",
+      "kind": "value",
+      "dataType": "float",
+      "note": "Laplace-smoothed score in [0, 1].",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#trustScore"
+      }
+    },
+    {
+      "id": "topic_trust_score_v",
+      "name": "TopicTrustScore",
+      "kind": "value",
+      "dataType": "float",
+      "note": "Laplace-smoothed score in [0, 1].",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#topicTrustScore"
+      }
+    },
+    {
+      "id": "assessment_basis_v",
+      "name": "AssessmentBasis",
+      "kind": "value",
+      "dataType": "integer",
+      "note": "Number of fact-checked claims the score is based on.",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#assessmentBasis"
+      }
+    },
+    {
+      "id": "verdict_score_v",
+      "name": "VerdictScore",
+      "kind": "value",
+      "dataType": "decimal",
+      "note": "1.0, 0.75, 0.5, 0.25 or 0.0.",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#verdictScore"
+      }
+    }
+  ],
+  "factTypes": [
+    {
+      "id": "interested_in",
+      "roles": [
+        {
+          "id": "interested_in_r1",
+          "objectTypeId": "user_profile",
+          "name": "profile"
+        },
+        {
+          "id": "interested_in_r2",
+          "objectTypeId": "topic",
+          "name": "topic"
+        }
+      ],
+      "readings": [
+        {
+          "id": "interested_in_reading",
+          "roleOrder": [
+            "interested_in_r1",
+            "interested_in_r2"
+          ],
+          "text": "{0} is interested in {1}",
+          "isPrimary": true
+        }
+      ],
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#userInterest"
+      }
+    },
+    {
+      "id": "reports_on",
+      "roles": [
+        {
+          "id": "reports_on_r1",
+          "objectTypeId": "article",
+          "name": "article"
+        },
+        {
+          "id": "reports_on_r2",
+          "objectTypeId": "topic",
+          "name": "topic"
+        }
+      ],
+      "readings": [
+        {
+          "id": "reports_on_reading",
+          "roleOrder": [
+            "reports_on_r1",
+            "reports_on_r2"
+          ],
+          "text": "{0} reports on {1}",
+          "isPrimary": true
+        }
+      ],
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#reportsOn"
+      }
+    },
+    {
+      "id": "published_by",
+      "roles": [
+        {
+          "id": "published_by_r1",
+          "objectTypeId": "article",
+          "name": "article"
+        },
+        {
+          "id": "published_by_r2",
+          "objectTypeId": "source",
+          "name": "source"
+        }
+      ],
+      "readings": [
+        {
+          "id": "published_by_reading",
+          "roleOrder": [
+            "published_by_r1",
+            "published_by_r2"
+          ],
+          "text": "{0} is published by {1}",
+          "isPrimary": true
+        },
+        {
+          "id": "published_by_reading_inv",
+          "roleOrder": [
+            "published_by_r2",
+            "published_by_r1"
+          ],
+          "text": "{0} publishes {1}",
+          "isPrimary": false
+        }
+      ],
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#publishedBy"
+      }
+    },
+    {
+      "id": "written_by",
+      "roles": [
+        {
+          "id": "written_by_r1",
+          "objectTypeId": "article",
+          "name": "article"
+        },
+        {
+          "id": "written_by_r2",
+          "objectTypeId": "author",
+          "name": "author"
+        }
+      ],
+      "readings": [
+        {
+          "id": "written_by_reading",
+          "roleOrder": [
+            "written_by_r1",
+            "written_by_r2"
+          ],
+          "text": "{0} is written by {1}",
+          "isPrimary": true
+        },
+        {
+          "id": "written_by_reading_inv",
+          "roleOrder": [
+            "written_by_r2",
+            "written_by_r1"
+          ],
+          "text": "{0} is author of {1}",
+          "isPrimary": false
+        }
+      ],
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#writtenBy"
+      }
+    },
+    {
+      "id": "mentions",
+      "roles": [
+        {
+          "id": "mentions_r1",
+          "objectTypeId": "article",
+          "name": "article"
+        },
+        {
+          "id": "mentions_r2",
+          "objectTypeId": "named_entity",
+          "name": "entity"
+        }
+      ],
+      "readings": [
+        {
+          "id": "mentions_reading",
+          "roleOrder": [
+            "mentions_r1",
+            "mentions_r2"
+          ],
+          "text": "{0} mentions {1}",
+          "isPrimary": true
+        }
+      ],
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#mentions"
+      }
+    },
+    {
+      "id": "makes_claim",
+      "roles": [
+        {
+          "id": "makes_claim_r1",
+          "objectTypeId": "article",
+          "name": "article"
+        },
+        {
+          "id": "makes_claim_r2",
+          "objectTypeId": "claim",
+          "name": "claim"
+        }
+      ],
+      "readings": [
+        {
+          "id": "makes_claim_reading",
+          "roleOrder": [
+            "makes_claim_r1",
+            "makes_claim_r2"
+          ],
+          "text": "{0} makes {1}",
+          "isPrimary": true
+        },
+        {
+          "id": "makes_claim_reading_inv",
+          "roleOrder": [
+            "makes_claim_r2",
+            "makes_claim_r1"
+          ],
+          "text": "{0} is made in {1}",
+          "isPrimary": false
+        }
+      ],
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#makesClaim"
+      }
+    },
+    {
+      "id": "has_fact_check",
+      "roles": [
+        {
+          "id": "has_fact_check_r1",
+          "objectTypeId": "claim",
+          "name": "claim"
+        },
+        {
+          "id": "has_fact_check_r2",
+          "objectTypeId": "fact_check_report",
+          "name": "report"
+        }
+      ],
+      "readings": [
+        {
+          "id": "has_fact_check_reading",
+          "roleOrder": [
+            "has_fact_check_r1",
+            "has_fact_check_r2"
+          ],
+          "text": "{0} has fact-check report {1}",
+          "isPrimary": true
+        },
+        {
+          "id": "has_fact_check_reading_inv",
+          "roleOrder": [
+            "has_fact_check_r2",
+            "has_fact_check_r1"
+          ],
+          "text": "{0} reviews {1}",
+          "isPrimary": false
+        }
+      ],
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#hasFactCheck"
+      }
+    },
+    {
+      "id": "article_has_url",
+      "roles": [
+        {
+          "id": "article_has_url_r1",
+          "objectTypeId": "article",
+          "name": "article"
+        },
+        {
+          "id": "article_has_url_r2",
+          "objectTypeId": "article_url",
+          "name": "URL"
+        }
+      ],
+      "readings": [
+        {
+          "id": "article_has_url_reading",
+          "roleOrder": [
+            "article_has_url_r1",
+            "article_has_url_r2"
+          ],
+          "text": "{0} has URL {1}",
+          "isPrimary": true
+        }
+      ],
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#articleURL"
+      }
+    },
+    {
+      "id": "article_has_date",
+      "roles": [
+        {
+          "id": "article_has_date_r1",
+          "objectTypeId": "article",
+          "name": "article"
+        },
+        {
+          "id": "article_has_date_r2",
+          "objectTypeId": "publication_date",
+          "name": "date"
+        }
+      ],
+      "readings": [
+        {
+          "id": "article_has_date_reading",
+          "roleOrder": [
+            "article_has_date_r1",
+            "article_has_date_r2"
+          ],
+          "text": "{0} has publication date {1}",
+          "isPrimary": true
+        }
+      ],
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#publicationDate"
+      }
+    },
+    {
+      "id": "source_has_name",
+      "roles": [
+        {
+          "id": "source_has_name_r1",
+          "objectTypeId": "source",
+          "name": "source"
+        },
+        {
+          "id": "source_has_name_r2",
+          "objectTypeId": "source_name",
+          "name": "name"
+        }
+      ],
+      "readings": [
+        {
+          "id": "source_has_name_reading",
+          "roleOrder": [
+            "source_has_name_r1",
+            "source_has_name_r2"
+          ],
+          "text": "{0} has name {1}",
+          "isPrimary": true
+        }
+      ],
+      "meta": {
+        "uri": "http://www.w3.org/2000/01/rdf-schema#label"
+      }
+    },
+    {
+      "id": "author_has_name",
+      "roles": [
+        {
+          "id": "author_has_name_r1",
+          "objectTypeId": "author",
+          "name": "author"
+        },
+        {
+          "id": "author_has_name_r2",
+          "objectTypeId": "author_name",
+          "name": "name"
+        }
+      ],
+      "readings": [
+        {
+          "id": "author_has_name_reading",
+          "roleOrder": [
+            "author_has_name_r1",
+            "author_has_name_r2"
+          ],
+          "text": "{0} has name {1}",
+          "isPrimary": true
+        }
+      ],
+      "meta": {
+        "uri": "http://www.w3.org/2000/01/rdf-schema#label"
+      }
+    },
+    {
+      "id": "topic_has_label",
+      "roles": [
+        {
+          "id": "topic_has_label_r1",
+          "objectTypeId": "topic",
+          "name": "topic"
+        },
+        {
+          "id": "topic_has_label_r2",
+          "objectTypeId": "topic_label",
+          "name": "label"
+        }
+      ],
+      "readings": [
+        {
+          "id": "topic_has_label_reading",
+          "roleOrder": [
+            "topic_has_label_r1",
+            "topic_has_label_r2"
+          ],
+          "text": "{0} has label {1}",
+          "isPrimary": true
+        }
+      ],
+      "meta": {
+        "uri": "http://www.w3.org/2000/01/rdf-schema#label"
+      }
+    },
+    {
+      "id": "entity_has_label",
+      "roles": [
+        {
+          "id": "entity_has_label_r1",
+          "objectTypeId": "named_entity",
+          "name": "entity"
+        },
+        {
+          "id": "entity_has_label_r2",
+          "objectTypeId": "entity_label",
+          "name": "label"
+        }
+      ],
+      "readings": [
+        {
+          "id": "entity_has_label_reading",
+          "roleOrder": [
+            "entity_has_label_r1",
+            "entity_has_label_r2"
+          ],
+          "text": "{0} has label {1}",
+          "isPrimary": true
+        }
+      ],
+      "meta": {
+        "uri": "http://www.w3.org/2000/01/rdf-schema#label"
+      }
+    },
+    {
+      "id": "claim_has_text",
+      "roles": [
+        {
+          "id": "claim_has_text_r1",
+          "objectTypeId": "claim",
+          "name": "claim"
+        },
+        {
+          "id": "claim_has_text_r2",
+          "objectTypeId": "claim_text",
+          "name": "text"
+        }
+      ],
+      "readings": [
+        {
+          "id": "claim_has_text_reading",
+          "roleOrder": [
+            "claim_has_text_r1",
+            "claim_has_text_r2"
+          ],
+          "text": "{0} has text {1}",
+          "isPrimary": true
+        }
+      ],
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#claimText"
+      }
+    },
+    {
+      "id": "report_has_verdict",
+      "roles": [
+        {
+          "id": "report_has_verdict_r1",
+          "objectTypeId": "fact_check_report",
+          "name": "report"
+        },
+        {
+          "id": "report_has_verdict_r2",
+          "objectTypeId": "fact_check_verdict",
+          "name": "verdict"
+        }
+      ],
+      "readings": [
+        {
+          "id": "report_has_verdict_reading",
+          "roleOrder": [
+            "report_has_verdict_r1",
+            "report_has_verdict_r2"
+          ],
+          "text": "{0} reports verdict {1}",
+          "isPrimary": true
+        }
+      ],
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#reportedVerdict"
+      }
+    },
+    {
+      "id": "report_has_url",
+      "roles": [
+        {
+          "id": "report_has_url_r1",
+          "objectTypeId": "fact_check_report",
+          "name": "report"
+        },
+        {
+          "id": "report_has_url_r2",
+          "objectTypeId": "review_url",
+          "name": "URL"
+        }
+      ],
+      "readings": [
+        {
+          "id": "report_has_url_reading",
+          "roleOrder": [
+            "report_has_url_r1",
+            "report_has_url_r2"
+          ],
+          "text": "{0} has review URL {1}",
+          "isPrimary": true
+        }
+      ],
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#reviewURL"
+      }
+    },
+    {
+      "id": "report_has_date",
+      "roles": [
+        {
+          "id": "report_has_date_r1",
+          "objectTypeId": "fact_check_report",
+          "name": "report"
+        },
+        {
+          "id": "report_has_date_r2",
+          "objectTypeId": "review_date",
+          "name": "date"
+        }
+      ],
+      "readings": [
+        {
+          "id": "report_has_date_reading",
+          "roleOrder": [
+            "report_has_date_r1",
+            "report_has_date_r2"
+          ],
+          "text": "{0} has review date {1}",
+          "isPrimary": true
+        }
+      ],
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#reviewDate"
+      }
+    },
+    {
+      "id": "article_has_headline",
+      "roles": [
+        {
+          "id": "article_has_headline_r1",
+          "objectTypeId": "article"
+        },
+        {
+          "id": "article_has_headline_r2",
+          "objectTypeId": "headline_v"
+        }
+      ],
+      "readings": [
+        {
+          "id": "article_has_headline_reading",
+          "roleOrder": [
+            "article_has_headline_r1",
+            "article_has_headline_r2"
+          ],
+          "text": "{0} has headline {1}",
+          "isPrimary": true
+        }
+      ],
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#headline"
+      }
+    },
+    {
+      "id": "article_in_language",
+      "roles": [
+        {
+          "id": "article_in_language_r1",
+          "objectTypeId": "article"
+        },
+        {
+          "id": "article_in_language_r2",
+          "objectTypeId": "language_code"
+        }
+      ],
+      "readings": [
+        {
+          "id": "article_in_language_reading",
+          "roleOrder": [
+            "article_in_language_r1",
+            "article_in_language_r2"
+          ],
+          "text": "{0} is in language {1}",
+          "isPrimary": true
+        }
+      ],
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#inLanguage"
+      }
+    },
+    {
+      "id": "source_has_homepage",
+      "roles": [
+        {
+          "id": "source_has_homepage_r1",
+          "objectTypeId": "source"
+        },
+        {
+          "id": "source_has_homepage_r2",
+          "objectTypeId": "homepage_v"
+        }
+      ],
+      "readings": [
+        {
+          "id": "source_has_homepage_reading",
+          "roleOrder": [
+            "source_has_homepage_r1",
+            "source_has_homepage_r2"
+          ],
+          "text": "{0} has homepage {1}",
+          "isPrimary": true
+        }
+      ],
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#homepage"
+      }
+    },
+    {
+      "id": "claim_about",
+      "roles": [
+        {
+          "id": "claim_about_r1",
+          "objectTypeId": "claim"
+        },
+        {
+          "id": "claim_about_r2",
+          "objectTypeId": "named_entity"
+        }
+      ],
+      "readings": [
+        {
+          "id": "claim_about_reading",
+          "roleOrder": [
+            "claim_about_r1",
+            "claim_about_r2"
+          ],
+          "text": "{0} is about {1}",
+          "isPrimary": true
+        }
+      ],
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#claimAbout"
+      }
+    },
+    {
+      "id": "issued_by",
+      "roles": [
+        {
+          "id": "issued_by_r1",
+          "objectTypeId": "fact_check_report"
+        },
+        {
+          "id": "issued_by_r2",
+          "objectTypeId": "fact_checker"
+        }
+      ],
+      "readings": [
+        {
+          "id": "issued_by_reading",
+          "roleOrder": [
+            "issued_by_r1",
+            "issued_by_r2"
+          ],
+          "text": "{0} is issued by {1}",
+          "isPrimary": true
+        },
+        {
+          "id": "issued_by_reading_inv",
+          "roleOrder": [
+            "issued_by_r2",
+            "issued_by_r1"
+          ],
+          "text": "{0} issues {1}",
+          "isPrimary": false
+        }
+      ],
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#issuedBy"
+      }
+    },
+    {
+      "id": "has_normalized_verdict",
+      "roles": [
+        {
+          "id": "has_normalized_verdict_r1",
+          "objectTypeId": "fact_check_report"
+        },
+        {
+          "id": "has_normalized_verdict_r2",
+          "objectTypeId": "verdict_category"
+        }
+      ],
+      "readings": [
+        {
+          "id": "has_normalized_verdict_reading",
+          "roleOrder": [
+            "has_normalized_verdict_r1",
+            "has_normalized_verdict_r2"
+          ],
+          "text": "{0} has normalised verdict {1}",
+          "isPrimary": true
+        }
+      ],
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#hasNormalizedVerdict"
+      }
+    },
+    {
+      "id": "verdict_has_score",
+      "roles": [
+        {
+          "id": "verdict_has_score_r1",
+          "objectTypeId": "verdict_category"
+        },
+        {
+          "id": "verdict_has_score_r2",
+          "objectTypeId": "verdict_score_v"
+        }
+      ],
+      "readings": [
+        {
+          "id": "verdict_has_score_reading",
+          "roleOrder": [
+            "verdict_has_score_r1",
+            "verdict_has_score_r2"
+          ],
+          "text": "{0} has verdict score {1}",
+          "isPrimary": true
+        }
+      ],
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#verdictScore"
+      }
+    },
+    {
+      "id": "has_bias_rating",
+      "roles": [
+        {
+          "id": "has_bias_rating_r1",
+          "objectTypeId": "source"
+        },
+        {
+          "id": "has_bias_rating_r2",
+          "objectTypeId": "bias_category"
+        }
+      ],
+      "readings": [
+        {
+          "id": "has_bias_rating_reading",
+          "roleOrder": [
+            "has_bias_rating_r1",
+            "has_bias_rating_r2"
+          ],
+          "text": "{0} has bias rating {1}",
+          "isPrimary": true
+        }
+      ],
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#hasBiasRating"
+      }
+    },
+    {
+      "id": "source_trust_score",
+      "roles": [
+        {
+          "id": "source_trust_score_r1",
+          "objectTypeId": "source"
+        },
+        {
+          "id": "source_trust_score_r2",
+          "objectTypeId": "trust_score_v"
+        }
+      ],
+      "readings": [
+        {
+          "id": "source_trust_score_reading",
+          "roleOrder": [
+            "source_trust_score_r1",
+            "source_trust_score_r2"
+          ],
+          "text": "{0} has trust score {1}",
+          "isPrimary": true
+        }
+      ],
+      "isDerived": true,
+      "isStored": true,
+      "derivationRule": "trustScore(s) = (sum of claimScore(c) + 1) / (n + 2) over the n fact-checked claims c made in articles published by s; claimScore is the mean verdictScore of c's reports, Unproven excluded. Computed by metrics.py.",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#trustScore"
+      }
+    },
+    {
+      "id": "assesses_source",
+      "roles": [
+        {
+          "id": "assesses_source_r1",
+          "objectTypeId": "trust_assessment"
+        },
+        {
+          "id": "assesses_source_r2",
+          "objectTypeId": "source"
+        }
+      ],
+      "readings": [
+        {
+          "id": "assesses_source_reading",
+          "roleOrder": [
+            "assesses_source_r1",
+            "assesses_source_r2"
+          ],
+          "text": "{0} assesses {1}",
+          "isPrimary": true
+        },
+        {
+          "id": "assesses_source_reading_inv",
+          "roleOrder": [
+            "assesses_source_r2",
+            "assesses_source_r1"
+          ],
+          "text": "{0} has trust assessment {1}",
+          "isPrimary": false
+        }
+      ],
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#assessesSource"
+      }
+    },
+    {
+      "id": "assesses_topic",
+      "roles": [
+        {
+          "id": "assesses_topic_r1",
+          "objectTypeId": "trust_assessment"
+        },
+        {
+          "id": "assesses_topic_r2",
+          "objectTypeId": "topic"
+        }
+      ],
+      "readings": [
+        {
+          "id": "assesses_topic_reading",
+          "roleOrder": [
+            "assesses_topic_r1",
+            "assesses_topic_r2"
+          ],
+          "text": "{0} assesses topic {1}",
+          "isPrimary": true
+        }
+      ],
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#assessesTopic"
+      }
+    },
+    {
+      "id": "ta_topic_trust_score",
+      "roles": [
+        {
+          "id": "ta_topic_trust_score_r1",
+          "objectTypeId": "trust_assessment"
+        },
+        {
+          "id": "ta_topic_trust_score_r2",
+          "objectTypeId": "topic_trust_score_v"
+        }
+      ],
+      "readings": [
+        {
+          "id": "ta_topic_trust_score_reading",
+          "roleOrder": [
+            "ta_topic_trust_score_r1",
+            "ta_topic_trust_score_r2"
+          ],
+          "text": "{0} has topic trust score {1}",
+          "isPrimary": true
+        }
+      ],
+      "isDerived": true,
+      "isStored": true,
+      "derivationRule": "Same formula as trustScore, restricted to claims in articles that cover the assessed topic or one of its sub-topics. Computed by metrics.py.",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#topicTrustScore"
+      }
+    },
+    {
+      "id": "ta_assessment_basis",
+      "roles": [
+        {
+          "id": "ta_assessment_basis_r1",
+          "objectTypeId": "trust_assessment"
+        },
+        {
+          "id": "ta_assessment_basis_r2",
+          "objectTypeId": "assessment_basis_v"
+        }
+      ],
+      "readings": [
+        {
+          "id": "ta_assessment_basis_reading",
+          "roleOrder": [
+            "ta_assessment_basis_r1",
+            "ta_assessment_basis_r2"
+          ],
+          "text": "{0} is based on {1} claims",
+          "isPrimary": true
+        }
+      ],
+      "isDerived": true,
+      "isStored": true,
+      "derivationRule": "Count of the fact-checked claims used for the topic trust score.",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#assessmentBasis"
+      }
+    },
+    {
+      "id": "checked_by",
+      "roles": [
+        {
+          "id": "checked_by_r1",
+          "objectTypeId": "article"
+        },
+        {
+          "id": "checked_by_r2",
+          "objectTypeId": "fact_checker"
+        }
+      ],
+      "readings": [
+        {
+          "id": "checked_by_reading",
+          "roleOrder": [
+            "checked_by_r1",
+            "checked_by_r2"
+          ],
+          "text": "{0} is checked by {1}",
+          "isPrimary": true
+        }
+      ],
+      "isDerived": true,
+      "isStored": true,
+      "derivationRule": "Article makes some Claim that has fact-check some FactCheckReport that is issued by FactChecker (OWL property chain makesClaim o hasFactCheck o issuedBy).",
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#checkedBy"
+      }
+    },
+    {
+      "id": "has_read",
+      "roles": [
+        {
+          "id": "has_read_r1",
+          "objectTypeId": "user_profile"
+        },
+        {
+          "id": "has_read_r2",
+          "objectTypeId": "article"
+        }
+      ],
+      "readings": [
+        {
+          "id": "has_read_reading",
+          "roleOrder": [
+            "has_read_r1",
+            "has_read_r2"
+          ],
+          "text": "{0} has read {1}",
+          "isPrimary": true
+        }
+      ],
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#hasRead"
+      }
+    },
+    {
+      "id": "affiliated_with",
+      "roles": [
+        {
+          "id": "affiliated_with_r1",
+          "objectTypeId": "author"
+        },
+        {
+          "id": "affiliated_with_r2",
+          "objectTypeId": "source"
+        }
+      ],
+      "readings": [
+        {
+          "id": "affiliated_with_reading",
+          "roleOrder": [
+            "affiliated_with_r1",
+            "affiliated_with_r2"
+          ],
+          "text": "{0} is affiliated with {1}",
+          "isPrimary": true
+        }
+      ],
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#affiliatedWith"
+      }
+    },
+    {
+      "id": "based_in",
+      "roles": [
+        {
+          "id": "based_in_r1",
+          "objectTypeId": "source"
+        },
+        {
+          "id": "based_in_r2",
+          "objectTypeId": "location"
+        }
+      ],
+      "readings": [
+        {
+          "id": "based_in_reading",
+          "roleOrder": [
+            "based_in_r1",
+            "based_in_r2"
+          ],
+          "text": "{0} is based in {1}",
+          "isPrimary": true
+        }
+      ],
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#basedIn"
+      }
+    },
+    {
+      "id": "located_in",
+      "roles": [
+        {
+          "id": "located_in_r1",
+          "objectTypeId": "location"
+        },
+        {
+          "id": "located_in_r2",
+          "objectTypeId": "location"
+        }
+      ],
+      "readings": [
+        {
+          "id": "located_in_reading",
+          "roleOrder": [
+            "located_in_r1",
+            "located_in_r2"
+          ],
+          "text": "{0} is located in {1}",
+          "isPrimary": true
+        }
+      ],
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#locatedIn"
+      }
+    },
+    {
+      "id": "sub_topic_of",
+      "roles": [
+        {
+          "id": "sub_topic_of_r1",
+          "objectTypeId": "topic"
+        },
+        {
+          "id": "sub_topic_of_r2",
+          "objectTypeId": "topic"
+        }
+      ],
+      "readings": [
+        {
+          "id": "sub_topic_of_reading",
+          "roleOrder": [
+            "sub_topic_of_r1",
+            "sub_topic_of_r2"
+          ],
+          "text": "{0} is a sub-topic of {1}",
+          "isPrimary": true
+        }
+      ],
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#subTopicOf"
+      }
+    },
+    {
+      "id": "related_topic",
+      "roles": [
+        {
+          "id": "related_topic_r1",
+          "objectTypeId": "topic"
+        },
+        {
+          "id": "related_topic_r2",
+          "objectTypeId": "topic"
+        }
+      ],
+      "readings": [
+        {
+          "id": "related_topic_reading",
+          "roleOrder": [
+            "related_topic_r1",
+            "related_topic_r2"
+          ],
+          "text": "{0} is related to {1}",
+          "isPrimary": true
+        }
+      ],
+      "meta": {
+        "uri": "https://w3id.org/newscred/ontology#relatedTopic"
+      }
+    }
+  ],
+  "subtypeRelations": [
+    {
+      "id": "st_news_agency",
+      "subtypeId": "news_agency",
+      "supertypeId": "source",
+      "isPreferredIdentificationPath": true
+    },
+    {
+      "id": "st_blog",
+      "subtypeId": "blog",
+      "supertypeId": "source",
+      "isPreferredIdentificationPath": true
+    },
+    {
+      "id": "st_social_platform",
+      "subtypeId": "social_platform",
+      "supertypeId": "source",
+      "isPreferredIdentificationPath": true
+    },
+    {
+      "id": "st_person",
+      "subtypeId": "person",
+      "supertypeId": "named_entity",
+      "isPreferredIdentificationPath": true
+    },
+    {
+      "id": "st_organization",
+      "subtypeId": "organization",
+      "supertypeId": "named_entity",
+      "isPreferredIdentificationPath": true
+    },
+    {
+      "id": "st_location",
+      "subtypeId": "location",
+      "supertypeId": "named_entity",
+      "isPreferredIdentificationPath": true
+    },
+    {
+      "id": "st_news_report",
+      "subtypeId": "article_type_news",
+      "supertypeId": "article",
+      "isPreferredIdentificationPath": true
+    },
+    {
+      "id": "st_opinion",
+      "subtypeId": "article_type_opinion",
+      "supertypeId": "article",
+      "isPreferredIdentificationPath": true
+    }
+  ],
+  "constraints": [
+    {
+      "id": "interested_in_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "interested_in_r1",
+        "interested_in_r2"
+      ]
+    },
+    {
+      "id": "reports_on_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "reports_on_r1",
+        "reports_on_r2"
+      ]
+    },
+    {
+      "id": "published_by_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "published_by_r1"
+      ]
+    },
+    {
+      "id": "written_by_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "written_by_r1",
+        "written_by_r2"
+      ]
+    },
+    {
+      "id": "mentions_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "mentions_r1",
+        "mentions_r2"
+      ]
+    },
+    {
+      "id": "makes_claim_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "makes_claim_r1",
+        "makes_claim_r2"
+      ]
+    },
+    {
+      "id": "has_fact_check_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "has_fact_check_r2"
+      ]
+    },
+    {
+      "id": "article_has_url_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "article_has_url_r1",
+        "article_has_url_r2"
+      ]
+    },
+    {
+      "id": "article_has_date_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "article_has_date_r1"
+      ]
+    },
+    {
+      "id": "source_has_name_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "source_has_name_r1"
+      ]
+    },
+    {
+      "id": "author_has_name_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "author_has_name_r1"
+      ]
+    },
+    {
+      "id": "topic_has_label_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "topic_has_label_r1",
+        "topic_has_label_r2"
+      ]
+    },
+    {
+      "id": "entity_has_label_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "entity_has_label_r1"
+      ]
+    },
+    {
+      "id": "claim_has_text_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "claim_has_text_r1"
+      ]
+    },
+    {
+      "id": "report_has_verdict_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "report_has_verdict_r1",
+        "report_has_verdict_r2"
+      ]
+    },
+    {
+      "id": "report_has_url_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "report_has_url_r1",
+        "report_has_url_r2"
+      ]
+    },
+    {
+      "id": "report_has_date_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "report_has_date_r1"
+      ]
+    },
+    {
+      "id": "interested_in_mand",
+      "kind": "mandatory",
+      "roles": [
+        "interested_in_r1"
+      ]
+    },
+    {
+      "id": "reports_on_mand",
+      "kind": "mandatory",
+      "roles": [
+        "reports_on_r1"
+      ]
+    },
+    {
+      "id": "published_by_mand",
+      "kind": "mandatory",
+      "roles": [
+        "published_by_r1"
+      ]
+    },
+    {
+      "id": "makes_claim_mand",
+      "kind": "mandatory",
+      "roles": [
+        "makes_claim_r2"
+      ]
+    },
+    {
+      "id": "has_fact_check_mand",
+      "kind": "mandatory",
+      "roles": [
+        "has_fact_check_r2"
+      ]
+    },
+    {
+      "id": "article_has_url_mand",
+      "kind": "mandatory",
+      "roles": [
+        "article_has_url_r1"
+      ]
+    },
+    {
+      "id": "article_has_date_mand",
+      "kind": "mandatory",
+      "roles": [
+        "article_has_date_r1"
+      ]
+    },
+    {
+      "id": "source_has_name_mand",
+      "kind": "mandatory",
+      "roles": [
+        "source_has_name_r1"
+      ]
+    },
+    {
+      "id": "topic_has_label_mand",
+      "kind": "mandatory",
+      "roles": [
+        "topic_has_label_r1"
+      ]
+    },
+    {
+      "id": "claim_has_text_mand",
+      "kind": "mandatory",
+      "roles": [
+        "claim_has_text_r1"
+      ]
+    },
+    {
+      "id": "report_has_verdict_mand",
+      "kind": "mandatory",
+      "roles": [
+        "report_has_verdict_r1"
+      ]
+    },
+    {
+      "id": "report_has_url_mand",
+      "kind": "mandatory",
+      "roles": [
+        "report_has_url_r1"
+      ]
+    },
+    {
+      "id": "report_has_date_mand",
+      "kind": "mandatory",
+      "roles": [
+        "report_has_date_r1"
+      ]
+    },
+    {
+      "id": "article_has_headline_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "article_has_headline_r1"
+      ]
+    },
+    {
+      "id": "article_has_headline_mand",
+      "kind": "mandatory",
+      "roles": [
+        "article_has_headline_r1"
+      ]
+    },
+    {
+      "id": "article_in_language_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "article_in_language_r1",
+        "article_in_language_r2"
+      ]
+    },
+    {
+      "id": "source_has_homepage_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "source_has_homepage_r1",
+        "source_has_homepage_r2"
+      ]
+    },
+    {
+      "id": "claim_about_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "claim_about_r1",
+        "claim_about_r2"
+      ]
+    },
+    {
+      "id": "issued_by_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "issued_by_r1"
+      ]
+    },
+    {
+      "id": "issued_by_mand",
+      "kind": "mandatory",
+      "roles": [
+        "issued_by_r1"
+      ]
+    },
+    {
+      "id": "has_normalized_verdict_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "has_normalized_verdict_r1"
+      ]
+    },
+    {
+      "id": "has_normalized_verdict_mand",
+      "kind": "mandatory",
+      "roles": [
+        "has_normalized_verdict_r1"
+      ]
+    },
+    {
+      "id": "verdict_has_score_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "verdict_has_score_r1"
+      ]
+    },
+    {
+      "id": "has_bias_rating_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "has_bias_rating_r1"
+      ]
+    },
+    {
+      "id": "source_trust_score_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "source_trust_score_r1"
+      ]
+    },
+    {
+      "id": "assesses_source_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "assesses_source_r1"
+      ]
+    },
+    {
+      "id": "assesses_source_mand",
+      "kind": "mandatory",
+      "roles": [
+        "assesses_source_r1"
+      ]
+    },
+    {
+      "id": "assesses_topic_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "assesses_topic_r1"
+      ]
+    },
+    {
+      "id": "assesses_topic_mand",
+      "kind": "mandatory",
+      "roles": [
+        "assesses_topic_r1"
+      ]
+    },
+    {
+      "id": "ta_topic_trust_score_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "ta_topic_trust_score_r1"
+      ]
+    },
+    {
+      "id": "ta_topic_trust_score_mand",
+      "kind": "mandatory",
+      "roles": [
+        "ta_topic_trust_score_r1"
+      ]
+    },
+    {
+      "id": "ta_assessment_basis_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "ta_assessment_basis_r1"
+      ]
+    },
+    {
+      "id": "ta_assessment_basis_mand",
+      "kind": "mandatory",
+      "roles": [
+        "ta_assessment_basis_r1"
+      ]
+    },
+    {
+      "id": "ta_source_topic_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "assesses_source_r2",
+        "assesses_topic_r2"
+      ]
+    },
+    {
+      "id": "checked_by_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "checked_by_r1",
+        "checked_by_r2"
+      ]
+    },
+    {
+      "id": "has_read_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "has_read_r1",
+        "has_read_r2"
+      ]
+    },
+    {
+      "id": "affiliated_with_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "affiliated_with_r1",
+        "affiliated_with_r2"
+      ]
+    },
+    {
+      "id": "based_in_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "based_in_r1",
+        "based_in_r2"
+      ]
+    },
+    {
+      "id": "located_in_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "located_in_r1",
+        "located_in_r2"
+      ]
+    },
+    {
+      "id": "sub_topic_of_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "sub_topic_of_r1",
+        "sub_topic_of_r2"
+      ]
+    },
+    {
+      "id": "related_topic_uniq",
+      "kind": "uniqueness",
+      "roles": [
+        "related_topic_r1",
+        "related_topic_r2"
+      ]
+    },
+    {
+      "id": "located_in_ring",
+      "kind": "ring",
+      "roles": [
+        "located_in_r1",
+        "located_in_r2"
+      ],
+      "types": [
+        "acyclic"
+      ]
+    },
+    {
+      "id": "sub_topic_of_ring",
+      "kind": "ring",
+      "roles": [
+        "sub_topic_of_r1",
+        "sub_topic_of_r2"
+      ],
+      "types": [
+        "acyclic"
+      ]
+    },
+    {
+      "id": "related_topic_ring",
+      "kind": "ring",
+      "roles": [
+        "related_topic_r1",
+        "related_topic_r2"
+      ],
+      "types": [
+        "symmetric",
+        "irreflexive"
+      ]
+    },
+    {
+      "id": "source_subtypes_excl",
+      "kind": "subtypeSet",
+      "supertypeId": "source",
+      "subtypeRelationIds": [
+        "st_news_agency",
+        "st_blog",
+        "st_social_platform"
+      ],
+      "isExclusive": true,
+      "isExhaustive": false
+    },
+    {
+      "id": "entity_subtypes_excl",
+      "kind": "subtypeSet",
+      "supertypeId": "named_entity",
+      "subtypeRelationIds": [
+        "st_person",
+        "st_organization",
+        "st_location"
+      ],
+      "isExclusive": true,
+      "isExhaustive": false
+    },
+    {
+      "id": "article_subtypes_excl",
+      "kind": "subtypeSet",
+      "supertypeId": "article",
+      "subtypeRelationIds": [
+        "st_news_report",
+        "st_opinion"
+      ],
+      "isExclusive": true,
+      "isExhaustive": false
+    },
+    {
+      "id": "trust_score_range",
+      "kind": "value",
+      "objectTypeId": "trust_score_v",
+      "ranges": [
+        {
+          "min": 0,
+          "max": 1,
+          "minInclusive": true,
+          "maxInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "topic_trust_score_range",
+      "kind": "value",
+      "objectTypeId": "topic_trust_score_v",
+      "ranges": [
+        {
+          "min": 0,
+          "max": 1,
+          "minInclusive": true,
+          "maxInclusive": true
+        }
+      ]
+    },
+    {
+      "id": "verdict_score_values",
+      "kind": "value",
+      "objectTypeId": "verdict_score_v",
+      "ranges": [
+        {
+          "value": 1.0
+        },
+        {
+          "value": 0.75
+        },
+        {
+          "value": 0.5
+        },
+        {
+          "value": 0.25
+        },
+        {
+          "value": 0.0
+        }
+      ]
+    }
+  ],
+  "diagram": {
+    "name": "Core Relationships",
+    "shapes": {
+      "interested_in": {
+        "x": 230,
+        "y": 180,
+        "orientation": "horizontal"
+      },
+      "reports_on": {
+        "x": 430,
+        "y": 170,
+        "orientation": "horizontal"
+      },
+      "published_by": {
+        "x": 600,
+        "y": 235,
+        "orientation": "horizontal"
+      },
+      "written_by": {
+        "x": 600,
+        "y": 330,
+        "orientation": "horizontal"
+      },
+      "mentions": {
+        "x": 610,
+        "y": 435,
+        "orientation": "horizontal"
+      },
+      "makes_claim": {
+        "x": 900,
+        "y": 290,
+        "orientation": "horizontal"
+      },
+      "has_fact_check": {
+        "x": 1240,
+        "y": 290,
+        "orientation": "horizontal"
+      },
+      "article_has_url": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "article_has_date": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "source_has_name": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "author_has_name": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "topic_has_label": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "entity_has_label": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "claim_has_text": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "report_has_verdict": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "report_has_url": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "report_has_date": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "article_url": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "publication_date": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "source_name": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "author_name": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "topic_label": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "entity_label": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "claim_text": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "fact_check_verdict": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "review_url": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "review_date": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "user_profile": {
+        "x": 60,
+        "y": 230
+      },
+      "topic": {
+        "x": 390,
+        "y": 45
+      },
+      "article": {
+        "x": 390,
+        "y": 280
+      },
+      "source": {
+        "x": 760,
+        "y": 150
+      },
+      "news_agency": {
+        "x": 720,
+        "y": 20
+      },
+      "blog": {
+        "x": 880,
+        "y": 20
+      },
+      "social_platform": {
+        "x": 1040,
+        "y": 20
+      },
+      "author": {
+        "x": 760,
+        "y": 330
+      },
+      "named_entity": {
+        "x": 760,
+        "y": 495
+      },
+      "person": {
+        "x": 640,
+        "y": 625
+      },
+      "organization": {
+        "x": 800,
+        "y": 625
+      },
+      "location": {
+        "x": 960,
+        "y": 625
+      },
+      "claim": {
+        "x": 1090,
+        "y": 280
+      },
+      "fact_check_report": {
+        "x": 1430,
+        "y": 280
+      },
+      "article_type_news": {
+        "x": 200,
+        "y": 625
+      },
+      "article_type_opinion": {
+        "x": 400,
+        "y": 625
+      },
+      "fact_checker": {
+        "x": 1430,
+        "y": 500
+      },
+      "issued_by": {
+        "x": 1460,
+        "y": 395,
+        "orientation": "vertical"
+      },
+      "claim_about": {
+        "x": 960,
+        "y": 470,
+        "orientation": "horizontal"
+      },
+      "trust_assessment": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "verdict_category": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "bias_category": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "headline_v": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "language_code": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "homepage_v": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "trust_score_v": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "topic_trust_score_v": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "assessment_basis_v": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "verdict_score_v": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "article_has_headline": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "article_in_language": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "source_has_homepage": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "has_normalized_verdict": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "verdict_has_score": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "has_bias_rating": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "source_trust_score": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "assesses_source": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "assesses_topic": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "ta_topic_trust_score": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "ta_assessment_basis": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "checked_by": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "has_read": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "affiliated_with": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "based_in": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "located_in": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "sub_topic_of": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      },
+      "related_topic": {
+        "x": 0,
+        "y": 0,
+        "hidden": true
+      }
+    },
+    "pages": [
+      {
+        "name": "Attributes and Evidence",
+        "shapes": {
+          "article": {
+            "x": 120,
+            "y": 150
+          },
+          "source": {
+            "x": 700,
+            "y": 70
+          },
+          "author": {
+            "x": 700,
+            "y": 240
+          },
+          "topic": {
+            "x": 120,
+            "y": 450
+          },
+          "named_entity": {
+            "x": 700,
+            "y": 400
+          },
+          "claim": {
+            "x": 1040,
+            "y": 140
+          },
+          "fact_check_report": {
+            "x": 1390,
+            "y": 260
+          },
+          "article_url": {
+            "x": 370,
+            "y": 110
+          },
+          "publication_date": {
+            "x": 370,
+            "y": 210
+          },
+          "topic_label": {
+            "x": 370,
+            "y": 450
+          },
+          "source_name": {
+            "x": 930,
+            "y": 40
+          },
+          "author_name": {
+            "x": 930,
+            "y": 240
+          },
+          "entity_label": {
+            "x": 930,
+            "y": 410
+          },
+          "claim_text": {
+            "x": 1180,
+            "y": 80
+          },
+          "fact_check_verdict": {
+            "x": 1620,
+            "y": 120
+          },
+          "review_url": {
+            "x": 1620,
+            "y": 260
+          },
+          "review_date": {
+            "x": 1620,
+            "y": 400
+          },
+          "article_has_url": {
+            "x": 240,
+            "y": 100
+          },
+          "article_has_date": {
+            "x": 240,
+            "y": 210
+          },
+          "topic_has_label": {
+            "x": 240,
+            "y": 440
+          },
+          "source_has_name": {
+            "x": 800,
+            "y": 10
+          },
+          "author_has_name": {
+            "x": 800,
+            "y": 220
+          },
+          "entity_has_label": {
+            "x": 800,
+            "y": 390
+          },
+          "claim_has_text": {
+            "x": 1100,
+            "y": 65
+          },
+          "report_has_verdict": {
+            "x": 1450,
+            "y": 100
+          },
+          "report_has_url": {
+            "x": 1450,
+            "y": 250
+          },
+          "report_has_date": {
+            "x": 1450,
+            "y": 390
+          },
+          "organization": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "location": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "social_platform": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "person": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "user_profile": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "blog": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "news_agency": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "published_by": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "mentions": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "has_fact_check": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "reports_on": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "makes_claim": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "interested_in": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "written_by": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "headline_v": {
+            "x": 370,
+            "y": 10
+          },
+          "article_has_headline": {
+            "x": 240,
+            "y": 15
+          },
+          "language_code": {
+            "x": 370,
+            "y": 290
+          },
+          "article_in_language": {
+            "x": 240,
+            "y": 290
+          },
+          "homepage_v": {
+            "x": 930,
+            "y": 140
+          },
+          "source_has_homepage": {
+            "x": 800,
+            "y": 125
+          },
+          "article_type_news": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "article_type_opinion": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "fact_checker": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "trust_assessment": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "verdict_category": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "bias_category": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "trust_score_v": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "topic_trust_score_v": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "assessment_basis_v": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "verdict_score_v": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "claim_about": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "issued_by": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "has_normalized_verdict": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "verdict_has_score": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "has_bias_rating": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "source_trust_score": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "assesses_source": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "assesses_topic": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "ta_topic_trust_score": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "ta_assessment_basis": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "checked_by": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "has_read": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "affiliated_with": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "based_in": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "located_in": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "sub_topic_of": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "related_topic": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          }
+        }
+      },
+      {
+        "name": "Trust and Verdicts",
+        "shapes": {
+          "source": {
+            "x": 80,
+            "y": 260
+          },
+          "topic": {
+            "x": 80,
+            "y": 560
+          },
+          "trust_assessment": {
+            "x": 520,
+            "y": 410
+          },
+          "assesses_source": {
+            "x": 300,
+            "y": 330,
+            "orientation": "horizontal"
+          },
+          "assesses_topic": {
+            "x": 300,
+            "y": 500,
+            "orientation": "horizontal"
+          },
+          "topic_trust_score_v": {
+            "x": 900,
+            "y": 330
+          },
+          "ta_topic_trust_score": {
+            "x": 730,
+            "y": 340,
+            "orientation": "horizontal"
+          },
+          "assessment_basis_v": {
+            "x": 900,
+            "y": 500
+          },
+          "ta_assessment_basis": {
+            "x": 730,
+            "y": 490,
+            "orientation": "horizontal"
+          },
+          "trust_score_v": {
+            "x": 520,
+            "y": 160
+          },
+          "source_trust_score": {
+            "x": 300,
+            "y": 170,
+            "orientation": "horizontal"
+          },
+          "bias_category": {
+            "x": 520,
+            "y": 30
+          },
+          "has_bias_rating": {
+            "x": 300,
+            "y": 40,
+            "orientation": "horizontal"
+          },
+          "fact_check_report": {
+            "x": 1150,
+            "y": 60
+          },
+          "verdict_category": {
+            "x": 1550,
+            "y": 60
+          },
+          "has_normalized_verdict": {
+            "x": 1350,
+            "y": 70,
+            "orientation": "horizontal"
+          },
+          "verdict_score_v": {
+            "x": 1550,
+            "y": 330
+          },
+          "verdict_has_score": {
+            "x": 1580,
+            "y": 200,
+            "orientation": "vertical"
+          },
+          "fact_checker": {
+            "x": 1150,
+            "y": 330
+          },
+          "issued_by": {
+            "x": 1180,
+            "y": 200,
+            "orientation": "vertical"
+          },
+          "article": {
+            "x": 1150,
+            "y": 600
+          },
+          "checked_by": {
+            "x": 1180,
+            "y": 470,
+            "orientation": "vertical"
+          },
+          "user_profile": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "news_agency": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "blog": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "social_platform": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "author": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "named_entity": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "person": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "organization": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "location": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "claim": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "article_url": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "publication_date": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "source_name": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "author_name": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "topic_label": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "entity_label": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "claim_text": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "fact_check_verdict": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "review_url": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "review_date": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "article_type_news": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "article_type_opinion": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "headline_v": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "language_code": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "homepage_v": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "interested_in": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "reports_on": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "published_by": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "written_by": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "mentions": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "makes_claim": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "has_fact_check": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "article_has_url": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "article_has_date": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "source_has_name": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "author_has_name": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "topic_has_label": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "entity_has_label": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "claim_has_text": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "report_has_verdict": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "report_has_url": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "report_has_date": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "article_has_headline": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "article_in_language": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "source_has_homepage": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "claim_about": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "has_read": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "affiliated_with": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "based_in": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "located_in": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "sub_topic_of": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "related_topic": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          }
+        }
+      },
+      {
+        "name": "Readers and Context",
+        "shapes": {
+          "user_profile": {
+            "x": 80,
+            "y": 120
+          },
+          "article": {
+            "x": 520,
+            "y": 120
+          },
+          "topic": {
+            "x": 80,
+            "y": 420
+          },
+          "has_read": {
+            "x": 300,
+            "y": 130,
+            "orientation": "horizontal"
+          },
+          "interested_in": {
+            "x": 110,
+            "y": 270,
+            "orientation": "vertical"
+          },
+          "sub_topic_of": {
+            "x": 240,
+            "y": 580,
+            "orientation": "horizontal"
+          },
+          "related_topic": {
+            "x": 300,
+            "y": 430,
+            "orientation": "horizontal"
+          },
+          "author": {
+            "x": 900,
+            "y": 120
+          },
+          "source": {
+            "x": 900,
+            "y": 420
+          },
+          "affiliated_with": {
+            "x": 930,
+            "y": 270,
+            "orientation": "vertical"
+          },
+          "location": {
+            "x": 1300,
+            "y": 420
+          },
+          "based_in": {
+            "x": 1100,
+            "y": 430,
+            "orientation": "horizontal"
+          },
+          "located_in": {
+            "x": 1140,
+            "y": 580,
+            "orientation": "horizontal"
+          },
+          "news_agency": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "blog": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "social_platform": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "named_entity": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "person": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "organization": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "claim": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "fact_check_report": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "article_url": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "publication_date": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "source_name": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "author_name": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "topic_label": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "entity_label": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "claim_text": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "fact_check_verdict": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "review_url": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "review_date": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "article_type_news": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "article_type_opinion": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "fact_checker": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "trust_assessment": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "verdict_category": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "bias_category": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "headline_v": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "language_code": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "homepage_v": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "trust_score_v": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "topic_trust_score_v": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "assessment_basis_v": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "verdict_score_v": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "reports_on": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "published_by": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "written_by": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "mentions": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "makes_claim": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "has_fact_check": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "article_has_url": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "article_has_date": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "source_has_name": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "author_has_name": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "topic_has_label": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "entity_has_label": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "claim_has_text": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "report_has_verdict": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "report_has_url": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "report_has_date": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "article_has_headline": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "article_in_language": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "source_has_homepage": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "claim_about": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "issued_by": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "has_normalized_verdict": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "verdict_has_score": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "has_bias_rating": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "source_trust_score": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "assesses_source": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "assesses_topic": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "ta_topic_trust_score": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "ta_assessment_basis": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          },
+          "checked_by": {
+            "x": 0,
+            "y": 0,
+            "hidden": true
+          }
+        }
+      }
+    ]
+  },
+  "meta": {
+    "x-purpose": "ORM 2 conceptual model for NewsCred, aligned with ontology/newscred-ontology.ttl (namespace https://w3id.org/newscred/ontology#) and shapes/newscred-shapes.ttl. Each element's meta.uri names the OWL class or property it maps to.",
+    "x-scopeNote": "Missing fact-check data does not imply a false claim. All sources, articles and fact-check reports in the prototype are synthetic test records.",
+    "x-implementationNote": "Mandatory and uniqueness constraints follow the OWL cardinality restrictions and SHACL minCount/maxCount. Derived fact types (trust scores, checkedBy) are computed by metrics.py or the OWL property chain, never entered by hand. Defined OWL classes (e.g. LowTrustSource, FlaggedArticle) are reasoning results, not ORM subtypes.",
+    "description": "Authors: Ummualkhair and Nour. ISM 601 Introduction to Web Science, The British University in Egypt, 2026/27."
+  }
+}

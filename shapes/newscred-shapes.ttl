@@ -1,0 +1,122 @@
+@prefix sh:     <http://www.w3.org/ns/shacl#> .
+@prefix nc:     <https://w3id.org/newscred/ontology#> .
+@prefix nsh:    <https://w3id.org/newscred/shapes#> .
+@prefix rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl:    <http://www.w3.org/2002/07/owl#> .
+
+# SHACL closes the world that OWL leaves open: OWL cardinality restrictions never flag a MISSING value
+# (it may exist somewhere), so required fields, formats and value ranges are checked here.
+
+nsh:ArticleShape a sh:NodeShape ;
+    sh:targetClass nc:Article ;
+    sh:property [
+        sh:path nc:headline ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:minLength 10 ;
+        sh:message "An article needs exactly one headline of at least 10 characters." ] ;
+    sh:property [
+        sh:path nc:publishedBy ; sh:minCount 1 ; sh:maxCount 1 ; sh:class nc:Source ;
+        sh:message "An article must be published by exactly one Source." ] ;
+    sh:property [
+        sh:path nc:reportsOn ; sh:minCount 1 ; sh:class nc:Topic ;
+        sh:message "An article must report on at least one Topic." ] ;
+    sh:property [
+        sh:path nc:publicationDate ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:dateTime ;
+        sh:message "An article needs one xsd:dateTime publication date." ] ;
+    sh:property [
+        sh:path nc:articleURL ; sh:minCount 1 ; sh:datatype xsd:anyURI ; sh:pattern "^https?://" ;
+        sh:message "Article URL must be an http(s) URI." ] ;
+    sh:property [
+        sh:path nc:writtenBy ; sh:class nc:Author ] ;
+    sh:property [
+        sh:path nc:makesClaim ; sh:class nc:Claim ] .
+
+nsh:ClaimShape a sh:NodeShape ;
+    sh:targetClass nc:Claim ;
+    sh:property [
+        sh:path nc:claimText ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:minLength 10 ;
+        sh:message "A claim needs exactly one claim text." ] ;
+    sh:property [
+        sh:path [ sh:inversePath nc:makesClaim ] ; sh:minCount 1 ;
+        sh:message "Every claim must be made in at least one article (no orphan claims)." ] ;
+    sh:property [
+        sh:path nc:hasFactCheck ; sh:class nc:FactCheckReport ] .
+
+nsh:FactCheckReportShape a sh:NodeShape ;
+    sh:targetClass nc:FactCheckReport ;
+    sh:property [
+        sh:path nc:issuedBy ; sh:minCount 1 ; sh:maxCount 1 ; sh:class nc:FactChecker ;
+        sh:message "A fact-check report must be issued by exactly one FactChecker." ] ;
+    sh:property [
+        sh:path [ sh:inversePath nc:hasFactCheck ] ; sh:minCount 1 ; sh:maxCount 1 ;
+        sh:message "A fact-check report must review exactly one claim." ] ;
+    sh:property [
+        sh:path nc:reviewURL ; sh:minCount 1 ; sh:datatype xsd:anyURI ; sh:pattern "^https?://" ;
+        sh:message "A fact-check report needs an http(s) review URL (traceability)." ] ;
+    sh:property [
+        sh:path nc:reviewDate ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:dateTime ] ;
+    sh:property [
+        sh:path nc:reportedVerdict ; sh:minCount 1 ; sh:datatype xsd:string ;
+        sh:message "Keep the fact-checker's original rating text." ] ;
+    sh:property [
+        sh:path nc:hasNormalizedVerdict ; sh:minCount 1 ; sh:maxCount 1 ;
+        sh:in ( nc:Verdict_True nc:Verdict_MostlyTrue nc:Verdict_Mixture nc:Verdict_MostlyFalse nc:Verdict_False nc:Verdict_Unproven ) ;
+        sh:message "Normalised verdict must be one of the six VerdictCategory individuals." ] ;
+    sh:sparql [
+        a sh:SPARQLConstraint ;
+        sh:message "A fact-check cannot be dated before the article that made the claim was published." ;
+        sh:prefixes nsh:prefixes ;
+        sh:select """
+            SELECT $this ?reviewDate ?publicationDate WHERE {
+              ?claim nc:hasFactCheck $this .
+              ?article nc:makesClaim ?claim ; nc:publicationDate ?publicationDate .
+              $this nc:reviewDate ?reviewDate .
+              FILTER (?reviewDate < ?publicationDate)
+            }""" ] .
+
+nsh:SourceShape a sh:NodeShape ;
+    sh:targetClass nc:Source ;
+    sh:property [
+        sh:path rdfs:label ; sh:minCount 1 ] ;
+    sh:property [
+        sh:path nc:trustScore ; sh:maxCount 1 ; sh:datatype xsd:float ;
+        sh:minInclusive 0.0 ; sh:maxInclusive 1.0 ;
+        sh:message "trustScore must be a single xsd:float in [0, 1]." ] ;
+    sh:property [
+        sh:path nc:hasBiasRating ; sh:maxCount 1 ; sh:class nc:BiasCategory ] ;
+    sh:property [
+        sh:path nc:basedIn ; sh:class nc:Location ] .
+
+nsh:TrustAssessmentShape a sh:NodeShape ;
+    sh:targetClass nc:TrustAssessment ;
+    sh:property [ sh:path nc:assessesSource ; sh:minCount 1 ; sh:maxCount 1 ; sh:class nc:Source ] ;
+    sh:property [ sh:path nc:assessesTopic ; sh:minCount 1 ; sh:maxCount 1 ; sh:class nc:Topic ] ;
+    sh:property [
+        sh:path nc:topicTrustScore ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:float ;
+        sh:minInclusive 0.0 ; sh:maxInclusive 1.0 ] ;
+    sh:property [
+        sh:path nc:assessmentBasis ; sh:minCount 1 ; sh:datatype xsd:nonNegativeInteger ] .
+
+nsh:UserProfileShape a sh:NodeShape ;
+    sh:targetClass nc:UserProfile ;
+    sh:property [
+        sh:path nc:userInterest ; sh:minCount 1 ; sh:class nc:Topic ;
+        sh:message "A user profile needs at least one topic interest." ] ;
+    sh:property [ sh:path nc:hasRead ; sh:class nc:Article ] ;
+    sh:property [ sh:path nc:isSynthetic ; sh:hasValue true ;
+        sh:message "Prototype user profiles must be marked as synthetic test data." ] .
+
+nsh:TopicShape a sh:NodeShape ;
+    sh:targetClass nc:Topic ;
+    sh:property [
+        sh:path rdfs:label ; sh:minCount 1 ; sh:uniqueLang true ;
+        sh:message "A topic needs a label, at most one per language." ] ;
+    sh:sparql [
+        a sh:SPARQLConstraint ;
+        sh:message "Topic hierarchy must not contain cycles." ;
+        sh:prefixes nsh:prefixes ;
+        sh:select "SELECT $this WHERE { $this nc:subTopicOf+ $this . }" ] .
+
+nsh:prefixes a owl:Ontology ;
+    sh:declare [ sh:prefix "nc" ; sh:namespace "https://w3id.org/newscred/ontology#"^^xsd:anyURI ] .
+

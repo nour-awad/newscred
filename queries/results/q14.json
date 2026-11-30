@@ -1,0 +1,19 @@
+{
+  "kind": "SELECT",
+  "variables": [
+    "claimText",
+    "headline",
+    "sourceName",
+    "supporting",
+    "disputing"
+  ],
+  "rows": [
+    {
+      "claimText": "The ransomware attack disrupted the systems of twelve hospitals.",
+      "headline": "Ransomware attack disrupts regional hospital systems",
+      "sourceName": "TechPulse Blog",
+      "supporting": "1",
+      "disputing": "1"
+    }
+  ]
+}

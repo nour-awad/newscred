@@ -1,0 +1,24 @@
+# title: News reporting connected to a place, including places inside it, opinion pieces removed (CQ4)
+# type: SELECT
+# features: alternative path (|), inverse path (^), sequence path (/), zero-or-more path (*), MINUS, EXISTS in BIND, IF, GROUP BY, GROUP_CONCAT, ORDER BY, LIMIT
+# param: place | Location | res:location/egypt
+# description: An article is connected to a place when it mentions the place, or when one of its claims is about the place
+#              (reached backwards through ^claimMadeIn), or when either target is located inside the place at any depth
+#              (locatedIn*). MINUS removes opinion articles so only straight reporting is listed. The warning column comes
+#              from the inferred class FlaggedArticle.
+SELECT ?headline ?sourceName ?published
+       (GROUP_CONCAT(DISTINCT ?via; separator=", ") AS ?connectedThrough) ?warning
+WHERE {
+  #PARAMS
+  ?article (nc:mentions|^nc:claimMadeIn/nc:claimAbout) ?target .
+  ?target nc:locatedIn* ?place ;
+          rdfs:label ?via . FILTER (lang(?via) = "en")
+  ?article nc:headline ?headline ;
+           nc:publicationDate ?published ;
+           nc:publishedBy/rdfs:label ?sourceName .
+  MINUS { ?article a nc:OpinionArticle }
+  BIND (IF(EXISTS { ?article a nc:FlaggedArticle }, "disputed claim", "") AS ?warning)
+}
+GROUP BY ?headline ?sourceName ?published ?warning
+ORDER BY DESC(?published)
+LIMIT 15

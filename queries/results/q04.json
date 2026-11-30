@@ -1,0 +1,35 @@
+{
+  "kind": "SELECT",
+  "variables": [
+    "claim",
+    "claimText",
+    "headline",
+    "sourceName"
+  ],
+  "rows": [
+    {
+      "claim": "https://w3id.org/newscred/resource/claim/c29",
+      "claimText": "Analysts expect oil prices to fall next quarter.",
+      "headline": "Oil prices and the energy transition outlook",
+      "sourceName": "Global Brief Agency"
+    },
+    {
+      "claim": "https://w3id.org/newscred/resource/claim/c28",
+      "claimText": "The amendment would require companies to report data breaches within 72 hours.",
+      "headline": "Parliament debates data protection amendment",
+      "sourceName": "Nile Wire Agency"
+    },
+    {
+      "claim": "https://w3id.org/newscred/resource/claim/c18",
+      "claimText": "An open-source AI model achieved the top score on a reasoning benchmark.",
+      "headline": "Open-source AI model tops reasoning benchmark",
+      "sourceName": "TechPulse Blog"
+    },
+    {
+      "claim": "https://w3id.org/newscred/resource/claim/c30",
+      "claimText": "The new bike lanes will be completed by 2027.",
+      "headline": "City council approves new bike lanes in Alexandria",
+      "sourceName": "Truthline Social"
+    }
+  ]
+}

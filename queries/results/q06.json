@@ -1,0 +1,77 @@
+{
+  "kind": "SELECT",
+  "variables": [
+    "source",
+    "sourceName",
+    "trustScore",
+    "articles",
+    "checkedClaims",
+    "negativeReports"
+  ],
+  "rows": [
+    {
+      "source": "https://w3id.org/newscred/resource/source/daily-spark",
+      "sourceName": "Daily Spark Blog",
+      "trustScore": "0.167",
+      "articles": "3",
+      "checkedClaims": "5",
+      "negativeReports": "4"
+    },
+    {
+      "source": "https://w3id.org/newscred/resource/source/viral-feed",
+      "sourceName": "Viral Feed",
+      "trustScore": "0.2",
+      "articles": "2",
+      "checkedClaims": "3",
+      "negativeReports": "3"
+    },
+    {
+      "source": "https://w3id.org/newscred/resource/source/pharos-health",
+      "sourceName": "Pharos Health Blog",
+      "trustScore": "0.438",
+      "articles": "2",
+      "checkedClaims": "2",
+      "negativeReports": "1"
+    },
+    {
+      "source": "https://w3id.org/newscred/resource/source/techpulse",
+      "sourceName": "TechPulse Blog",
+      "trustScore": "0.5",
+      "articles": "3",
+      "checkedClaims": "2",
+      "negativeReports": "1"
+    },
+    {
+      "source": "https://w3id.org/newscred/resource/source/truthline",
+      "sourceName": "Truthline Social",
+      "trustScore": "0.5",
+      "articles": "2",
+      "checkedClaims": "2",
+      "negativeReports": "1"
+    },
+    {
+      "source": "https://w3id.org/newscred/resource/source/global-brief",
+      "sourceName": "Global Brief Agency",
+      "trustScore": "0.583",
+      "articles": "4",
+      "checkedClaims": "4",
+      "negativeReports": "1"
+    },
+    {
+      "source": "https://w3id.org/newscred/resource/source/meridian-press",
+      "sourceName": "Meridian Press Agency",
+      "trustScore": "0.75",
+      "articles": "4",
+      "checkedClaims": "4",
+      "negativeReports": "0"
+    },
+    {
+      "source": "https://w3id.org/newscred/resource/source/nile-wire",
+      "sourceName": "Nile Wire Agency",
+      "trustScore": "0.833",
+      "articles": "4",
+      "checkedClaims": "4",
+      "negativeReports": "0"
+    }
+  ]
+}

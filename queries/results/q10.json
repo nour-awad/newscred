@@ -1,0 +1,793 @@
+{
+  "kind": "DESCRIBE",
+  "variables": [
+    "subject",
+    "predicate",
+    "object"
+  ],
+  "rows": [
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--health",
+      "predicate": "https://w3id.org/newscred/ontology#assessesTopic",
+      "object": "https://w3id.org/newscred/resource/topic/health"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--space",
+      "predicate": "https://w3id.org/newscred/ontology#assessesTopic",
+      "object": "https://w3id.org/newscred/resource/topic/space"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--energy",
+      "predicate": "http://www.w3.org/ns/prov#wasGeneratedBy",
+      "object": "https://w3id.org/newscred/resource/activity/trust-metric-v1"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/global-brief",
+      "predicate": "https://w3id.org/newscred/ontology#basedIn",
+      "object": "https://w3id.org/newscred/resource/location/united-states"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--science",
+      "predicate": "http://www.w3.org/2000/01/rdf-schema#label",
+      "object": "Trust of global-brief on science"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--science",
+      "predicate": "https://w3id.org/newscred/ontology#topicTrustScore",
+      "object": "0.583"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--economy",
+      "predicate": "http://www.w3.org/2000/01/rdf-schema#label",
+      "object": "Trust of global-brief on economy"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/global-brief",
+      "predicate": "https://w3id.org/newscred/ontology#publishes",
+      "object": "https://w3id.org/newscred/resource/article/a10"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--space",
+      "predicate": "http://www.w3.org/2000/01/rdf-schema#label",
+      "object": "Trust of global-brief on space"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--economy",
+      "predicate": "http://www.w3.org/ns/prov#wasGeneratedBy",
+      "object": "https://w3id.org/newscred/resource/activity/trust-metric-v1"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--space",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://w3id.org/newscred/ontology#TrustAssessment"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--energy",
+      "predicate": "https://w3id.org/newscred/ontology#topicTrustScore",
+      "object": "0.583"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--health",
+      "predicate": "http://www.w3.org/2000/01/rdf-schema#label",
+      "object": "Trust of global-brief on health"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--economy",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://w3id.org/newscred/ontology#TrustAssessment"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--health",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "http://www.w3.org/2002/07/owl#NamedIndividual"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/global-brief",
+      "predicate": "http://www.w3.org/2004/02/skos/core#note",
+      "object": "Bias rating source: Synthetic media-bias panel (test data)"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--economy",
+      "predicate": "https://w3id.org/newscred/ontology#topicTrustScore",
+      "object": "0.688"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/global-brief",
+      "predicate": "https://w3id.org/newscred/ontology#hasBiasRating",
+      "object": "https://w3id.org/newscred/ontology#Bias_LeanRight"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--economy",
+      "predicate": "https://w3id.org/newscred/ontology#assessesSource",
+      "object": "https://w3id.org/newscred/resource/source/global-brief"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--science",
+      "predicate": "https://w3id.org/newscred/ontology#assessmentBasis",
+      "object": "1"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--space",
+      "predicate": "https://w3id.org/newscred/ontology#assessesSource",
+      "object": "https://w3id.org/newscred/resource/source/global-brief"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--energy",
+      "predicate": "https://w3id.org/newscred/ontology#assessesSource",
+      "object": "https://w3id.org/newscred/resource/source/global-brief"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/global-brief",
+      "predicate": "https://w3id.org/newscred/ontology#homepage",
+      "object": "https://global-brief.example.org"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--nutrition",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://w3id.org/newscred/ontology#TrustAssessment"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--nutrition",
+      "predicate": "https://w3id.org/newscred/ontology#topicTrustScore",
+      "object": "0.333"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/global-brief",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "http://www.w3.org/2002/07/owl#NamedIndividual"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--nutrition",
+      "predicate": "https://w3id.org/newscred/ontology#assessesSource",
+      "object": "https://w3id.org/newscred/resource/source/global-brief"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/global-brief",
+      "predicate": "https://w3id.org/newscred/ontology#hasTrustAssessment",
+      "object": "https://w3id.org/newscred/resource/assessment/global-brief--space"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--nutrition",
+      "predicate": "https://w3id.org/newscred/ontology#assessesTopic",
+      "object": "https://w3id.org/newscred/resource/topic/nutrition"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/global-brief",
+      "predicate": "https://w3id.org/newscred/ontology#publishes",
+      "object": "https://w3id.org/newscred/resource/article/a08"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--energy",
+      "predicate": "https://w3id.org/newscred/ontology#isSynthetic",
+      "object": "true"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--space",
+      "predicate": "https://w3id.org/newscred/ontology#isSynthetic",
+      "object": "true"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--energy",
+      "predicate": "https://w3id.org/newscred/ontology#assessmentBasis",
+      "object": "1"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/global-brief",
+      "predicate": "https://w3id.org/newscred/ontology#hasTrustAssessment",
+      "object": "https://w3id.org/newscred/resource/assessment/global-brief--nutrition"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/global-brief",
+      "predicate": "https://w3id.org/newscred/ontology#hasTrustAssessment",
+      "object": "https://w3id.org/newscred/resource/assessment/global-brief--economy"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/global-brief",
+      "predicate": "http://www.w3.org/2000/01/rdf-schema#label",
+      "object": "Global Brief Agency"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--nutrition",
+      "predicate": "https://w3id.org/newscred/ontology#isSynthetic",
+      "object": "true"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--economy",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "http://www.w3.org/2002/07/owl#NamedIndividual"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/global-brief",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://w3id.org/newscred/ontology#Source"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/global-brief",
+      "predicate": "https://w3id.org/newscred/ontology#basedIn",
+      "object": "https://w3id.org/newscred/resource/location/north-america"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--science",
+      "predicate": "https://w3id.org/newscred/ontology#assessesTopic",
+      "object": "https://w3id.org/newscred/resource/topic/science"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/global-brief",
+      "predicate": "https://w3id.org/newscred/ontology#sourceRecordID",
+      "object": "sources:global-brief"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/global-brief",
+      "predicate": "https://w3id.org/newscred/ontology#wasDerivedFromDataset",
+      "object": "https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--energy",
+      "predicate": "https://w3id.org/newscred/ontology#assessesTopic",
+      "object": "https://w3id.org/newscred/resource/topic/energy"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--space",
+      "predicate": "http://www.w3.org/ns/prov#wasGeneratedBy",
+      "object": "https://w3id.org/newscred/resource/activity/trust-metric-v1"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--health",
+      "predicate": "https://w3id.org/newscred/ontology#topicTrustScore",
+      "object": "0.333"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--nutrition",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "http://www.w3.org/2002/07/owl#NamedIndividual"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--science",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://w3id.org/newscred/ontology#TrustAssessment"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--health",
+      "predicate": "https://w3id.org/newscred/ontology#assessesSource",
+      "object": "https://w3id.org/newscred/resource/source/global-brief"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--space",
+      "predicate": "https://w3id.org/newscred/ontology#topicTrustScore",
+      "object": "0.583"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/global-brief",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://w3id.org/newscred/ontology#NewsAgency"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/global-brief",
+      "predicate": "https://w3id.org/newscred/ontology#hasTrustAssessment",
+      "object": "https://w3id.org/newscred/resource/assessment/global-brief--science"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--science",
+      "predicate": "https://w3id.org/newscred/ontology#assessesSource",
+      "object": "https://w3id.org/newscred/resource/source/global-brief"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--nutrition",
+      "predicate": "http://www.w3.org/ns/prov#wasGeneratedBy",
+      "object": "https://w3id.org/newscred/resource/activity/trust-metric-v1"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--health",
+      "predicate": "https://w3id.org/newscred/ontology#assessmentBasis",
+      "object": "1"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--energy",
+      "predicate": "http://www.w3.org/2000/01/rdf-schema#label",
+      "object": "Trust of global-brief on energy"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--health",
+      "predicate": "https://w3id.org/newscred/ontology#isSynthetic",
+      "object": "true"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/global-brief",
+      "predicate": "https://w3id.org/newscred/ontology#hasTrustAssessment",
+      "object": "https://w3id.org/newscred/resource/assessment/global-brief--health"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--energy",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://w3id.org/newscred/ontology#TrustAssessment"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--science",
+      "predicate": "https://w3id.org/newscred/ontology#isSynthetic",
+      "object": "true"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/global-brief",
+      "predicate": "https://w3id.org/newscred/ontology#trustScore",
+      "object": "0.583"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/global-brief",
+      "predicate": "https://w3id.org/newscred/ontology#publishes",
+      "object": "https://w3id.org/newscred/resource/article/a11"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--space",
+      "predicate": "https://w3id.org/newscred/ontology#assessmentBasis",
+      "object": "1"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/global-brief",
+      "predicate": "https://w3id.org/newscred/ontology#isSynthetic",
+      "object": "true"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/global-brief",
+      "predicate": "https://w3id.org/newscred/ontology#basedIn",
+      "object": "https://w3id.org/newscred/resource/location/new-york-city"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--science",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "http://www.w3.org/2002/07/owl#NamedIndividual"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/global-brief",
+      "predicate": "https://w3id.org/newscred/ontology#publishes",
+      "object": "https://w3id.org/newscred/resource/article/a09"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/global-brief",
+      "predicate": "https://w3id.org/newscred/ontology#hasTrustAssessment",
+      "object": "https://w3id.org/newscred/resource/assessment/global-brief--energy"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--health",
+      "predicate": "http://www.w3.org/ns/prov#wasGeneratedBy",
+      "object": "https://w3id.org/newscred/resource/activity/trust-metric-v1"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--nutrition",
+      "predicate": "https://w3id.org/newscred/ontology#assessmentBasis",
+      "object": "1"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--science",
+      "predicate": "http://www.w3.org/ns/prov#wasGeneratedBy",
+      "object": "https://w3id.org/newscred/resource/activity/trust-metric-v1"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--space",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "http://www.w3.org/2002/07/owl#NamedIndividual"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--economy",
+      "predicate": "https://w3id.org/newscred/ontology#isSynthetic",
+      "object": "true"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--energy",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "http://www.w3.org/2002/07/owl#NamedIndividual"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--economy",
+      "predicate": "https://w3id.org/newscred/ontology#assessmentBasis",
+      "object": "2"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--health",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://w3id.org/newscred/ontology#TrustAssessment"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--nutrition",
+      "predicate": "http://www.w3.org/2000/01/rdf-schema#label",
+      "object": "Trust of global-brief on nutrition"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--economy",
+      "predicate": "https://w3id.org/newscred/ontology#assessesTopic",
+      "object": "https://w3id.org/newscred/resource/topic/economy"
+    }
+  ],
+  "turtle": "@prefix nc: <https://w3id.org/newscred/ontology#> .\n@prefix owl: <http://www.w3.org/2002/07/owl#> .\n@prefix prov: <http://www.w3.org/ns/prov#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix skos: <http://www.w3.org/2004/02/skos/core#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n<https://w3id.org/newscred/resource/assessment/global-brief--economy> a owl:NamedIndividual,\n        nc:TrustAssessment ;\n    rdfs:label \"Trust of global-brief on economy\"@en ;\n    prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;\n    nc:assessesSource <https://w3id.org/newscred/resource/source/global-brief> ;\n    nc:assessesTopic <https://w3id.org/newscred/resource/topic/economy> ;\n    nc:assessmentBasis \"2\"^^xsd:nonNegativeInteger ;\n    nc:isSynthetic true ;\n    nc:topicTrustScore \"0.688\"^^xsd:float .\n\n<https://w3id.org/newscred/resource/assessment/global-brief--energy> a owl:NamedIndividual,\n        nc:TrustAssessment ;\n    rdfs:label \"Trust of global-brief on energy\"@en ;\n    prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;\n    nc:assessesSource <https://w3id.org/newscred/resource/source/global-brief> ;\n    nc:assessesTopic <https://w3id.org/newscred/resource/topic/energy> ;\n    nc:assessmentBasis \"1\"^^xsd:nonNegativeInteger ;\n    nc:isSynthetic true ;\n    nc:topicTrustScore \"0.583\"^^xsd:float .\n\n<https://w3id.org/newscred/resource/assessment/global-brief--health> a owl:NamedIndividual,\n        nc:TrustAssessment ;\n    rdfs:label \"Trust of global-brief on health\"@en ;\n    prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;\n    nc:assessesSource <https://w3id.org/newscred/resource/source/global-brief> ;\n    nc:assessesTopic <https://w3id.org/newscred/resource/topic/health> ;\n    nc:assessmentBasis \"1\"^^xsd:nonNegativeInteger ;\n    nc:isSynthetic true ;\n    nc:topicTrustScore \"0.333\"^^xsd:float .\n\n<https://w3id.org/newscred/resource/assessment/global-brief--nutrition> a owl:NamedIndividual,\n        nc:TrustAssessment ;\n    rdfs:label \"Trust of global-brief on nutrition\"@en ;\n    prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;\n    nc:assessesSource <https://w3id.org/newscred/resource/source/global-brief> ;\n    nc:assessesTopic <https://w3id.org/newscred/resource/topic/nutrition> ;\n    nc:assessmentBasis \"1\"^^xsd:nonNegativeInteger ;\n    nc:isSynthetic true ;\n    nc:topicTrustScore \"0.333\"^^xsd:float .\n\n<https://w3id.org/newscred/resource/assessment/global-brief--science> a owl:NamedIndividual,\n        nc:TrustAssessment ;\n    rdfs:label \"Trust of global-brief on science\"@en ;\n    prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;\n    nc:assessesSource <https://w3id.org/newscred/resource/source/global-brief> ;\n    nc:assessesTopic <https://w3id.org/newscred/resource/topic/science> ;\n    nc:assessmentBasis \"1\"^^xsd:nonNegativeInteger ;\n    nc:isSynthetic true ;\n    nc:topicTrustScore \"0.583\"^^xsd:float .\n\n<https://w3id.org/newscred/resource/assessment/global-brief--space> a owl:NamedIndividual,\n        nc:TrustAssessment ;\n    rdfs:label \"Trust of global-brief on space\"@en ;\n    prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;\n    nc:assessesSource <https://w3id.org/newscred/resource/source/global-brief> ;\n    nc:assessesTopic <https://w3id.org/newscred/resource/topic/space> ;\n    nc:assessmentBasis \"1\"^^xsd:nonNegativeInteger ;\n    nc:isSynthetic true ;\n    nc:topicTrustScore \"0.583\"^^xsd:float .\n\n<https://w3id.org/newscred/resource/source/global-brief> a owl:NamedIndividual,\n        nc:NewsAgency,\n        nc:Source ;\n    rdfs:label \"Global Brief Agency\"@en ;\n    skos:note \"Bias rating source: Synthetic media-bias panel (test data)\"@en ;\n    nc:basedIn <https://w3id.org/newscred/resource/location/new-york-city>,\n        <https://w3id.org/newscred/resource/location/north-america>,\n        <https://w3id.org/newscred/resource/location/united-states> ;\n    nc:hasBiasRating nc:Bias_LeanRight ;\n    nc:hasTrustAssessment <https://w3id.org/newscred/resource/assessment/global-brief--economy>,\n        <https://w3id.org/newscred/resource/assessment/global-brief--energy>,\n        <https://w3id.org/newscred/resource/assessment/global-brief--health>,\n        <https://w3id.org/newscred/resource/assessment/global-brief--nutrition>,\n        <https://w3id.org/newscred/resource/assessment/global-brief--science>,\n        <https://w3id.org/newscred/resource/assessment/global-brief--space> ;\n    nc:homepage \"https://global-brief.example.org\"^^xsd:anyURI ;\n    nc:isSynthetic true ;\n    nc:publishes <https://w3id.org/newscred/resource/article/a08>,\n        <https://w3id.org/newscred/resource/article/a09>,\n        <https://w3id.org/newscred/resource/article/a10>,\n        <https://w3id.org/newscred/resource/article/a11> ;\n    nc:sourceRecordID \"sources:global-brief\" ;\n    nc:trustScore \"0.583\"^^xsd:float ;\n    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .\n\n",
+  "triples": [
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--health",
+      "https://w3id.org/newscred/ontology#assessesTopic",
+      "https://w3id.org/newscred/resource/topic/health"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--space",
+      "https://w3id.org/newscred/ontology#assessesTopic",
+      "https://w3id.org/newscred/resource/topic/space"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--energy",
+      "http://www.w3.org/ns/prov#wasGeneratedBy",
+      "https://w3id.org/newscred/resource/activity/trust-metric-v1"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/global-brief",
+      "https://w3id.org/newscred/ontology#basedIn",
+      "https://w3id.org/newscred/resource/location/united-states"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--science",
+      "http://www.w3.org/2000/01/rdf-schema#label",
+      "Trust of global-brief on science"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--science",
+      "https://w3id.org/newscred/ontology#topicTrustScore",
+      "0.583"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--economy",
+      "http://www.w3.org/2000/01/rdf-schema#label",
+      "Trust of global-brief on economy"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/global-brief",
+      "https://w3id.org/newscred/ontology#publishes",
+      "https://w3id.org/newscred/resource/article/a10"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--space",
+      "http://www.w3.org/2000/01/rdf-schema#label",
+      "Trust of global-brief on space"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--economy",
+      "http://www.w3.org/ns/prov#wasGeneratedBy",
+      "https://w3id.org/newscred/resource/activity/trust-metric-v1"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--space",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://w3id.org/newscred/ontology#TrustAssessment"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--energy",
+      "https://w3id.org/newscred/ontology#topicTrustScore",
+      "0.583"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--health",
+      "http://www.w3.org/2000/01/rdf-schema#label",
+      "Trust of global-brief on health"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--economy",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://w3id.org/newscred/ontology#TrustAssessment"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--health",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "http://www.w3.org/2002/07/owl#NamedIndividual"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/global-brief",
+      "http://www.w3.org/2004/02/skos/core#note",
+      "Bias rating source: Synthetic media-bias panel (test data)"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--economy",
+      "https://w3id.org/newscred/ontology#topicTrustScore",
+      "0.688"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/global-brief",
+      "https://w3id.org/newscred/ontology#hasBiasRating",
+      "https://w3id.org/newscred/ontology#Bias_LeanRight"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--economy",
+      "https://w3id.org/newscred/ontology#assessesSource",
+      "https://w3id.org/newscred/resource/source/global-brief"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--science",
+      "https://w3id.org/newscred/ontology#assessmentBasis",
+      "1"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--space",
+      "https://w3id.org/newscred/ontology#assessesSource",
+      "https://w3id.org/newscred/resource/source/global-brief"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--energy",
+      "https://w3id.org/newscred/ontology#assessesSource",
+      "https://w3id.org/newscred/resource/source/global-brief"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/global-brief",
+      "https://w3id.org/newscred/ontology#homepage",
+      "https://global-brief.example.org"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--nutrition",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://w3id.org/newscred/ontology#TrustAssessment"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--nutrition",
+      "https://w3id.org/newscred/ontology#topicTrustScore",
+      "0.333"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/global-brief",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "http://www.w3.org/2002/07/owl#NamedIndividual"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--nutrition",
+      "https://w3id.org/newscred/ontology#assessesSource",
+      "https://w3id.org/newscred/resource/source/global-brief"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/global-brief",
+      "https://w3id.org/newscred/ontology#hasTrustAssessment",
+      "https://w3id.org/newscred/resource/assessment/global-brief--space"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--nutrition",
+      "https://w3id.org/newscred/ontology#assessesTopic",
+      "https://w3id.org/newscred/resource/topic/nutrition"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/global-brief",
+      "https://w3id.org/newscred/ontology#publishes",
+      "https://w3id.org/newscred/resource/article/a08"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--energy",
+      "https://w3id.org/newscred/ontology#isSynthetic",
+      "true"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--space",
+      "https://w3id.org/newscred/ontology#isSynthetic",
+      "true"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--energy",
+      "https://w3id.org/newscred/ontology#assessmentBasis",
+      "1"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/global-brief",
+      "https://w3id.org/newscred/ontology#hasTrustAssessment",
+      "https://w3id.org/newscred/resource/assessment/global-brief--nutrition"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/global-brief",
+      "https://w3id.org/newscred/ontology#hasTrustAssessment",
+      "https://w3id.org/newscred/resource/assessment/global-brief--economy"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/global-brief",
+      "http://www.w3.org/2000/01/rdf-schema#label",
+      "Global Brief Agency"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--nutrition",
+      "https://w3id.org/newscred/ontology#isSynthetic",
+      "true"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--economy",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "http://www.w3.org/2002/07/owl#NamedIndividual"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/global-brief",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://w3id.org/newscred/ontology#Source"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/global-brief",
+      "https://w3id.org/newscred/ontology#basedIn",
+      "https://w3id.org/newscred/resource/location/north-america"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--science",
+      "https://w3id.org/newscred/ontology#assessesTopic",
+      "https://w3id.org/newscred/resource/topic/science"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/global-brief",
+      "https://w3id.org/newscred/ontology#sourceRecordID",
+      "sources:global-brief"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/global-brief",
+      "https://w3id.org/newscred/ontology#wasDerivedFromDataset",
+      "https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--energy",
+      "https://w3id.org/newscred/ontology#assessesTopic",
+      "https://w3id.org/newscred/resource/topic/energy"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--space",
+      "http://www.w3.org/ns/prov#wasGeneratedBy",
+      "https://w3id.org/newscred/resource/activity/trust-metric-v1"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--health",
+      "https://w3id.org/newscred/ontology#topicTrustScore",
+      "0.333"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--nutrition",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "http://www.w3.org/2002/07/owl#NamedIndividual"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--science",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://w3id.org/newscred/ontology#TrustAssessment"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--health",
+      "https://w3id.org/newscred/ontology#assessesSource",
+      "https://w3id.org/newscred/resource/source/global-brief"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--space",
+      "https://w3id.org/newscred/ontology#topicTrustScore",
+      "0.583"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/global-brief",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://w3id.org/newscred/ontology#NewsAgency"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/global-brief",
+      "https://w3id.org/newscred/ontology#hasTrustAssessment",
+      "https://w3id.org/newscred/resource/assessment/global-brief--science"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--science",
+      "https://w3id.org/newscred/ontology#assessesSource",
+      "https://w3id.org/newscred/resource/source/global-brief"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--nutrition",
+      "http://www.w3.org/ns/prov#wasGeneratedBy",
+      "https://w3id.org/newscred/resource/activity/trust-metric-v1"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--health",
+      "https://w3id.org/newscred/ontology#assessmentBasis",
+      "1"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--energy",
+      "http://www.w3.org/2000/01/rdf-schema#label",
+      "Trust of global-brief on energy"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--health",
+      "https://w3id.org/newscred/ontology#isSynthetic",
+      "true"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/global-brief",
+      "https://w3id.org/newscred/ontology#hasTrustAssessment",
+      "https://w3id.org/newscred/resource/assessment/global-brief--health"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--energy",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://w3id.org/newscred/ontology#TrustAssessment"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--science",
+      "https://w3id.org/newscred/ontology#isSynthetic",
+      "true"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/global-brief",
+      "https://w3id.org/newscred/ontology#trustScore",
+      "0.583"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/global-brief",
+      "https://w3id.org/newscred/ontology#publishes",
+      "https://w3id.org/newscred/resource/article/a11"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--space",
+      "https://w3id.org/newscred/ontology#assessmentBasis",
+      "1"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/global-brief",
+      "https://w3id.org/newscred/ontology#isSynthetic",
+      "true"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/global-brief",
+      "https://w3id.org/newscred/ontology#basedIn",
+      "https://w3id.org/newscred/resource/location/new-york-city"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--science",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "http://www.w3.org/2002/07/owl#NamedIndividual"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/global-brief",
+      "https://w3id.org/newscred/ontology#publishes",
+      "https://w3id.org/newscred/resource/article/a09"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/global-brief",
+      "https://w3id.org/newscred/ontology#hasTrustAssessment",
+      "https://w3id.org/newscred/resource/assessment/global-brief--energy"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--health",
+      "http://www.w3.org/ns/prov#wasGeneratedBy",
+      "https://w3id.org/newscred/resource/activity/trust-metric-v1"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--nutrition",
+      "https://w3id.org/newscred/ontology#assessmentBasis",
+      "1"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--science",
+      "http://www.w3.org/ns/prov#wasGeneratedBy",
+      "https://w3id.org/newscred/resource/activity/trust-metric-v1"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--space",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "http://www.w3.org/2002/07/owl#NamedIndividual"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--economy",
+      "https://w3id.org/newscred/ontology#isSynthetic",
+      "true"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--energy",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "http://www.w3.org/2002/07/owl#NamedIndividual"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--economy",
+      "https://w3id.org/newscred/ontology#assessmentBasis",
+      "2"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--health",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://w3id.org/newscred/ontology#TrustAssessment"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--nutrition",
+      "http://www.w3.org/2000/01/rdf-schema#label",
+      "Trust of global-brief on nutrition"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--economy",
+      "https://w3id.org/newscred/ontology#assessesTopic",
+      "https://w3id.org/newscred/resource/topic/economy"
+    ]
+  ]
+}

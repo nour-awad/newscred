@@ -1,0 +1,50 @@
+{
+  "kind": "SELECT",
+  "variables": [
+    "claimText",
+    "direction",
+    "reportedVerdict",
+    "checkerName",
+    "reviewURL",
+    "reviewDate",
+    "headline"
+  ],
+  "rows": [
+    {
+      "claimText": "A lunar survey mapped water-ice deposits near the Moon's south pole.",
+      "direction": "supports",
+      "reportedVerdict": "Mostly correct",
+      "checkerName": "FactLens Lab",
+      "reviewURL": "https://factlens.example.org/reviews/f10",
+      "reviewDate": "2026-09-13T12:00:00+00:00",
+      "headline": "Lunar south pole ice deposits mapped in new survey"
+    },
+    {
+      "claimText": "Drinking coffee prevents all types of cancer.",
+      "direction": "disputes",
+      "reportedVerdict": "False",
+      "checkerName": "VeriCheck Desk",
+      "reviewURL": "https://vericheck.example.org/reviews/f11",
+      "reviewDate": "2026-09-14T12:00:00+00:00",
+      "headline": "Study says coffee prevents all cancers"
+    },
+    {
+      "claimText": "Global oil demand growth is slowing as electric vehicle sales rise.",
+      "direction": "supports",
+      "reportedVerdict": "Mostly accurate",
+      "checkerName": "ClaimWatch Initiative",
+      "reviewURL": "https://claimwatch.example.org/reviews/f13",
+      "reviewDate": "2026-09-16T12:00:00+00:00",
+      "headline": "Oil prices and the energy transition outlook"
+    },
+    {
+      "claimText": "The central bank kept its key interest rates unchanged.",
+      "direction": "supports",
+      "reportedVerdict": "Correct",
+      "checkerName": "FactLens Lab",
+      "reviewURL": "https://factlens.example.org/reviews/f12",
+      "reviewDate": "2026-09-15T12:00:00+00:00",
+      "headline": "Central bank holds key interest rates steady"
+    }
+  ]
+}

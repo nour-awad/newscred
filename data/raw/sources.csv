@@ -1,0 +1,9 @@
+id,name,type,homepage,based_in,bias_rating,bias_rated_by
+nile-wire,Nile Wire Agency,NewsAgency,https://nile-wire.example.org,cairo,Center,Synthetic media-bias panel (test data)
+meridian-press,Meridian Press Agency,NewsAgency,https://meridian-press.example.org,london,LeanLeft,Synthetic media-bias panel (test data)
+global-brief,Global Brief Agency,NewsAgency,https://global-brief.example.org,new-york-city,LeanRight,Synthetic media-bias panel (test data)
+pharos-health,Pharos Health Blog,Blog,https://pharos-health.example.org,alexandria,,
+techpulse,TechPulse Blog,Blog,https://techpulse.example.org,berlin,Center,Synthetic media-bias panel (test data)
+daily-spark,Daily Spark Blog,Blog,https://daily-spark.example.org,giza,Right,Synthetic media-bias panel (test data)
+truthline,Truthline Social,SocialMediaPlatform,https://truthline.example.org,,,
+viral-feed,Viral Feed,SocialMediaPlatform,https://viral-feed.example.org,,,

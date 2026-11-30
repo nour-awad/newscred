@@ -1,0 +1,21 @@
+# title: Articles that share a topic or a named entity with a given article (CQ4)
+# type: SELECT
+# features: UNION, FILTER (inequality), COUNT aggregation, GROUP_CONCAT, GROUP BY, ORDER BY
+# param: article | Article | res:article/a02
+# description: Ranks other articles by how many topics/entities they share with the selected article.
+SELECT ?other ?otherHeadline (COUNT(DISTINCT ?shared) AS ?sharedCount)
+       (GROUP_CONCAT(DISTINCT ?sharedLabel; separator=", ") AS ?sharedTerms)
+WHERE {
+  #PARAMS
+  {
+    ?article nc:reportsOn ?shared . ?other nc:reportsOn ?shared .
+  } UNION {
+    ?article nc:mentions ?shared . ?other nc:mentions ?shared .
+  }
+  FILTER (?other != ?article)
+  ?other nc:headline ?otherHeadline .
+  ?shared rdfs:label ?sharedLabel . FILTER (lang(?sharedLabel) = "en")
+}
+GROUP BY ?other ?otherHeadline
+ORDER BY DESC(?sharedCount) ?otherHeadline
+LIMIT 10

@@ -1,0 +1,22 @@
+# title: Integrity check: does the graph contain any credibility-data violation?
+# type: ASK
+# features: ASK, UNION of violation patterns, FILTER NOT EXISTS, numeric FILTER
+# description: Returns false when the data is valid. True means at least one of: a fact-check without a review URL,
+#              a trust score outside [0,1], a report dated before the article, or an article without a publisher.
+ASK {
+  {
+    ?report a nc:FactCheckReport .
+    FILTER NOT EXISTS { ?report nc:reviewURL ?url }
+  } UNION {
+    ?source nc:trustScore ?score .
+    FILTER (?score < 0 || ?score > 1)
+  } UNION {
+    ?article nc:makesClaim ?claim ; nc:publicationDate ?published .
+    ?claim nc:hasFactCheck ?report2 .
+    ?report2 nc:reviewDate ?reviewed .
+    FILTER (?reviewed < ?published)
+  } UNION {
+    ?article2 a nc:Article .
+    FILTER NOT EXISTS { ?article2 nc:publishedBy ?anySource }
+  }
+}

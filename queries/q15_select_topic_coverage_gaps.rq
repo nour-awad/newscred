@@ -1,0 +1,20 @@
+# title: Topic coverage gaps: topics whose best available source is not highly trusted (CQ1)
+# type: SELECT
+# features: subquery with aggregates, inferred property coversTopic (includes sub-topics), numeric FILTER, ORDER BY
+# description: For each topic the inner query finds the number of articles and the best source trust among them, counting
+#              articles filed under a sub-topic. The outer query keeps topics whose best source stays below 0.7, which
+#              are the topics where a recommender has little trustworthy material to offer.
+SELECT ?topicLabel ?articles ?bestTrust
+WHERE {
+  {
+    SELECT ?topic (COUNT(DISTINCT ?article) AS ?articles) (MAX(?trust) AS ?bestTrust)
+    WHERE {
+      ?article nc:coversTopic ?topic ;
+               nc:publishedBy/nc:trustScore ?trust .
+    }
+    GROUP BY ?topic
+  }
+  ?topic rdfs:label ?topicLabel . FILTER (lang(?topicLabel) = "en")
+  FILTER (?bestTrust < 0.7)
+}
+ORDER BY ?bestTrust ?topicLabel

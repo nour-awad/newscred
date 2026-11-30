@@ -1,0 +1,129 @@
+@prefix nc: <https://w3id.org/newscred/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+schema:description a owl:AnnotationProperty .
+
+schema:latitude a owl:AnnotationProperty .
+
+schema:longitude a owl:AnnotationProperty .
+
+<https://w3id.org/newscred/resource/location/addis-ababa> rdfs:label "أديس أبابا"@ar ;
+    schema:description "capital city of Ethiopia"@en ;
+    schema:latitude 9.035833333333333 ;
+    schema:longitude 38.7525 ;
+    nc:wikidataMatch wd:Q3624 .
+
+<https://w3id.org/newscred/resource/location/africa> rdfs:label "إفريقيا"@ar ;
+    schema:description "continent"@en ;
+    schema:latitude 21.09375 ;
+    schema:longitude 7.1881 ;
+    nc:wikidataMatch wd:Q15 .
+
+<https://w3id.org/newscred/resource/location/alexandria> rdfs:label "الإسكندرية"@ar ;
+    schema:description "port city on the Mediterranean coast of Egypt"@en ;
+    schema:latitude 31.1975 ;
+    schema:longitude 29.8925 ;
+    nc:wikidataMatch wd:Q87 .
+
+<https://w3id.org/newscred/resource/location/aswan> rdfs:label "أسوان"@ar ;
+    schema:description "Egyptian city"@en ;
+    schema:latitude 24.088919444444 ;
+    schema:longitude 32.899730555556 ;
+    nc:wikidataMatch wd:Q29888 .
+
+<https://w3id.org/newscred/resource/location/berlin> rdfs:label "برلين"@ar ;
+    schema:description "federated state, capital and largest city of Germany"@en ;
+    schema:latitude 52.516666666667 ;
+    schema:longitude 13.383333333333 ;
+    nc:wikidataMatch wd:Q64 .
+
+<https://w3id.org/newscred/resource/location/cairo> rdfs:label "القاهرة"@ar ;
+    schema:description "capital city of Egypt"@en ;
+    schema:latitude 30.044444444444444 ;
+    schema:longitude 31.235833333333332 ;
+    nc:wikidataMatch wd:Q85 .
+
+<https://w3id.org/newscred/resource/location/egypt> rdfs:label "مصر"@ar ;
+    schema:description "country in Northeast Africa and Southwest Asia"@en ;
+    schema:latitude 27.0 ;
+    schema:longitude 29.0 ;
+    nc:wikidataMatch wd:Q79 .
+
+<https://w3id.org/newscred/resource/location/ethiopia> rdfs:label "إثيوبيا"@ar ;
+    schema:description "country in the Horn of Africa"@en ;
+    schema:latitude 9.0 ;
+    schema:longitude 40.0 ;
+    nc:wikidataMatch wd:Q115 .
+
+<https://w3id.org/newscred/resource/location/europe> rdfs:label "أوروبا"@ar ;
+    schema:description "terrestrial continent located in north-western Eurasia"@en ;
+    schema:latitude 48.690959 ;
+    schema:longitude 9.14062 ;
+    nc:wikidataMatch wd:Q46 .
+
+<https://w3id.org/newscred/resource/location/germany> rdfs:label "ألمانيا"@ar ;
+    schema:description "country in Central Europe"@en ;
+    schema:latitude 51.0 ;
+    schema:longitude 10.0 ;
+    nc:wikidataMatch wd:Q183 .
+
+<https://w3id.org/newscred/resource/location/giza> rdfs:label "الجيزة"@ar ;
+    schema:description "city in Egypt"@en ;
+    schema:latitude 29.987 ;
+    schema:longitude 31.2118 ;
+    nc:wikidataMatch wd:Q81788 .
+
+<https://w3id.org/newscred/resource/location/london> rdfs:label "لندن"@ar ;
+    schema:description "capital and largest city of England and the United Kingdom"@en ;
+    schema:latitude 51.507222222222 ;
+    schema:longitude -0.1275 ;
+    nc:wikidataMatch wd:Q84 .
+
+<https://w3id.org/newscred/resource/location/north-america> rdfs:label "أمريكا الشمالية"@ar ;
+    schema:description "continent in the Americas"@en ;
+    schema:latitude 47.0 ;
+    schema:longitude -105.0 ;
+    nc:wikidataMatch wd:Q49 .
+
+<https://w3id.org/newscred/resource/location/united-kingdom> rdfs:label "المملكة المتحدة"@ar ;
+    schema:description "island country in north-west Europe"@en ;
+    schema:latitude 54.6 ;
+    schema:longitude -2.0 ;
+    nc:wikidataMatch wd:Q145 .
+
+<https://w3id.org/newscred/resource/location/united-states> rdfs:label "الولايات المتحدة"@ar ;
+    schema:description "country located primarily in North America"@en ;
+    schema:latitude 39.828175 ;
+    schema:longitude -98.5795 ;
+    nc:wikidataMatch wd:Q30 .
+
+<https://w3id.org/newscred/resource/organization/african-union> rdfs:label "الاتحاد الإفريقي"@ar ;
+    schema:description "supranational union in Africa"@en ;
+    nc:wikidataMatch wd:Q7159 .
+
+<https://w3id.org/newscred/resource/organization/central-bank-of-egypt> rdfs:label "البنك المركزي المصري"@ar ;
+    schema:description "central bank of Egypt"@en ;
+    schema:latitude 30.058069 ;
+    schema:longitude 31.234284 ;
+    nc:wikidataMatch wd:Q920699 .
+
+<https://w3id.org/newscred/resource/organization/european-union> rdfs:label "الاتحاد الأوروبي"@ar ;
+    schema:description "political and economic union of 27 European states"@en ;
+    schema:latitude 50.116944444444 ;
+    schema:longitude 9.2477777777778 ;
+    nc:wikidataMatch wd:Q458 .
+
+<https://w3id.org/newscred/resource/organization/iea> rdfs:label "الوكالة الدولية للطاقة"@ar ;
+    schema:description "autonomous intergovernmental organisation"@en ;
+    nc:wikidataMatch wd:Q826700 .
+
+<https://w3id.org/newscred/resource/organization/who> rdfs:label "منظمة الصحة العالمية"@ar ;
+    schema:description "United Nations agency concerned with international public health"@en ;
+    schema:latitude 46.23353503055556 ;
+    schema:longitude 6.134199261111111 ;
+    nc:wikidataMatch wd:Q7817 .
+

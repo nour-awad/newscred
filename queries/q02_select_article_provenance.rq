@@ -1,0 +1,19 @@
+# title: Who published and wrote an article, and what it is about (CQ2)
+# type: SELECT
+# features: OPTIONAL, GROUP_CONCAT aggregation, language FILTER, GROUP BY
+# param: article | Article | res:article/a05
+# description: One row per article with publisher, author, topics and mentioned entities.
+SELECT ?article ?headline ?sourceName ?authorName
+       (GROUP_CONCAT(DISTINCT ?topicLabel; separator=", ") AS ?topics)
+       (GROUP_CONCAT(DISTINCT ?entityLabel; separator=", ") AS ?entities)
+WHERE {
+  #PARAMS
+  ?article nc:headline ?headline ;
+           nc:publishedBy/rdfs:label ?sourceName ;
+           nc:reportsOn ?topic .
+  ?topic rdfs:label ?topicLabel . FILTER (lang(?topicLabel) = "en")
+  OPTIONAL { ?article nc:writtenBy/rdfs:label ?authorName }
+  OPTIONAL { ?article nc:mentions/rdfs:label ?entityLabel }
+}
+GROUP BY ?article ?headline ?sourceName ?authorName
+ORDER BY ?headline

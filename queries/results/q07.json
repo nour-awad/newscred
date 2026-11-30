@@ -1,0 +1,3443 @@
+{
+  "kind": "CONSTRUCT",
+  "variables": [
+    "subject",
+    "predicate",
+    "object"
+  ],
+  "rows": [
+    {
+      "subject": "Nbbb9b27a4fe043d49f97b26e476fd877",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Rating"
+    },
+    {
+      "subject": "Nfe8841f815aa4cb2bb1f585b1deb71c0",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Rating"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f12",
+      "predicate": "https://schema.org/url",
+      "object": "https://factlens.example.org/reviews/f12"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f26",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/factchecker/claimwatch"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c04",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Claim"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f04",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/factchecker/claimwatch"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f14",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/ClaimReview"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c10",
+      "predicate": "https://schema.org/appearance",
+      "object": "https://global-brief.example.org/articles/a09"
+    },
+    {
+      "subject": "Nf783317df8614a3d9a07ae5e7754da74",
+      "predicate": "https://schema.org/alternateName",
+      "object": "Accurate"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f20",
+      "predicate": "https://schema.org/reviewRating",
+      "object": "N7add90b3498c4b849dd9d76af27dcfc3"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factchecker/checkpoint",
+      "predicate": "https://schema.org/name",
+      "object": "CheckPoint Review"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f26",
+      "predicate": "https://schema.org/url",
+      "object": "https://claimwatch.example.org/reviews/f26"
+    },
+    {
+      "subject": "N223185ad4f804d8face44de3bb961510",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Rating"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c16",
+      "predicate": "https://schema.org/appearance",
+      "object": "https://pharos-health.example.org/articles/a15"
+    },
+    {
+      "subject": "Nb126ca7d8d19419cb3f1b92c728eeb87",
+      "predicate": "https://schema.org/ratingValue",
+      "object": "0.75"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c01",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Claim"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f18",
+      "predicate": "https://schema.org/reviewRating",
+      "object": "N7aa6ecb9414f4fefbd151331756456d3"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c02",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Claim"
+    },
+    {
+      "subject": "Nb126ca7d8d19419cb3f1b92c728eeb87",
+      "predicate": "https://schema.org/alternateName",
+      "object": "Mostly accurate"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c10",
+      "predicate": "https://schema.org/text",
+      "object": "Drinking coffee prevents all types of cancer."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f11",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/ClaimReview"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f25",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-12T12:00:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f17",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-20T12:00:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c03",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Claim"
+    },
+    {
+      "subject": "Na66def1d84234aaaa2463675916eab03",
+      "predicate": "https://schema.org/alternateName",
+      "object": "Mostly accurate"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f10",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-13T12:00:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f10",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/factchecker/factlens"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f20",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-25T12:00:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f17",
+      "predicate": "https://schema.org/claimReviewed",
+      "object": "A Mediterranean diet is associated with lower risk of heart disease."
+    },
+    {
+      "subject": "N986153b3839247a5a34de5baceeb46eb",
+      "predicate": "https://schema.org/ratingValue",
+      "object": "0.0"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f09",
+      "predicate": "https://schema.org/claimReviewed",
+      "object": "The ransomware attack disrupted the systems of twelve hospitals."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f10",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/ClaimReview"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f25",
+      "predicate": "https://schema.org/url",
+      "object": "https://factlens.example.org/reviews/f25"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f27",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/factchecker/factlens"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f09",
+      "predicate": "https://schema.org/itemReviewed",
+      "object": "https://w3id.org/newscred/resource/claim/c08"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c12",
+      "predicate": "https://schema.org/text",
+      "object": "Global oil demand growth is slowing as electric vehicle sales rise."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f15",
+      "predicate": "https://schema.org/itemReviewed",
+      "object": "https://w3id.org/newscred/resource/claim/c14"
+    },
+    {
+      "subject": "N0376245c01984788ac45527e05132d24",
+      "predicate": "https://schema.org/ratingValue",
+      "object": "1.0"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f19",
+      "predicate": "https://schema.org/reviewRating",
+      "object": "N2d7f0b15c1234b4d84f532794b0c865f"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f15",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/ClaimReview"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f15",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-18T12:00:00+00:00"
+    },
+    {
+      "subject": "N28dc8f1b684f4b34abbaa302b97e4965",
+      "predicate": "https://schema.org/alternateName",
+      "object": "Accurate"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c17",
+      "predicate": "https://schema.org/appearance",
+      "object": "https://pharos-health.example.org/articles/a16"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f21",
+      "predicate": "https://schema.org/url",
+      "object": "https://checkpoint-review.example.org/reviews/f21"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f10",
+      "predicate": "https://schema.org/url",
+      "object": "https://factlens.example.org/reviews/f10"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f26",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/ClaimReview"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c13",
+      "predicate": "https://schema.org/appearance",
+      "object": "https://daily-spark.example.org/articles/a12"
+    },
+    {
+      "subject": "N0573ab1a479747f6a8415590ad72e498",
+      "predicate": "https://schema.org/alternateName",
+      "object": "False"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c07",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Claim"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f04",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/ClaimReview"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f01",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/ClaimReview"
+    },
+    {
+      "subject": "N1869078e3c7a4112b88bf1af7deb48e9",
+      "predicate": "https://schema.org/ratingValue",
+      "object": "1.0"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c06",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Claim"
+    },
+    {
+      "subject": "Na66def1d84234aaaa2463675916eab03",
+      "predicate": "https://schema.org/ratingValue",
+      "object": "0.75"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f18",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/ClaimReview"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f05",
+      "predicate": "https://schema.org/url",
+      "object": "https://vericheck.example.org/reviews/f05"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c08",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Claim"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f18",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-21T12:00:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c02",
+      "predicate": "https://schema.org/text",
+      "object": "Influenza vaccine uptake in Egypt rose compared with the previous season."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c12",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Claim"
+    },
+    {
+      "subject": "N3e62931b1f25413a8faa9cd19f56b0a6",
+      "predicate": "https://schema.org/alternateName",
+      "object": "False"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f09",
+      "predicate": "https://schema.org/url",
+      "object": "https://claimwatch.example.org/reviews/f09"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c05",
+      "predicate": "https://schema.org/text",
+      "object": "Drinking hot water every 15 minutes kills the influenza virus."
+    },
+    {
+      "subject": "N0573ab1a479747f6a8415590ad72e498",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Rating"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f05",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/factchecker/vericheck"
+    },
+    {
+      "subject": "N7aa6ecb9414f4fefbd151331756456d3",
+      "predicate": "https://schema.org/alternateName",
+      "object": "False"
+    },
+    {
+      "subject": "Na66def1d84234aaaa2463675916eab03",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Rating"
+    },
+    {
+      "subject": "Ne8e760005b324ae1a22db404a54636cc",
+      "predicate": "https://schema.org/alternateName",
+      "object": "Mostly accurate"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f26",
+      "predicate": "https://schema.org/itemReviewed",
+      "object": "https://w3id.org/newscred/resource/claim/c25"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f03",
+      "predicate": "https://schema.org/claimReviewed",
+      "object": "New solar plants near Aswan were connected to the national grid this month."
+    },
+    {
+      "subject": "N28dc8f1b684f4b34abbaa302b97e4965",
+      "predicate": "https://schema.org/ratingValue",
+      "object": "1.0"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f07",
+      "predicate": "https://schema.org/reviewRating",
+      "object": "N986153b3839247a5a34de5baceeb46eb"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c24",
+      "predicate": "https://schema.org/text",
+      "object": "Eating only chocolate makes belly fat disappear."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f02",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-06T12:00:00+00:00"
+    },
+    {
+      "subject": "N223185ad4f804d8face44de3bb961510",
+      "predicate": "https://schema.org/alternateName",
+      "object": "False"
+    },
+    {
+      "subject": "N7add90b3498c4b849dd9d76af27dcfc3",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Rating"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f03",
+      "predicate": "https://schema.org/reviewRating",
+      "object": "N1869078e3c7a4112b88bf1af7deb48e9"
+    },
+    {
+      "subject": "Nb9565327c5654c38ac6cb61a67be59e2",
+      "predicate": "https://schema.org/alternateName",
+      "object": "Fabricated"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f02",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/factchecker/vericheck"
+    },
+    {
+      "subject": "N3e62931b1f25413a8faa9cd19f56b0a6",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Rating"
+    },
+    {
+      "subject": "N3fae24b4499e4ceebd3f54080d25b8d4",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Rating"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f25",
+      "predicate": "https://schema.org/reviewRating",
+      "object": "N3fae24b4499e4ceebd3f54080d25b8d4"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f04",
+      "predicate": "https://schema.org/reviewRating",
+      "object": "Na66def1d84234aaaa2463675916eab03"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f04",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-09T12:00:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factchecker/checkpoint",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Organization"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c01",
+      "predicate": "https://schema.org/appearance",
+      "object": "https://nile-wire.example.org/articles/a01"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c19",
+      "predicate": "https://schema.org/text",
+      "object": "Most phishing attacks succeed because users reuse passwords."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f13",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/factchecker/claimwatch"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f18",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/factchecker/vericheck"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f23",
+      "predicate": "https://schema.org/url",
+      "object": "https://vericheck.example.org/reviews/f23"
+    },
+    {
+      "subject": "Nfe8841f815aa4cb2bb1f585b1deb71c0",
+      "predicate": "https://schema.org/alternateName",
+      "object": "Mostly accurate"
+    },
+    {
+      "subject": "N36c0fa576ac64164bcd0213c18e55fcd",
+      "predicate": "https://schema.org/ratingValue",
+      "object": "0.0"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c11",
+      "predicate": "https://schema.org/appearance",
+      "object": "https://global-brief.example.org/articles/a10"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f22",
+      "predicate": "https://schema.org/itemReviewed",
+      "object": "https://w3id.org/newscred/resource/claim/c23"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f21",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/ClaimReview"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factchecker/vericheck",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Organization"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f06",
+      "predicate": "https://schema.org/reviewRating",
+      "object": "Nb9565327c5654c38ac6cb61a67be59e2"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c20",
+      "predicate": "https://schema.org/appearance",
+      "object": "https://nile-wire.example.org/articles/a19"
+    },
+    {
+      "subject": "Ne01ca3c1b0b84f0f9f1b69d05914a802",
+      "predicate": "https://schema.org/alternateName",
+      "object": "Correct"
+    },
+    {
+      "subject": "N2ec068b7d79444ccb901295fa3544eae",
+      "predicate": "https://schema.org/alternateName",
+      "object": "No evidence; false"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f27",
+      "predicate": "https://schema.org/itemReviewed",
+      "object": "https://w3id.org/newscred/resource/claim/c20"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c03",
+      "predicate": "https://schema.org/appearance",
+      "object": "https://meridian-press.example.org/articles/a03"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f21",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-26T12:00:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f19",
+      "predicate": "https://schema.org/claimReviewed",
+      "object": "Most phishing attacks succeed because users reuse passwords."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f03",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-08T12:00:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c09",
+      "predicate": "https://schema.org/text",
+      "object": "A lunar survey mapped water-ice deposits near the Moon's south pole."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c21",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Claim"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f21",
+      "predicate": "https://schema.org/reviewRating",
+      "object": "N3e62931b1f25413a8faa9cd19f56b0a6"
+    },
+    {
+      "subject": "N2d7f0b15c1234b4d84f532794b0c865f",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Rating"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c21",
+      "predicate": "https://schema.org/text",
+      "object": "Several southern European cities recorded their highest temperatures on record."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f07",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/factchecker/checkpoint"
+    },
+    {
+      "subject": "Ne8e760005b324ae1a22db404a54636cc",
+      "predicate": "https://schema.org/ratingValue",
+      "object": "0.75"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f25",
+      "predicate": "https://schema.org/claimReviewed",
+      "object": "Vaccine ingredients include tracking microchips."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f02",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/ClaimReview"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f07",
+      "predicate": "https://schema.org/url",
+      "object": "https://checkpoint-review.example.org/reviews/f07"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c23",
+      "predicate": "https://schema.org/appearance",
+      "object": "https://meridian-press.example.org/articles/a22"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f12",
+      "predicate": "https://schema.org/itemReviewed",
+      "object": "https://w3id.org/newscred/resource/claim/c11"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c15",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Claim"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f01",
+      "predicate": "https://schema.org/claimReviewed",
+      "object": "The metro expansion added three new stations in Cairo."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c16",
+      "predicate": "https://schema.org/text",
+      "object": "A Mediterranean diet is associated with lower risk of heart disease."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f15",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/factchecker/vericheck"
+    },
+    {
+      "subject": "Ne8e760005b324ae1a22db404a54636cc",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Rating"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f06",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/ClaimReview"
+    },
+    {
+      "subject": "Nbbb9b27a4fe043d49f97b26e476fd877",
+      "predicate": "https://schema.org/alternateName",
+      "object": "False"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f02",
+      "predicate": "https://schema.org/claimReviewed",
+      "object": "Influenza vaccine uptake in Egypt rose compared with the previous season."
+    },
+    {
+      "subject": "Ne01ca3c1b0b84f0f9f1b69d05914a802",
+      "predicate": "https://schema.org/ratingValue",
+      "object": "1.0"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f18",
+      "predicate": "https://schema.org/url",
+      "object": "https://vericheck.example.org/reviews/f18"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f23",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-28T12:00:00+00:00"
+    },
+    {
+      "subject": "N2ec068b7d79444ccb901295fa3544eae",
+      "predicate": "https://schema.org/ratingValue",
+      "object": "0.0"
+    },
+    {
+      "subject": "N986153b3839247a5a34de5baceeb46eb",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Rating"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f19",
+      "predicate": "https://schema.org/itemReviewed",
+      "object": "https://w3id.org/newscred/resource/claim/c19"
+    },
+    {
+      "subject": "Nfe8841f815aa4cb2bb1f585b1deb71c0",
+      "predicate": "https://schema.org/ratingValue",
+      "object": "0.75"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c04",
+      "predicate": "https://schema.org/text",
+      "object": "The European Union has adopted rules that classify AI systems by risk level."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f15",
+      "predicate": "https://schema.org/claimReviewed",
+      "object": "Living near 5G masts causes chronic headaches."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c01",
+      "predicate": "https://schema.org/text",
+      "object": "The metro expansion added three new stations in Cairo."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f27",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/ClaimReview"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f27",
+      "predicate": "https://schema.org/claimReviewed",
+      "object": "Parliament debated an amendment to the data protection law."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c13",
+      "predicate": "https://schema.org/text",
+      "object": "The election result was decided before any votes were cast."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c07",
+      "predicate": "https://schema.org/text",
+      "object": "The new vaccine makes people's skin magnetic."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f20",
+      "predicate": "https://schema.org/claimReviewed",
+      "object": "Several southern European cities recorded their highest temperatures on record."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c25",
+      "predicate": "https://schema.org/text",
+      "object": "Egypt launched a national programme to train people in AI skills."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c14",
+      "predicate": "https://schema.org/appearance",
+      "object": "https://truthline.example.org/articles/a13"
+    },
+    {
+      "subject": "Nc2acfa80ca4642d2b892ad55b6bd7dea",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Rating"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f16",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-19T12:00:00+00:00"
+    },
+    {
+      "subject": "Nf783317df8614a3d9a07ae5e7754da74",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Rating"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f14",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-17T12:00:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f11",
+      "predicate": "https://schema.org/url",
+      "object": "https://vericheck.example.org/reviews/f11"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f08",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/ClaimReview"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f23",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/ClaimReview"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f27",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-24T09:00:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f16",
+      "predicate": "https://schema.org/claimReviewed",
+      "object": "The Alexandria city council approved new bike lanes."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c19",
+      "predicate": "https://schema.org/appearance",
+      "object": "https://techpulse.example.org/articles/a18"
+    },
+    {
+      "subject": "Nc2acfa80ca4642d2b892ad55b6bd7dea",
+      "predicate": "https://schema.org/alternateName",
+      "object": "Correct"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f21",
+      "predicate": "https://schema.org/claimReviewed",
+      "object": "Climate change is a hoax invented by scientists."
+    },
+    {
+      "subject": "N40af5a660e1541cc806ec2a5323a18bb",
+      "predicate": "https://schema.org/ratingValue",
+      "object": "0.75"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c25",
+      "predicate": "https://schema.org/appearance",
+      "object": "https://nile-wire.example.org/articles/a24"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f09",
+      "predicate": "https://schema.org/reviewRating",
+      "object": "N0211b0f2cd5c45ca904f23e3bb51deae"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c22",
+      "predicate": "https://schema.org/text",
+      "object": "Climate change is a hoax invented by scientists."
+    },
+    {
+      "subject": "N2d7f0b15c1234b4d84f532794b0c865f",
+      "predicate": "https://schema.org/alternateName",
+      "object": "Half true"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c02",
+      "predicate": "https://schema.org/appearance",
+      "object": "https://nile-wire.example.org/articles/a02"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f03",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/factchecker/factlens"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c15",
+      "predicate": "https://schema.org/text",
+      "object": "The Alexandria city council approved new bike lanes."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f06",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/factchecker/factlens"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f06",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-10T15:00:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f23",
+      "predicate": "https://schema.org/reviewRating",
+      "object": "Nbbb9b27a4fe043d49f97b26e476fd877"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c09",
+      "predicate": "https://schema.org/appearance",
+      "object": "https://global-brief.example.org/articles/a08"
+    },
+    {
+      "subject": "N0211b0f2cd5c45ca904f23e3bb51deae",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Rating"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f16",
+      "predicate": "https://schema.org/url",
+      "object": "https://claimwatch.example.org/reviews/f16"
+    },
+    {
+      "subject": "N40af5a660e1541cc806ec2a5323a18bb",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Rating"
+    },
+    {
+      "subject": "N7add90b3498c4b849dd9d76af27dcfc3",
+      "predicate": "https://schema.org/ratingValue",
+      "object": "1.0"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f21",
+      "predicate": "https://schema.org/itemReviewed",
+      "object": "https://w3id.org/newscred/resource/claim/c22"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f19",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/ClaimReview"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f25",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/ClaimReview"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c06",
+      "predicate": "https://schema.org/text",
+      "object": "The World Health Organization recommends hot water as an influenza cure."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c08",
+      "predicate": "https://schema.org/appearance",
+      "object": "https://techpulse.example.org/articles/a07"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f13",
+      "predicate": "https://schema.org/claimReviewed",
+      "object": "Global oil demand growth is slowing as electric vehicle sales rise."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c12",
+      "predicate": "https://schema.org/appearance",
+      "object": "https://global-brief.example.org/articles/a11"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f08",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/factchecker/vericheck"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f22",
+      "predicate": "https://schema.org/claimReviewed",
+      "object": "The African Union summit placed energy access on its agenda."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f13",
+      "predicate": "https://schema.org/url",
+      "object": "https://claimwatch.example.org/reviews/f13"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c13",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Claim"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f07",
+      "predicate": "https://schema.org/claimReviewed",
+      "object": "The new vaccine makes people's skin magnetic."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f13",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-16T12:00:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f01",
+      "predicate": "https://schema.org/reviewRating",
+      "object": "Nc2acfa80ca4642d2b892ad55b6bd7dea"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f16",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/ClaimReview"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f01",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-03T12:00:00+00:00"
+    },
+    {
+      "subject": "N7add90b3498c4b849dd9d76af27dcfc3",
+      "predicate": "https://schema.org/alternateName",
+      "object": "Correct"
+    },
+    {
+      "subject": "N986153b3839247a5a34de5baceeb46eb",
+      "predicate": "https://schema.org/alternateName",
+      "object": "Pants on fire"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c07",
+      "predicate": "https://schema.org/appearance",
+      "object": "https://viral-feed.example.org/articles/a06"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c17",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Claim"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f11",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-14T12:00:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f13",
+      "predicate": "https://schema.org/reviewRating",
+      "object": "Ne8e760005b324ae1a22db404a54636cc"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f03",
+      "predicate": "https://schema.org/itemReviewed",
+      "object": "https://w3id.org/newscred/resource/claim/c03"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f11",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/factchecker/vericheck"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f08",
+      "predicate": "https://schema.org/reviewRating",
+      "object": "Nb126ca7d8d19419cb3f1b92c728eeb87"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c27",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Claim"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f04",
+      "predicate": "https://schema.org/claimReviewed",
+      "object": "The European Union has adopted rules that classify AI systems by risk level."
+    },
+    {
+      "subject": "N3fae24b4499e4ceebd3f54080d25b8d4",
+      "predicate": "https://schema.org/alternateName",
+      "object": "False"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f16",
+      "predicate": "https://schema.org/reviewRating",
+      "object": "Nf783317df8614a3d9a07ae5e7754da74"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f19",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-23T12:00:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f14",
+      "predicate": "https://schema.org/claimReviewed",
+      "object": "The election result was decided before any votes were cast."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f20",
+      "predicate": "https://schema.org/url",
+      "object": "https://factlens.example.org/reviews/f20"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c23",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Claim"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f14",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/factchecker/checkpoint"
+    },
+    {
+      "subject": "N0211b0f2cd5c45ca904f23e3bb51deae",
+      "predicate": "https://schema.org/ratingValue",
+      "object": "0.25"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f22",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-27T12:00:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f27",
+      "predicate": "https://schema.org/reviewRating",
+      "object": "N0376245c01984788ac45527e05132d24"
+    },
+    {
+      "subject": "N2ec068b7d79444ccb901295fa3544eae",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Rating"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c05",
+      "predicate": "https://schema.org/appearance",
+      "object": "https://daily-spark.example.org/articles/a05"
+    },
+    {
+      "subject": "Nb9565327c5654c38ac6cb61a67be59e2",
+      "predicate": "https://schema.org/ratingValue",
+      "object": "0.0"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f07",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-11T12:00:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f23",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/factchecker/vericheck"
+    },
+    {
+      "subject": "Nadbb09dfd1004111a0a7275527ef4fd7",
+      "predicate": "https://schema.org/ratingValue",
+      "object": "1.0"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f05",
+      "predicate": "https://schema.org/itemReviewed",
+      "object": "https://w3id.org/newscred/resource/claim/c05"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f26",
+      "predicate": "https://schema.org/claimReviewed",
+      "object": "Egypt launched a national programme to train people in AI skills."
+    },
+    {
+      "subject": "N36c0fa576ac64164bcd0213c18e55fcd",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Rating"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f26",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-29T00:00:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factchecker/claimwatch",
+      "predicate": "https://schema.org/name",
+      "object": "ClaimWatch Initiative"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c20",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Claim"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f01",
+      "predicate": "https://schema.org/itemReviewed",
+      "object": "https://w3id.org/newscred/resource/claim/c01"
+    },
+    {
+      "subject": "N28dc8f1b684f4b34abbaa302b97e4965",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Rating"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f20",
+      "predicate": "https://schema.org/itemReviewed",
+      "object": "https://w3id.org/newscred/resource/claim/c21"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factchecker/claimwatch",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Organization"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f01",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/factchecker/factlens"
+    },
+    {
+      "subject": "N22e4a8d8029746b79e0290ff31f51b43",
+      "predicate": "https://schema.org/ratingValue",
+      "object": "0.75"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f22",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/ClaimReview"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c21",
+      "predicate": "https://schema.org/appearance",
+      "object": "https://meridian-press.example.org/articles/a20"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f04",
+      "predicate": "https://schema.org/url",
+      "object": "https://claimwatch.example.org/reviews/f04"
+    },
+    {
+      "subject": "Nf783317df8614a3d9a07ae5e7754da74",
+      "predicate": "https://schema.org/ratingValue",
+      "object": "1.0"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factchecker/factlens",
+      "predicate": "https://schema.org/name",
+      "object": "FactLens Lab"
+    },
+    {
+      "subject": "N2d7f0b15c1234b4d84f532794b0c865f",
+      "predicate": "https://schema.org/ratingValue",
+      "object": "0.5"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f12",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/factchecker/factlens"
+    },
+    {
+      "subject": "N7aa6ecb9414f4fefbd151331756456d3",
+      "predicate": "https://schema.org/ratingValue",
+      "object": "0.0"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f03",
+      "predicate": "https://schema.org/url",
+      "object": "https://factlens.example.org/reviews/f03"
+    },
+    {
+      "subject": "N22e4a8d8029746b79e0290ff31f51b43",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Rating"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f08",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-12T12:00:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f17",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/factchecker/factlens"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f18",
+      "predicate": "https://schema.org/claimReviewed",
+      "object": "Taking megadoses of vitamin C cures the common cold."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f12",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/ClaimReview"
+    },
+    {
+      "subject": "Nbbb9b27a4fe043d49f97b26e476fd877",
+      "predicate": "https://schema.org/ratingValue",
+      "object": "0.0"
+    },
+    {
+      "subject": "N223185ad4f804d8face44de3bb961510",
+      "predicate": "https://schema.org/ratingValue",
+      "object": "0.0"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f17",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/ClaimReview"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f12",
+      "predicate": "https://schema.org/claimReviewed",
+      "object": "The central bank kept its key interest rates unchanged."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f25",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/factchecker/factlens"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c11",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Claim"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f15",
+      "predicate": "https://schema.org/url",
+      "object": "https://vericheck.example.org/reviews/f15"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c11",
+      "predicate": "https://schema.org/text",
+      "object": "The central bank kept its key interest rates unchanged."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f05",
+      "predicate": "https://schema.org/claimReviewed",
+      "object": "Drinking hot water every 15 minutes kills the influenza virus."
+    },
+    {
+      "subject": "Nb126ca7d8d19419cb3f1b92c728eeb87",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Rating"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f10",
+      "predicate": "https://schema.org/itemReviewed",
+      "object": "https://w3id.org/newscred/resource/claim/c09"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f17",
+      "predicate": "https://schema.org/reviewRating",
+      "object": "N40af5a660e1541cc806ec2a5323a18bb"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c27",
+      "predicate": "https://schema.org/text",
+      "object": "Vaccine ingredients include tracking microchips."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f20",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/ClaimReview"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f09",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-13T12:00:00+00:00"
+    },
+    {
+      "subject": "Ne01ca3c1b0b84f0f9f1b69d05914a802",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Rating"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f22",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/factchecker/claimwatch"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f14",
+      "predicate": "https://schema.org/itemReviewed",
+      "object": "https://w3id.org/newscred/resource/claim/c13"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f17",
+      "predicate": "https://schema.org/itemReviewed",
+      "object": "https://w3id.org/newscred/resource/claim/c16"
+    },
+    {
+      "subject": "Nadbb09dfd1004111a0a7275527ef4fd7",
+      "predicate": "https://schema.org/alternateName",
+      "object": "Accurate"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f04",
+      "predicate": "https://schema.org/itemReviewed",
+      "object": "https://w3id.org/newscred/resource/claim/c04"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f09",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/ClaimReview"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f26",
+      "predicate": "https://schema.org/reviewRating",
+      "object": "Nadbb09dfd1004111a0a7275527ef4fd7"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f07",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/ClaimReview"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f09",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/factchecker/claimwatch"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c24",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Claim"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c15",
+      "predicate": "https://schema.org/appearance",
+      "object": "https://truthline.example.org/articles/a14"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f17",
+      "predicate": "https://schema.org/url",
+      "object": "https://factlens.example.org/reviews/f17"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f18",
+      "predicate": "https://schema.org/itemReviewed",
+      "object": "https://w3id.org/newscred/resource/claim/c17"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f05",
+      "predicate": "https://schema.org/reviewRating",
+      "object": "N36c0fa576ac64164bcd0213c18e55fcd"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f06",
+      "predicate": "https://schema.org/claimReviewed",
+      "object": "The World Health Organization recommends hot water as an influenza cure."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c14",
+      "predicate": "https://schema.org/text",
+      "object": "Living near 5G masts causes chronic headaches."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factchecker/factlens",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Organization"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f22",
+      "predicate": "https://schema.org/reviewRating",
+      "object": "Nfe8841f815aa4cb2bb1f585b1deb71c0"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c23",
+      "predicate": "https://schema.org/text",
+      "object": "The African Union summit placed energy access on its agenda."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f11",
+      "predicate": "https://schema.org/reviewRating",
+      "object": "N0573ab1a479747f6a8415590ad72e498"
+    },
+    {
+      "subject": "N22e4a8d8029746b79e0290ff31f51b43",
+      "predicate": "https://schema.org/alternateName",
+      "object": "Mostly correct"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c24",
+      "predicate": "https://schema.org/appearance",
+      "object": "https://daily-spark.example.org/articles/a23"
+    },
+    {
+      "subject": "Nb9565327c5654c38ac6cb61a67be59e2",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Rating"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f10",
+      "predicate": "https://schema.org/claimReviewed",
+      "object": "A lunar survey mapped water-ice deposits near the Moon's south pole."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f23",
+      "predicate": "https://schema.org/itemReviewed",
+      "object": "https://w3id.org/newscred/resource/claim/c24"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f02",
+      "predicate": "https://schema.org/reviewRating",
+      "object": "N28dc8f1b684f4b34abbaa302b97e4965"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f27",
+      "predicate": "https://schema.org/url",
+      "object": "https://factlens.example.org/reviews/f27"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f13",
+      "predicate": "https://schema.org/itemReviewed",
+      "object": "https://w3id.org/newscred/resource/claim/c12"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f02",
+      "predicate": "https://schema.org/itemReviewed",
+      "object": "https://w3id.org/newscred/resource/claim/c02"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c10",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Claim"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c14",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Claim"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c25",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Claim"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f14",
+      "predicate": "https://schema.org/url",
+      "object": "https://checkpoint-review.example.org/reviews/f14"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f25",
+      "predicate": "https://schema.org/itemReviewed",
+      "object": "https://w3id.org/newscred/resource/claim/c27"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f11",
+      "predicate": "https://schema.org/claimReviewed",
+      "object": "Drinking coffee prevents all types of cancer."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f02",
+      "predicate": "https://schema.org/url",
+      "object": "https://vericheck.example.org/reviews/f02"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f01",
+      "predicate": "https://schema.org/url",
+      "object": "https://factlens.example.org/reviews/f01"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f15",
+      "predicate": "https://schema.org/reviewRating",
+      "object": "N2ec068b7d79444ccb901295fa3544eae"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f19",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/factchecker/checkpoint"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f23",
+      "predicate": "https://schema.org/claimReviewed",
+      "object": "Eating only chocolate makes belly fat disappear."
+    },
+    {
+      "subject": "N40af5a660e1541cc806ec2a5323a18bb",
+      "predicate": "https://schema.org/alternateName",
+      "object": "Mostly correct"
+    },
+    {
+      "subject": "N3fae24b4499e4ceebd3f54080d25b8d4",
+      "predicate": "https://schema.org/ratingValue",
+      "object": "0.0"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f08",
+      "predicate": "https://schema.org/claimReviewed",
+      "object": "The ransomware attack disrupted the systems of twelve hospitals."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f16",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/factchecker/claimwatch"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c08",
+      "predicate": "https://schema.org/text",
+      "object": "The ransomware attack disrupted the systems of twelve hospitals."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c05",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Claim"
+    },
+    {
+      "subject": "N7aa6ecb9414f4fefbd151331756456d3",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Rating"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factchecker/vericheck",
+      "predicate": "https://schema.org/name",
+      "object": "VeriCheck Desk"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c27",
+      "predicate": "https://schema.org/appearance",
+      "object": "https://viral-feed.example.org/articles/a06"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c06",
+      "predicate": "https://schema.org/appearance",
+      "object": "https://daily-spark.example.org/articles/a05"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f08",
+      "predicate": "https://schema.org/itemReviewed",
+      "object": "https://w3id.org/newscred/resource/claim/c08"
+    },
+    {
+      "subject": "N3e62931b1f25413a8faa9cd19f56b0a6",
+      "predicate": "https://schema.org/ratingValue",
+      "object": "0.0"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f05",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/ClaimReview"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f21",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/factchecker/checkpoint"
+    },
+    {
+      "subject": "N0376245c01984788ac45527e05132d24",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Rating"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c22",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Claim"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c22",
+      "predicate": "https://schema.org/appearance",
+      "object": "https://viral-feed.example.org/articles/a21"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f13",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/ClaimReview"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f19",
+      "predicate": "https://schema.org/url",
+      "object": "https://checkpoint-review.example.org/reviews/f19"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f12",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-15T12:00:00+00:00"
+    },
+    {
+      "subject": "N0376245c01984788ac45527e05132d24",
+      "predicate": "https://schema.org/alternateName",
+      "object": "correct"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f22",
+      "predicate": "https://schema.org/url",
+      "object": "https://claimwatch.example.org/reviews/f22"
+    },
+    {
+      "subject": "N36c0fa576ac64164bcd0213c18e55fcd",
+      "predicate": "https://schema.org/alternateName",
+      "object": "False"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f07",
+      "predicate": "https://schema.org/itemReviewed",
+      "object": "https://w3id.org/newscred/resource/claim/c07"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c03",
+      "predicate": "https://schema.org/text",
+      "object": "New solar plants near Aswan were connected to the national grid this month."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f14",
+      "predicate": "https://schema.org/reviewRating",
+      "object": "N223185ad4f804d8face44de3bb961510"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c19",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Claim"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c20",
+      "predicate": "https://schema.org/text",
+      "object": "Parliament debated an amendment to the data protection law."
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f12",
+      "predicate": "https://schema.org/reviewRating",
+      "object": "Ne01ca3c1b0b84f0f9f1b69d05914a802"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c16",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Claim"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f16",
+      "predicate": "https://schema.org/itemReviewed",
+      "object": "https://w3id.org/newscred/resource/claim/c15"
+    },
+    {
+      "subject": "N1869078e3c7a4112b88bf1af7deb48e9",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Rating"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c09",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Claim"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c17",
+      "predicate": "https://schema.org/text",
+      "object": "Taking megadoses of vitamin C cures the common cold."
+    },
+    {
+      "subject": "N0211b0f2cd5c45ca904f23e3bb51deae",
+      "predicate": "https://schema.org/alternateName",
+      "object": "Exaggerated"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c04",
+      "predicate": "https://schema.org/appearance",
+      "object": "https://meridian-press.example.org/articles/a04"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f11",
+      "predicate": "https://schema.org/itemReviewed",
+      "object": "https://w3id.org/newscred/resource/claim/c10"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f06",
+      "predicate": "https://schema.org/itemReviewed",
+      "object": "https://w3id.org/newscred/resource/claim/c06"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f20",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/factchecker/factlens"
+    },
+    {
+      "subject": "N0573ab1a479747f6a8415590ad72e498",
+      "predicate": "https://schema.org/ratingValue",
+      "object": "0.0"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f08",
+      "predicate": "https://schema.org/url",
+      "object": "https://vericheck.example.org/reviews/f08"
+    },
+    {
+      "subject": "N1869078e3c7a4112b88bf1af7deb48e9",
+      "predicate": "https://schema.org/alternateName",
+      "object": "Correct"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f10",
+      "predicate": "https://schema.org/reviewRating",
+      "object": "N22e4a8d8029746b79e0290ff31f51b43"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f03",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/ClaimReview"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f05",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-10T12:00:00+00:00"
+    },
+    {
+      "subject": "Nc2acfa80ca4642d2b892ad55b6bd7dea",
+      "predicate": "https://schema.org/ratingValue",
+      "object": "1.0"
+    },
+    {
+      "subject": "Nadbb09dfd1004111a0a7275527ef4fd7",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Rating"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f06",
+      "predicate": "https://schema.org/url",
+      "object": "https://factlens.example.org/reviews/f06"
+    }
+  ],
+  "turtle": "@prefix schema: <https://schema.org/> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n<https://w3id.org/newscred/resource/factcheck/f01> a schema:ClaimReview ;\n    schema:author <https://w3id.org/newscred/resource/factchecker/factlens> ;\n    schema:claimReviewed \"The metro expansion added three new stations in Cairo.\" ;\n    schema:datePublished \"2026-09-03T12:00:00+00:00\"^^xsd:dateTime ;\n    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c01> ;\n    schema:reviewRating [ a schema:Rating ;\n            schema:alternateName \"Correct\" ;\n            schema:ratingValue \"1.0\"^^xsd:float ] ;\n    schema:url \"https://factlens.example.org/reviews/f01\"^^xsd:anyURI .\n\n<https://w3id.org/newscred/resource/factcheck/f02> a schema:ClaimReview ;\n    schema:author <https://w3id.org/newscred/resource/factchecker/vericheck> ;\n    schema:claimReviewed \"Influenza vaccine uptake in Egypt rose compared with the previous season.\" ;\n    schema:datePublished \"2026-09-06T12:00:00+00:00\"^^xsd:dateTime ;\n    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c02> ;\n    schema:reviewRating [ a schema:Rating ;\n            schema:alternateName \"Accurate\" ;\n            schema:ratingValue \"1.0\"^^xsd:float ] ;\n    schema:url \"https://vericheck.example.org/reviews/f02\"^^xsd:anyURI .\n\n<https://w3id.org/newscred/resource/factcheck/f03> a schema:ClaimReview ;\n    schema:author <https://w3id.org/newscred/resource/factchecker/factlens> ;\n    schema:claimReviewed \"New solar plants near Aswan were connected to the national grid this month.\" ;\n    schema:datePublished \"2026-09-08T12:00:00+00:00\"^^xsd:dateTime ;\n    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c03> ;\n    schema:reviewRating [ a schema:Rating ;\n            schema:alternateName \"Correct\" ;\n            schema:ratingValue \"1.0\"^^xsd:float ] ;\n    schema:url \"https://factlens.example.org/reviews/f03\"^^xsd:anyURI .\n\n<https://w3id.org/newscred/resource/factcheck/f04> a schema:ClaimReview ;\n    schema:author <https://w3id.org/newscred/resource/factchecker/claimwatch> ;\n    schema:claimReviewed \"The European Union has adopted rules that classify AI systems by risk level.\" ;\n    schema:datePublished \"2026-09-09T12:00:00+00:00\"^^xsd:dateTime ;\n    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c04> ;\n    schema:reviewRating [ a schema:Rating ;\n            schema:alternateName \"Mostly accurate\" ;\n            schema:ratingValue \"0.75\"^^xsd:float ] ;\n    schema:url \"https://claimwatch.example.org/reviews/f04\"^^xsd:anyURI .\n\n<https://w3id.org/newscred/resource/factcheck/f05> a schema:ClaimReview ;\n    schema:author <https://w3id.org/newscred/resource/factchecker/vericheck> ;\n    schema:claimReviewed \"Drinking hot water every 15 minutes kills the influenza virus.\" ;\n    schema:datePublished \"2026-09-10T12:00:00+00:00\"^^xsd:dateTime ;\n    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c05> ;\n    schema:reviewRating [ a schema:Rating ;\n            schema:alternateName \"False\" ;\n            schema:ratingValue \"0.0\"^^xsd:float ] ;\n    schema:url \"https://vericheck.example.org/reviews/f05\"^^xsd:anyURI .\n\n<https://w3id.org/newscred/resource/factcheck/f06> a schema:ClaimReview ;\n    schema:author <https://w3id.org/newscred/resource/factchecker/factlens> ;\n    schema:claimReviewed \"The World Health Organization recommends hot water as an influenza cure.\" ;\n    schema:datePublished \"2026-09-10T15:00:00+00:00\"^^xsd:dateTime ;\n    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c06> ;\n    schema:reviewRating [ a schema:Rating ;\n            schema:alternateName \"Fabricated\" ;\n            schema:ratingValue \"0.0\"^^xsd:float ] ;\n    schema:url \"https://factlens.example.org/reviews/f06\"^^xsd:anyURI .\n\n<https://w3id.org/newscred/resource/factcheck/f07> a schema:ClaimReview ;\n    schema:author <https://w3id.org/newscred/resource/factchecker/checkpoint> ;\n    schema:claimReviewed \"The new vaccine makes people's skin magnetic.\" ;\n    schema:datePublished \"2026-09-11T12:00:00+00:00\"^^xsd:dateTime ;\n    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c07> ;\n    schema:reviewRating [ a schema:Rating ;\n            schema:alternateName \"Pants on fire\" ;\n            schema:ratingValue \"0.0\"^^xsd:float ] ;\n    schema:url \"https://checkpoint-review.example.org/reviews/f07\"^^xsd:anyURI .\n\n<https://w3id.org/newscred/resource/factcheck/f08> a schema:ClaimReview ;\n    schema:author <https://w3id.org/newscred/resource/factchecker/vericheck> ;\n    schema:claimReviewed \"The ransomware attack disrupted the systems of twelve hospitals.\" ;\n    schema:datePublished \"2026-09-12T12:00:00+00:00\"^^xsd:dateTime ;\n    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c08> ;\n    schema:reviewRating [ a schema:Rating ;\n            schema:alternateName \"Mostly accurate\" ;\n            schema:ratingValue \"0.75\"^^xsd:float ] ;\n    schema:url \"https://vericheck.example.org/reviews/f08\"^^xsd:anyURI .\n\n<https://w3id.org/newscred/resource/factcheck/f09> a schema:ClaimReview ;\n    schema:author <https://w3id.org/newscred/resource/factchecker/claimwatch> ;\n    schema:claimReviewed \"The ransomware attack disrupted the systems of twelve hospitals.\" ;\n    schema:datePublished \"2026-09-13T12:00:00+00:00\"^^xsd:dateTime ;\n    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c08> ;\n    schema:reviewRating [ a schema:Rating ;\n            schema:alternateName \"Exaggerated\" ;\n            schema:ratingValue \"0.25\"^^xsd:float ] ;\n    schema:url \"https://claimwatch.example.org/reviews/f09\"^^xsd:anyURI .\n\n<https://w3id.org/newscred/resource/factcheck/f10> a schema:ClaimReview ;\n    schema:author <https://w3id.org/newscred/resource/factchecker/factlens> ;\n    schema:claimReviewed \"A lunar survey mapped water-ice deposits near the Moon's south pole.\" ;\n    schema:datePublished \"2026-09-13T12:00:00+00:00\"^^xsd:dateTime ;\n    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c09> ;\n    schema:reviewRating [ a schema:Rating ;\n            schema:alternateName \"Mostly correct\" ;\n            schema:ratingValue \"0.75\"^^xsd:float ] ;\n    schema:url \"https://factlens.example.org/reviews/f10\"^^xsd:anyURI .\n\n<https://w3id.org/newscred/resource/factcheck/f11> a schema:ClaimReview ;\n    schema:author <https://w3id.org/newscred/resource/factchecker/vericheck> ;\n    schema:claimReviewed \"Drinking coffee prevents all types of cancer.\" ;\n    schema:datePublished \"2026-09-14T12:00:00+00:00\"^^xsd:dateTime ;\n    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c10> ;\n    schema:reviewRating [ a schema:Rating ;\n            schema:alternateName \"False\" ;\n            schema:ratingValue \"0.0\"^^xsd:float ] ;\n    schema:url \"https://vericheck.example.org/reviews/f11\"^^xsd:anyURI .\n\n<https://w3id.org/newscred/resource/factcheck/f12> a schema:ClaimReview ;\n    schema:author <https://w3id.org/newscred/resource/factchecker/factlens> ;\n    schema:claimReviewed \"The central bank kept its key interest rates unchanged.\" ;\n    schema:datePublished \"2026-09-15T12:00:00+00:00\"^^xsd:dateTime ;\n    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c11> ;\n    schema:reviewRating [ a schema:Rating ;\n            schema:alternateName \"Correct\" ;\n            schema:ratingValue \"1.0\"^^xsd:float ] ;\n    schema:url \"https://factlens.example.org/reviews/f12\"^^xsd:anyURI .\n\n<https://w3id.org/newscred/resource/factcheck/f13> a schema:ClaimReview ;\n    schema:author <https://w3id.org/newscred/resource/factchecker/claimwatch> ;\n    schema:claimReviewed \"Global oil demand growth is slowing as electric vehicle sales rise.\" ;\n    schema:datePublished \"2026-09-16T12:00:00+00:00\"^^xsd:dateTime ;\n    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c12> ;\n    schema:reviewRating [ a schema:Rating ;\n            schema:alternateName \"Mostly accurate\" ;\n            schema:ratingValue \"0.75\"^^xsd:float ] ;\n    schema:url \"https://claimwatch.example.org/reviews/f13\"^^xsd:anyURI .\n\n<https://w3id.org/newscred/resource/factcheck/f14> a schema:ClaimReview ;\n    schema:author <https://w3id.org/newscred/resource/factchecker/checkpoint> ;\n    schema:claimReviewed \"The election result was decided before any votes were cast.\" ;\n    schema:datePublished \"2026-09-17T12:00:00+00:00\"^^xsd:dateTime ;\n    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c13> ;\n    schema:reviewRating [ a schema:Rating ;\n            schema:alternateName \"False\" ;\n            schema:ratingValue \"0.0\"^^xsd:float ] ;\n    schema:url \"https://checkpoint-review.example.org/reviews/f14\"^^xsd:anyURI .\n\n<https://w3id.org/newscred/resource/factcheck/f15> a schema:ClaimReview ;\n    schema:author <https://w3id.org/newscred/resource/factchecker/vericheck> ;\n    schema:claimReviewed \"Living near 5G masts causes chronic headaches.\" ;\n    schema:datePublished \"2026-09-18T12:00:00+00:00\"^^xsd:dateTime ;\n    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c14> ;\n    schema:reviewRating [ a schema:Rating ;\n            schema:alternateName \"No evidence; false\" ;\n            schema:ratingValue \"0.0\"^^xsd:float ] ;\n    schema:url \"https://vericheck.example.org/reviews/f15\"^^xsd:anyURI .\n\n<https://w3id.org/newscred/resource/factcheck/f16> a schema:ClaimReview ;\n    schema:author <https://w3id.org/newscred/resource/factchecker/claimwatch> ;\n    schema:claimReviewed \"The Alexandria city council approved new bike lanes.\" ;\n    schema:datePublished \"2026-09-19T12:00:00+00:00\"^^xsd:dateTime ;\n    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c15> ;\n    schema:reviewRating [ a schema:Rating ;\n            schema:alternateName \"Accurate\" ;\n            schema:ratingValue \"1.0\"^^xsd:float ] ;\n    schema:url \"https://claimwatch.example.org/reviews/f16\"^^xsd:anyURI .\n\n<https://w3id.org/newscred/resource/factcheck/f17> a schema:ClaimReview ;\n    schema:author <https://w3id.org/newscred/resource/factchecker/factlens> ;\n    schema:claimReviewed \"A Mediterranean diet is associated with lower risk of heart disease.\" ;\n    schema:datePublished \"2026-09-20T12:00:00+00:00\"^^xsd:dateTime ;\n    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c16> ;\n    schema:reviewRating [ a schema:Rating ;\n            schema:alternateName \"Mostly correct\" ;\n            schema:ratingValue \"0.75\"^^xsd:float ] ;\n    schema:url \"https://factlens.example.org/reviews/f17\"^^xsd:anyURI .\n\n<https://w3id.org/newscred/resource/factcheck/f18> a schema:ClaimReview ;\n    schema:author <https://w3id.org/newscred/resource/factchecker/vericheck> ;\n    schema:claimReviewed \"Taking megadoses of vitamin C cures the common cold.\" ;\n    schema:datePublished \"2026-09-21T12:00:00+00:00\"^^xsd:dateTime ;\n    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c17> ;\n    schema:reviewRating [ a schema:Rating ;\n            schema:alternateName \"False\" ;\n            schema:ratingValue \"0.0\"^^xsd:float ] ;\n    schema:url \"https://vericheck.example.org/reviews/f18\"^^xsd:anyURI .\n\n<https://w3id.org/newscred/resource/factcheck/f19> a schema:ClaimReview ;\n    schema:author <https://w3id.org/newscred/resource/factchecker/checkpoint> ;\n    schema:claimReviewed \"Most phishing attacks succeed because users reuse passwords.\" ;\n    schema:datePublished \"2026-09-23T12:00:00+00:00\"^^xsd:dateTime ;\n    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c19> ;\n    schema:reviewRating [ a schema:Rating ;\n            schema:alternateName \"Half true\" ;\n            schema:ratingValue \"0.5\"^^xsd:float ] ;\n    schema:url \"https://checkpoint-review.example.org/reviews/f19\"^^xsd:anyURI .\n\n<https://w3id.org/newscred/resource/factcheck/f20> a schema:ClaimReview ;\n    schema:author <https://w3id.org/newscred/resource/factchecker/factlens> ;\n    schema:claimReviewed \"Several southern European cities recorded their highest temperatures on record.\" ;\n    schema:datePublished \"2026-09-25T12:00:00+00:00\"^^xsd:dateTime ;\n    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c21> ;\n    schema:reviewRating [ a schema:Rating ;\n            schema:alternateName \"Correct\" ;\n            schema:ratingValue \"1.0\"^^xsd:float ] ;\n    schema:url \"https://factlens.example.org/reviews/f20\"^^xsd:anyURI .\n\n<https://w3id.org/newscred/resource/factcheck/f21> a schema:ClaimReview ;\n    schema:author <https://w3id.org/newscred/resource/factchecker/checkpoint> ;\n    schema:claimReviewed \"Climate change is a hoax invented by scientists.\" ;\n    schema:datePublished \"2026-09-26T12:00:00+00:00\"^^xsd:dateTime ;\n    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c22> ;\n    schema:reviewRating [ a schema:Rating ;\n            schema:alternateName \"False\" ;\n            schema:ratingValue \"0.0\"^^xsd:float ] ;\n    schema:url \"https://checkpoint-review.example.org/reviews/f21\"^^xsd:anyURI .\n\n<https://w3id.org/newscred/resource/factcheck/f22> a schema:ClaimReview ;\n    schema:author <https://w3id.org/newscred/resource/factchecker/claimwatch> ;\n    schema:claimReviewed \"The African Union summit placed energy access on its agenda.\" ;\n    schema:datePublished \"2026-09-27T12:00:00+00:00\"^^xsd:dateTime ;\n    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c23> ;\n    schema:reviewRating [ a schema:Rating ;\n            schema:alternateName \"Mostly accurate\" ;\n            schema:ratingValue \"0.75\"^^xsd:float ] ;\n    schema:url \"https://claimwatch.example.org/reviews/f22\"^^xsd:anyURI .\n\n<https://w3id.org/newscred/resource/factcheck/f23> a schema:ClaimReview ;\n    schema:author <https://w3id.org/newscred/resource/factchecker/vericheck> ;\n    schema:claimReviewed \"Eating only chocolate makes belly fat disappear.\" ;\n    schema:datePublished \"2026-09-28T12:00:00+00:00\"^^xsd:dateTime ;\n    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c24> ;\n    schema:reviewRating [ a schema:Rating ;\n            schema:alternateName \"False\" ;\n            schema:ratingValue \"0.0\"^^xsd:float ] ;\n    schema:url \"https://vericheck.example.org/reviews/f23\"^^xsd:anyURI .\n\n<https://w3id.org/newscred/resource/factcheck/f25> a schema:ClaimReview ;\n    schema:author <https://w3id.org/newscred/resource/factchecker/factlens> ;\n    schema:claimReviewed \"Vaccine ingredients include tracking microchips.\" ;\n    schema:datePublished \"2026-09-12T12:00:00+00:00\"^^xsd:dateTime ;\n    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c27> ;\n    schema:reviewRating [ a schema:Rating ;\n            schema:alternateName \"False\" ;\n            schema:ratingValue \"0.0\"^^xsd:float ] ;\n    schema:url \"https://factlens.example.org/reviews/f25\"^^xsd:anyURI .\n\n<https://w3id.org/newscred/resource/factcheck/f26> a schema:ClaimReview ;\n    schema:author <https://w3id.org/newscred/resource/factchecker/claimwatch> ;\n    schema:claimReviewed \"Egypt launched a national programme to train people in AI skills.\" ;\n    schema:datePublished \"2026-09-29T00:00:00+00:00\"^^xsd:dateTime ;\n    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c25> ;\n    schema:reviewRating [ a schema:Rating ;\n            schema:alternateName \"Accurate\" ;\n            schema:ratingValue \"1.0\"^^xsd:float ] ;\n    schema:url \"https://claimwatch.example.org/reviews/f26\"^^xsd:anyURI .\n\n<https://w3id.org/newscred/resource/factcheck/f27> a schema:ClaimReview ;\n    schema:author <https://w3id.org/newscred/resource/factchecker/factlens> ;\n    schema:claimReviewed \"Parliament debated an amendment to the data protection law.\" ;\n    schema:datePublished \"2026-09-24T09:00:00+00:00\"^^xsd:dateTime ;\n    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c20> ;\n    schema:reviewRating [ a schema:Rating ;\n            schema:alternateName \"correct\" ;\n            schema:ratingValue \"1.0\"^^xsd:float ] ;\n    schema:url \"https://factlens.example.org/reviews/f27\"^^xsd:anyURI .\n\n<https://w3id.org/newscred/resource/claim/c01> a schema:Claim ;\n    schema:appearance \"https://nile-wire.example.org/articles/a01\"^^xsd:anyURI ;\n    schema:text \"The metro expansion added three new stations in Cairo.\" .\n\n<https://w3id.org/newscred/resource/claim/c02> a schema:Claim ;\n    schema:appearance \"https://nile-wire.example.org/articles/a02\"^^xsd:anyURI ;\n    schema:text \"Influenza vaccine uptake in Egypt rose compared with the previous season.\" .\n\n<https://w3id.org/newscred/resource/claim/c03> a schema:Claim ;\n    schema:appearance \"https://meridian-press.example.org/articles/a03\"^^xsd:anyURI ;\n    schema:text \"New solar plants near Aswan were connected to the national grid this month.\" .\n\n<https://w3id.org/newscred/resource/claim/c04> a schema:Claim ;\n    schema:appearance \"https://meridian-press.example.org/articles/a04\"^^xsd:anyURI ;\n    schema:text \"The European Union has adopted rules that classify AI systems by risk level.\" .\n\n<https://w3id.org/newscred/resource/claim/c05> a schema:Claim ;\n    schema:appearance \"https://daily-spark.example.org/articles/a05\"^^xsd:anyURI ;\n    schema:text \"Drinking hot water every 15 minutes kills the influenza virus.\" .\n\n<https://w3id.org/newscred/resource/claim/c06> a schema:Claim ;\n    schema:appearance \"https://daily-spark.example.org/articles/a05\"^^xsd:anyURI ;\n    schema:text \"The World Health Organization recommends hot water as an influenza cure.\" .\n\n<https://w3id.org/newscred/resource/claim/c07> a schema:Claim ;\n    schema:appearance \"https://viral-feed.example.org/articles/a06\"^^xsd:anyURI ;\n    schema:text \"The new vaccine makes people's skin magnetic.\" .\n\n<https://w3id.org/newscred/resource/claim/c09> a schema:Claim ;\n    schema:appearance \"https://global-brief.example.org/articles/a08\"^^xsd:anyURI ;\n    schema:text \"A lunar survey mapped water-ice deposits near the Moon's south pole.\" .\n\n<https://w3id.org/newscred/resource/claim/c10> a schema:Claim ;\n    schema:appearance \"https://global-brief.example.org/articles/a09\"^^xsd:anyURI ;\n    schema:text \"Drinking coffee prevents all types of cancer.\" .\n\n<https://w3id.org/newscred/resource/claim/c11> a schema:Claim ;\n    schema:appearance \"https://global-brief.example.org/articles/a10\"^^xsd:anyURI ;\n    schema:text \"The central bank kept its key interest rates unchanged.\" .\n\n<https://w3id.org/newscred/resource/claim/c12> a schema:Claim ;\n    schema:appearance \"https://global-brief.example.org/articles/a11\"^^xsd:anyURI ;\n    schema:text \"Global oil demand growth is slowing as electric vehicle sales rise.\" .\n\n<https://w3id.org/newscred/resource/claim/c13> a schema:Claim ;\n    schema:appearance \"https://daily-spark.example.org/articles/a12\"^^xsd:anyURI ;\n    schema:text \"The election result was decided before any votes were cast.\" .\n\n<https://w3id.org/newscred/resource/claim/c14> a schema:Claim ;\n    schema:appearance \"https://truthline.example.org/articles/a13\"^^xsd:anyURI ;\n    schema:text \"Living near 5G masts causes chronic headaches.\" .\n\n<https://w3id.org/newscred/resource/claim/c15> a schema:Claim ;\n    schema:appearance \"https://truthline.example.org/articles/a14\"^^xsd:anyURI ;\n    schema:text \"The Alexandria city council approved new bike lanes.\" .\n\n<https://w3id.org/newscred/resource/claim/c16> a schema:Claim ;\n    schema:appearance \"https://pharos-health.example.org/articles/a15\"^^xsd:anyURI ;\n    schema:text \"A Mediterranean diet is associated with lower risk of heart disease.\" .\n\n<https://w3id.org/newscred/resource/claim/c17> a schema:Claim ;\n    schema:appearance \"https://pharos-health.example.org/articles/a16\"^^xsd:anyURI ;\n    schema:text \"Taking megadoses of vitamin C cures the common cold.\" .\n\n<https://w3id.org/newscred/resource/claim/c19> a schema:Claim ;\n    schema:appearance \"https://techpulse.example.org/articles/a18\"^^xsd:anyURI ;\n    schema:text \"Most phishing attacks succeed because users reuse passwords.\" .\n\n<https://w3id.org/newscred/resource/claim/c20> a schema:Claim ;\n    schema:appearance \"https://nile-wire.example.org/articles/a19\"^^xsd:anyURI ;\n    schema:text \"Parliament debated an amendment to the data protection law.\" .\n\n<https://w3id.org/newscred/resource/claim/c21> a schema:Claim ;\n    schema:appearance \"https://meridian-press.example.org/articles/a20\"^^xsd:anyURI ;\n    schema:text \"Several southern European cities recorded their highest temperatures on record.\" .\n\n<https://w3id.org/newscred/resource/claim/c22> a schema:Claim ;\n    schema:appearance \"https://viral-feed.example.org/articles/a21\"^^xsd:anyURI ;\n    schema:text \"Climate change is a hoax invented by scientists.\" .\n\n<https://w3id.org/newscred/resource/claim/c23> a schema:Claim ;\n    schema:appearance \"https://meridian-press.example.org/articles/a22\"^^xsd:anyURI ;\n    schema:text \"The African Union summit placed energy access on its agenda.\" .\n\n<https://w3id.org/newscred/resource/claim/c24> a schema:Claim ;\n    schema:appearance \"https://daily-spark.example.org/articles/a23\"^^xsd:anyURI ;\n    schema:text \"Eating only chocolate makes belly fat disappear.\" .\n\n<https://w3id.org/newscred/resource/claim/c25> a schema:Claim ;\n    schema:appearance \"https://nile-wire.example.org/articles/a24\"^^xsd:anyURI ;\n    schema:text \"Egypt launched a national programme to train people in AI skills.\" .\n\n<https://w3id.org/newscred/resource/claim/c27> a schema:Claim ;\n    schema:appearance \"https://viral-feed.example.org/articles/a06\"^^xsd:anyURI ;\n    schema:text \"Vaccine ingredients include tracking microchips.\" .\n\n<https://w3id.org/newscred/resource/claim/c08> a schema:Claim ;\n    schema:appearance \"https://techpulse.example.org/articles/a07\"^^xsd:anyURI ;\n    schema:text \"The ransomware attack disrupted the systems of twelve hospitals.\" .\n\n<https://w3id.org/newscred/resource/factchecker/checkpoint> a schema:Organization ;\n    schema:name \"CheckPoint Review\"@en .\n\n<https://w3id.org/newscred/resource/factchecker/claimwatch> a schema:Organization ;\n    schema:name \"ClaimWatch Initiative\"@en .\n\n<https://w3id.org/newscred/resource/factchecker/vericheck> a schema:Organization ;\n    schema:name \"VeriCheck Desk\"@en .\n\n<https://w3id.org/newscred/resource/factchecker/factlens> a schema:Organization ;\n    schema:name \"FactLens Lab\"@en .\n\n",
+  "triples": [
+    [
+      "Nbbb9b27a4fe043d49f97b26e476fd877",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Rating"
+    ],
+    [
+      "Nfe8841f815aa4cb2bb1f585b1deb71c0",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Rating"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f12",
+      "https://schema.org/url",
+      "https://factlens.example.org/reviews/f12"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f26",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/factchecker/claimwatch"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c04",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Claim"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f04",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/factchecker/claimwatch"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f14",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/ClaimReview"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c10",
+      "https://schema.org/appearance",
+      "https://global-brief.example.org/articles/a09"
+    ],
+    [
+      "Nf783317df8614a3d9a07ae5e7754da74",
+      "https://schema.org/alternateName",
+      "Accurate"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f20",
+      "https://schema.org/reviewRating",
+      "N7add90b3498c4b849dd9d76af27dcfc3"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factchecker/checkpoint",
+      "https://schema.org/name",
+      "CheckPoint Review"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f26",
+      "https://schema.org/url",
+      "https://claimwatch.example.org/reviews/f26"
+    ],
+    [
+      "N223185ad4f804d8face44de3bb961510",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Rating"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c16",
+      "https://schema.org/appearance",
+      "https://pharos-health.example.org/articles/a15"
+    ],
+    [
+      "Nb126ca7d8d19419cb3f1b92c728eeb87",
+      "https://schema.org/ratingValue",
+      "0.75"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c01",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Claim"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f18",
+      "https://schema.org/reviewRating",
+      "N7aa6ecb9414f4fefbd151331756456d3"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c02",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Claim"
+    ],
+    [
+      "Nb126ca7d8d19419cb3f1b92c728eeb87",
+      "https://schema.org/alternateName",
+      "Mostly accurate"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c10",
+      "https://schema.org/text",
+      "Drinking coffee prevents all types of cancer."
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f11",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/ClaimReview"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f25",
+      "https://schema.org/datePublished",
+      "2026-09-12T12:00:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f17",
+      "https://schema.org/datePublished",
+      "2026-09-20T12:00:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c03",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Claim"
+    ],
+    [
+      "Na66def1d84234aaaa2463675916eab03",
+      "https://schema.org/alternateName",
+      "Mostly accurate"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f10",
+      "https://schema.org/datePublished",
+      "2026-09-13T12:00:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f10",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/factchecker/factlens"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f20",
+      "https://schema.org/datePublished",
+      "2026-09-25T12:00:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f17",
+      "https://schema.org/claimReviewed",
+      "A Mediterranean diet is associated with lower risk of heart disease."
+    ],
+    [
+      "N986153b3839247a5a34de5baceeb46eb",
+      "https://schema.org/ratingValue",
+      "0.0"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f09",
+      "https://schema.org/claimReviewed",
+      "The ransomware attack disrupted the systems of twelve hospitals."
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f10",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/ClaimReview"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f25",
+      "https://schema.org/url",
+      "https://factlens.example.org/reviews/f25"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f27",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/factchecker/factlens"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f09",
+      "https://schema.org/itemReviewed",
+      "https://w3id.org/newscred/resource/claim/c08"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c12",
+      "https://schema.org/text",
+      "Global oil demand growth is slowing as electric vehicle sales rise."
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f15",
+      "https://schema.org/itemReviewed",
+      "https://w3id.org/newscred/resource/claim/c14"
+    ],
+    [
+      "N0376245c01984788ac45527e05132d24",
+      "https://schema.org/ratingValue",
+      "1.0"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f19",
+      "https://schema.org/reviewRating",
+      "N2d7f0b15c1234b4d84f532794b0c865f"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f15",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/ClaimReview"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f15",
+      "https://schema.org/datePublished",
+      "2026-09-18T12:00:00+00:00"
+    ],
+    [
+      "N28dc8f1b684f4b34abbaa302b97e4965",
+      "https://schema.org/alternateName",
+      "Accurate"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c17",
+      "https://schema.org/appearance",
+      "https://pharos-health.example.org/articles/a16"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f21",
+      "https://schema.org/url",
+      "https://checkpoint-review.example.org/reviews/f21"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f10",
+      "https://schema.org/url",
+      "https://factlens.example.org/reviews/f10"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f26",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/ClaimReview"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c13",
+      "https://schema.org/appearance",
+      "https://daily-spark.example.org/articles/a12"
+    ],
+    [
+      "N0573ab1a479747f6a8415590ad72e498",
+      "https://schema.org/alternateName",
+      "False"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c07",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Claim"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f04",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/ClaimReview"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f01",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/ClaimReview"
+    ],
+    [
+      "N1869078e3c7a4112b88bf1af7deb48e9",
+      "https://schema.org/ratingValue",
+      "1.0"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c06",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Claim"
+    ],
+    [
+      "Na66def1d84234aaaa2463675916eab03",
+      "https://schema.org/ratingValue",
+      "0.75"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f18",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/ClaimReview"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f05",
+      "https://schema.org/url",
+      "https://vericheck.example.org/reviews/f05"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c08",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Claim"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f18",
+      "https://schema.org/datePublished",
+      "2026-09-21T12:00:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c02",
+      "https://schema.org/text",
+      "Influenza vaccine uptake in Egypt rose compared with the previous season."
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c12",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Claim"
+    ],
+    [
+      "N3e62931b1f25413a8faa9cd19f56b0a6",
+      "https://schema.org/alternateName",
+      "False"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f09",
+      "https://schema.org/url",
+      "https://claimwatch.example.org/reviews/f09"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c05",
+      "https://schema.org/text",
+      "Drinking hot water every 15 minutes kills the influenza virus."
+    ],
+    [
+      "N0573ab1a479747f6a8415590ad72e498",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Rating"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f05",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/factchecker/vericheck"
+    ],
+    [
+      "N7aa6ecb9414f4fefbd151331756456d3",
+      "https://schema.org/alternateName",
+      "False"
+    ],
+    [
+      "Na66def1d84234aaaa2463675916eab03",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Rating"
+    ],
+    [
+      "Ne8e760005b324ae1a22db404a54636cc",
+      "https://schema.org/alternateName",
+      "Mostly accurate"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f26",
+      "https://schema.org/itemReviewed",
+      "https://w3id.org/newscred/resource/claim/c25"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f03",
+      "https://schema.org/claimReviewed",
+      "New solar plants near Aswan were connected to the national grid this month."
+    ],
+    [
+      "N28dc8f1b684f4b34abbaa302b97e4965",
+      "https://schema.org/ratingValue",
+      "1.0"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f07",
+      "https://schema.org/reviewRating",
+      "N986153b3839247a5a34de5baceeb46eb"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c24",
+      "https://schema.org/text",
+      "Eating only chocolate makes belly fat disappear."
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f02",
+      "https://schema.org/datePublished",
+      "2026-09-06T12:00:00+00:00"
+    ],
+    [
+      "N223185ad4f804d8face44de3bb961510",
+      "https://schema.org/alternateName",
+      "False"
+    ],
+    [
+      "N7add90b3498c4b849dd9d76af27dcfc3",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Rating"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f03",
+      "https://schema.org/reviewRating",
+      "N1869078e3c7a4112b88bf1af7deb48e9"
+    ],
+    [
+      "Nb9565327c5654c38ac6cb61a67be59e2",
+      "https://schema.org/alternateName",
+      "Fabricated"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f02",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/factchecker/vericheck"
+    ],
+    [
+      "N3e62931b1f25413a8faa9cd19f56b0a6",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Rating"
+    ],
+    [
+      "N3fae24b4499e4ceebd3f54080d25b8d4",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Rating"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f25",
+      "https://schema.org/reviewRating",
+      "N3fae24b4499e4ceebd3f54080d25b8d4"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f04",
+      "https://schema.org/reviewRating",
+      "Na66def1d84234aaaa2463675916eab03"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f04",
+      "https://schema.org/datePublished",
+      "2026-09-09T12:00:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factchecker/checkpoint",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Organization"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c01",
+      "https://schema.org/appearance",
+      "https://nile-wire.example.org/articles/a01"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c19",
+      "https://schema.org/text",
+      "Most phishing attacks succeed because users reuse passwords."
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f13",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/factchecker/claimwatch"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f18",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/factchecker/vericheck"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f23",
+      "https://schema.org/url",
+      "https://vericheck.example.org/reviews/f23"
+    ],
+    [
+      "Nfe8841f815aa4cb2bb1f585b1deb71c0",
+      "https://schema.org/alternateName",
+      "Mostly accurate"
+    ],
+    [
+      "N36c0fa576ac64164bcd0213c18e55fcd",
+      "https://schema.org/ratingValue",
+      "0.0"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c11",
+      "https://schema.org/appearance",
+      "https://global-brief.example.org/articles/a10"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f22",
+      "https://schema.org/itemReviewed",
+      "https://w3id.org/newscred/resource/claim/c23"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f21",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/ClaimReview"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factchecker/vericheck",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Organization"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f06",
+      "https://schema.org/reviewRating",
+      "Nb9565327c5654c38ac6cb61a67be59e2"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c20",
+      "https://schema.org/appearance",
+      "https://nile-wire.example.org/articles/a19"
+    ],
+    [
+      "Ne01ca3c1b0b84f0f9f1b69d05914a802",
+      "https://schema.org/alternateName",
+      "Correct"
+    ],
+    [
+      "N2ec068b7d79444ccb901295fa3544eae",
+      "https://schema.org/alternateName",
+      "No evidence; false"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f27",
+      "https://schema.org/itemReviewed",
+      "https://w3id.org/newscred/resource/claim/c20"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c03",
+      "https://schema.org/appearance",
+      "https://meridian-press.example.org/articles/a03"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f21",
+      "https://schema.org/datePublished",
+      "2026-09-26T12:00:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f19",
+      "https://schema.org/claimReviewed",
+      "Most phishing attacks succeed because users reuse passwords."
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f03",
+      "https://schema.org/datePublished",
+      "2026-09-08T12:00:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c09",
+      "https://schema.org/text",
+      "A lunar survey mapped water-ice deposits near the Moon's south pole."
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c21",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Claim"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f21",
+      "https://schema.org/reviewRating",
+      "N3e62931b1f25413a8faa9cd19f56b0a6"
+    ],
+    [
+      "N2d7f0b15c1234b4d84f532794b0c865f",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Rating"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c21",
+      "https://schema.org/text",
+      "Several southern European cities recorded their highest temperatures on record."
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f07",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/factchecker/checkpoint"
+    ],
+    [
+      "Ne8e760005b324ae1a22db404a54636cc",
+      "https://schema.org/ratingValue",
+      "0.75"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f25",
+      "https://schema.org/claimReviewed",
+      "Vaccine ingredients include tracking microchips."
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f02",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/ClaimReview"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f07",
+      "https://schema.org/url",
+      "https://checkpoint-review.example.org/reviews/f07"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c23",
+      "https://schema.org/appearance",
+      "https://meridian-press.example.org/articles/a22"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f12",
+      "https://schema.org/itemReviewed",
+      "https://w3id.org/newscred/resource/claim/c11"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c15",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Claim"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f01",
+      "https://schema.org/claimReviewed",
+      "The metro expansion added three new stations in Cairo."
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c16",
+      "https://schema.org/text",
+      "A Mediterranean diet is associated with lower risk of heart disease."
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f15",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/factchecker/vericheck"
+    ],
+    [
+      "Ne8e760005b324ae1a22db404a54636cc",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Rating"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f06",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/ClaimReview"
+    ],
+    [
+      "Nbbb9b27a4fe043d49f97b26e476fd877",
+      "https://schema.org/alternateName",
+      "False"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f02",
+      "https://schema.org/claimReviewed",
+      "Influenza vaccine uptake in Egypt rose compared with the previous season."
+    ],
+    [
+      "Ne01ca3c1b0b84f0f9f1b69d05914a802",
+      "https://schema.org/ratingValue",
+      "1.0"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f18",
+      "https://schema.org/url",
+      "https://vericheck.example.org/reviews/f18"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f23",
+      "https://schema.org/datePublished",
+      "2026-09-28T12:00:00+00:00"
+    ],
+    [
+      "N2ec068b7d79444ccb901295fa3544eae",
+      "https://schema.org/ratingValue",
+      "0.0"
+    ],
+    [
+      "N986153b3839247a5a34de5baceeb46eb",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Rating"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f19",
+      "https://schema.org/itemReviewed",
+      "https://w3id.org/newscred/resource/claim/c19"
+    ],
+    [
+      "Nfe8841f815aa4cb2bb1f585b1deb71c0",
+      "https://schema.org/ratingValue",
+      "0.75"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c04",
+      "https://schema.org/text",
+      "The European Union has adopted rules that classify AI systems by risk level."
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f15",
+      "https://schema.org/claimReviewed",
+      "Living near 5G masts causes chronic headaches."
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c01",
+      "https://schema.org/text",
+      "The metro expansion added three new stations in Cairo."
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f27",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/ClaimReview"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f27",
+      "https://schema.org/claimReviewed",
+      "Parliament debated an amendment to the data protection law."
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c13",
+      "https://schema.org/text",
+      "The election result was decided before any votes were cast."
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c07",
+      "https://schema.org/text",
+      "The new vaccine makes people's skin magnetic."
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f20",
+      "https://schema.org/claimReviewed",
+      "Several southern European cities recorded their highest temperatures on record."
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c25",
+      "https://schema.org/text",
+      "Egypt launched a national programme to train people in AI skills."
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c14",
+      "https://schema.org/appearance",
+      "https://truthline.example.org/articles/a13"
+    ],
+    [
+      "Nc2acfa80ca4642d2b892ad55b6bd7dea",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Rating"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f16",
+      "https://schema.org/datePublished",
+      "2026-09-19T12:00:00+00:00"
+    ],
+    [
+      "Nf783317df8614a3d9a07ae5e7754da74",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Rating"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f14",
+      "https://schema.org/datePublished",
+      "2026-09-17T12:00:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f11",
+      "https://schema.org/url",
+      "https://vericheck.example.org/reviews/f11"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f08",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/ClaimReview"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f23",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/ClaimReview"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f27",
+      "https://schema.org/datePublished",
+      "2026-09-24T09:00:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f16",
+      "https://schema.org/claimReviewed",
+      "The Alexandria city council approved new bike lanes."
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c19",
+      "https://schema.org/appearance",
+      "https://techpulse.example.org/articles/a18"
+    ],
+    [
+      "Nc2acfa80ca4642d2b892ad55b6bd7dea",
+      "https://schema.org/alternateName",
+      "Correct"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f21",
+      "https://schema.org/claimReviewed",
+      "Climate change is a hoax invented by scientists."
+    ],
+    [
+      "N40af5a660e1541cc806ec2a5323a18bb",
+      "https://schema.org/ratingValue",
+      "0.75"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c25",
+      "https://schema.org/appearance",
+      "https://nile-wire.example.org/articles/a24"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f09",
+      "https://schema.org/reviewRating",
+      "N0211b0f2cd5c45ca904f23e3bb51deae"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c22",
+      "https://schema.org/text",
+      "Climate change is a hoax invented by scientists."
+    ],
+    [
+      "N2d7f0b15c1234b4d84f532794b0c865f",
+      "https://schema.org/alternateName",
+      "Half true"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c02",
+      "https://schema.org/appearance",
+      "https://nile-wire.example.org/articles/a02"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f03",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/factchecker/factlens"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c15",
+      "https://schema.org/text",
+      "The Alexandria city council approved new bike lanes."
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f06",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/factchecker/factlens"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f06",
+      "https://schema.org/datePublished",
+      "2026-09-10T15:00:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f23",
+      "https://schema.org/reviewRating",
+      "Nbbb9b27a4fe043d49f97b26e476fd877"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c09",
+      "https://schema.org/appearance",
+      "https://global-brief.example.org/articles/a08"
+    ],
+    [
+      "N0211b0f2cd5c45ca904f23e3bb51deae",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Rating"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f16",
+      "https://schema.org/url",
+      "https://claimwatch.example.org/reviews/f16"
+    ],
+    [
+      "N40af5a660e1541cc806ec2a5323a18bb",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Rating"
+    ],
+    [
+      "N7add90b3498c4b849dd9d76af27dcfc3",
+      "https://schema.org/ratingValue",
+      "1.0"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f21",
+      "https://schema.org/itemReviewed",
+      "https://w3id.org/newscred/resource/claim/c22"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f19",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/ClaimReview"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f25",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/ClaimReview"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c06",
+      "https://schema.org/text",
+      "The World Health Organization recommends hot water as an influenza cure."
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c08",
+      "https://schema.org/appearance",
+      "https://techpulse.example.org/articles/a07"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f13",
+      "https://schema.org/claimReviewed",
+      "Global oil demand growth is slowing as electric vehicle sales rise."
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c12",
+      "https://schema.org/appearance",
+      "https://global-brief.example.org/articles/a11"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f08",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/factchecker/vericheck"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f22",
+      "https://schema.org/claimReviewed",
+      "The African Union summit placed energy access on its agenda."
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f13",
+      "https://schema.org/url",
+      "https://claimwatch.example.org/reviews/f13"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c13",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Claim"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f07",
+      "https://schema.org/claimReviewed",
+      "The new vaccine makes people's skin magnetic."
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f13",
+      "https://schema.org/datePublished",
+      "2026-09-16T12:00:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f01",
+      "https://schema.org/reviewRating",
+      "Nc2acfa80ca4642d2b892ad55b6bd7dea"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f16",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/ClaimReview"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f01",
+      "https://schema.org/datePublished",
+      "2026-09-03T12:00:00+00:00"
+    ],
+    [
+      "N7add90b3498c4b849dd9d76af27dcfc3",
+      "https://schema.org/alternateName",
+      "Correct"
+    ],
+    [
+      "N986153b3839247a5a34de5baceeb46eb",
+      "https://schema.org/alternateName",
+      "Pants on fire"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c07",
+      "https://schema.org/appearance",
+      "https://viral-feed.example.org/articles/a06"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c17",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Claim"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f11",
+      "https://schema.org/datePublished",
+      "2026-09-14T12:00:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f13",
+      "https://schema.org/reviewRating",
+      "Ne8e760005b324ae1a22db404a54636cc"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f03",
+      "https://schema.org/itemReviewed",
+      "https://w3id.org/newscred/resource/claim/c03"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f11",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/factchecker/vericheck"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f08",
+      "https://schema.org/reviewRating",
+      "Nb126ca7d8d19419cb3f1b92c728eeb87"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c27",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Claim"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f04",
+      "https://schema.org/claimReviewed",
+      "The European Union has adopted rules that classify AI systems by risk level."
+    ],
+    [
+      "N3fae24b4499e4ceebd3f54080d25b8d4",
+      "https://schema.org/alternateName",
+      "False"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f16",
+      "https://schema.org/reviewRating",
+      "Nf783317df8614a3d9a07ae5e7754da74"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f19",
+      "https://schema.org/datePublished",
+      "2026-09-23T12:00:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f14",
+      "https://schema.org/claimReviewed",
+      "The election result was decided before any votes were cast."
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f20",
+      "https://schema.org/url",
+      "https://factlens.example.org/reviews/f20"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c23",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Claim"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f14",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/factchecker/checkpoint"
+    ],
+    [
+      "N0211b0f2cd5c45ca904f23e3bb51deae",
+      "https://schema.org/ratingValue",
+      "0.25"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f22",
+      "https://schema.org/datePublished",
+      "2026-09-27T12:00:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f27",
+      "https://schema.org/reviewRating",
+      "N0376245c01984788ac45527e05132d24"
+    ],
+    [
+      "N2ec068b7d79444ccb901295fa3544eae",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Rating"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c05",
+      "https://schema.org/appearance",
+      "https://daily-spark.example.org/articles/a05"
+    ],
+    [
+      "Nb9565327c5654c38ac6cb61a67be59e2",
+      "https://schema.org/ratingValue",
+      "0.0"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f07",
+      "https://schema.org/datePublished",
+      "2026-09-11T12:00:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f23",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/factchecker/vericheck"
+    ],
+    [
+      "Nadbb09dfd1004111a0a7275527ef4fd7",
+      "https://schema.org/ratingValue",
+      "1.0"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f05",
+      "https://schema.org/itemReviewed",
+      "https://w3id.org/newscred/resource/claim/c05"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f26",
+      "https://schema.org/claimReviewed",
+      "Egypt launched a national programme to train people in AI skills."
+    ],
+    [
+      "N36c0fa576ac64164bcd0213c18e55fcd",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Rating"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f26",
+      "https://schema.org/datePublished",
+      "2026-09-29T00:00:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factchecker/claimwatch",
+      "https://schema.org/name",
+      "ClaimWatch Initiative"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c20",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Claim"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f01",
+      "https://schema.org/itemReviewed",
+      "https://w3id.org/newscred/resource/claim/c01"
+    ],
+    [
+      "N28dc8f1b684f4b34abbaa302b97e4965",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Rating"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f20",
+      "https://schema.org/itemReviewed",
+      "https://w3id.org/newscred/resource/claim/c21"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factchecker/claimwatch",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Organization"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f01",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/factchecker/factlens"
+    ],
+    [
+      "N22e4a8d8029746b79e0290ff31f51b43",
+      "https://schema.org/ratingValue",
+      "0.75"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f22",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/ClaimReview"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c21",
+      "https://schema.org/appearance",
+      "https://meridian-press.example.org/articles/a20"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f04",
+      "https://schema.org/url",
+      "https://claimwatch.example.org/reviews/f04"
+    ],
+    [
+      "Nf783317df8614a3d9a07ae5e7754da74",
+      "https://schema.org/ratingValue",
+      "1.0"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factchecker/factlens",
+      "https://schema.org/name",
+      "FactLens Lab"
+    ],
+    [
+      "N2d7f0b15c1234b4d84f532794b0c865f",
+      "https://schema.org/ratingValue",
+      "0.5"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f12",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/factchecker/factlens"
+    ],
+    [
+      "N7aa6ecb9414f4fefbd151331756456d3",
+      "https://schema.org/ratingValue",
+      "0.0"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f03",
+      "https://schema.org/url",
+      "https://factlens.example.org/reviews/f03"
+    ],
+    [
+      "N22e4a8d8029746b79e0290ff31f51b43",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Rating"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f08",
+      "https://schema.org/datePublished",
+      "2026-09-12T12:00:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f17",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/factchecker/factlens"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f18",
+      "https://schema.org/claimReviewed",
+      "Taking megadoses of vitamin C cures the common cold."
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f12",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/ClaimReview"
+    ],
+    [
+      "Nbbb9b27a4fe043d49f97b26e476fd877",
+      "https://schema.org/ratingValue",
+      "0.0"
+    ],
+    [
+      "N223185ad4f804d8face44de3bb961510",
+      "https://schema.org/ratingValue",
+      "0.0"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f17",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/ClaimReview"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f12",
+      "https://schema.org/claimReviewed",
+      "The central bank kept its key interest rates unchanged."
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f25",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/factchecker/factlens"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c11",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Claim"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f15",
+      "https://schema.org/url",
+      "https://vericheck.example.org/reviews/f15"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c11",
+      "https://schema.org/text",
+      "The central bank kept its key interest rates unchanged."
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f05",
+      "https://schema.org/claimReviewed",
+      "Drinking hot water every 15 minutes kills the influenza virus."
+    ],
+    [
+      "Nb126ca7d8d19419cb3f1b92c728eeb87",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Rating"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f10",
+      "https://schema.org/itemReviewed",
+      "https://w3id.org/newscred/resource/claim/c09"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f17",
+      "https://schema.org/reviewRating",
+      "N40af5a660e1541cc806ec2a5323a18bb"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c27",
+      "https://schema.org/text",
+      "Vaccine ingredients include tracking microchips."
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f20",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/ClaimReview"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f09",
+      "https://schema.org/datePublished",
+      "2026-09-13T12:00:00+00:00"
+    ],
+    [
+      "Ne01ca3c1b0b84f0f9f1b69d05914a802",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Rating"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f22",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/factchecker/claimwatch"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f14",
+      "https://schema.org/itemReviewed",
+      "https://w3id.org/newscred/resource/claim/c13"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f17",
+      "https://schema.org/itemReviewed",
+      "https://w3id.org/newscred/resource/claim/c16"
+    ],
+    [
+      "Nadbb09dfd1004111a0a7275527ef4fd7",
+      "https://schema.org/alternateName",
+      "Accurate"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f04",
+      "https://schema.org/itemReviewed",
+      "https://w3id.org/newscred/resource/claim/c04"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f09",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/ClaimReview"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f26",
+      "https://schema.org/reviewRating",
+      "Nadbb09dfd1004111a0a7275527ef4fd7"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f07",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/ClaimReview"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f09",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/factchecker/claimwatch"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c24",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Claim"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c15",
+      "https://schema.org/appearance",
+      "https://truthline.example.org/articles/a14"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f17",
+      "https://schema.org/url",
+      "https://factlens.example.org/reviews/f17"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f18",
+      "https://schema.org/itemReviewed",
+      "https://w3id.org/newscred/resource/claim/c17"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f05",
+      "https://schema.org/reviewRating",
+      "N36c0fa576ac64164bcd0213c18e55fcd"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f06",
+      "https://schema.org/claimReviewed",
+      "The World Health Organization recommends hot water as an influenza cure."
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c14",
+      "https://schema.org/text",
+      "Living near 5G masts causes chronic headaches."
+    ],
+    [
+      "https://w3id.org/newscred/resource/factchecker/factlens",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Organization"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f22",
+      "https://schema.org/reviewRating",
+      "Nfe8841f815aa4cb2bb1f585b1deb71c0"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c23",
+      "https://schema.org/text",
+      "The African Union summit placed energy access on its agenda."
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f11",
+      "https://schema.org/reviewRating",
+      "N0573ab1a479747f6a8415590ad72e498"
+    ],
+    [
+      "N22e4a8d8029746b79e0290ff31f51b43",
+      "https://schema.org/alternateName",
+      "Mostly correct"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c24",
+      "https://schema.org/appearance",
+      "https://daily-spark.example.org/articles/a23"
+    ],
+    [
+      "Nb9565327c5654c38ac6cb61a67be59e2",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Rating"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f10",
+      "https://schema.org/claimReviewed",
+      "A lunar survey mapped water-ice deposits near the Moon's south pole."
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f23",
+      "https://schema.org/itemReviewed",
+      "https://w3id.org/newscred/resource/claim/c24"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f02",
+      "https://schema.org/reviewRating",
+      "N28dc8f1b684f4b34abbaa302b97e4965"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f27",
+      "https://schema.org/url",
+      "https://factlens.example.org/reviews/f27"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f13",
+      "https://schema.org/itemReviewed",
+      "https://w3id.org/newscred/resource/claim/c12"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f02",
+      "https://schema.org/itemReviewed",
+      "https://w3id.org/newscred/resource/claim/c02"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c10",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Claim"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c14",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Claim"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c25",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Claim"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f14",
+      "https://schema.org/url",
+      "https://checkpoint-review.example.org/reviews/f14"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f25",
+      "https://schema.org/itemReviewed",
+      "https://w3id.org/newscred/resource/claim/c27"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f11",
+      "https://schema.org/claimReviewed",
+      "Drinking coffee prevents all types of cancer."
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f02",
+      "https://schema.org/url",
+      "https://vericheck.example.org/reviews/f02"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f01",
+      "https://schema.org/url",
+      "https://factlens.example.org/reviews/f01"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f15",
+      "https://schema.org/reviewRating",
+      "N2ec068b7d79444ccb901295fa3544eae"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f19",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/factchecker/checkpoint"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f23",
+      "https://schema.org/claimReviewed",
+      "Eating only chocolate makes belly fat disappear."
+    ],
+    [
+      "N40af5a660e1541cc806ec2a5323a18bb",
+      "https://schema.org/alternateName",
+      "Mostly correct"
+    ],
+    [
+      "N3fae24b4499e4ceebd3f54080d25b8d4",
+      "https://schema.org/ratingValue",
+      "0.0"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f08",
+      "https://schema.org/claimReviewed",
+      "The ransomware attack disrupted the systems of twelve hospitals."
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f16",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/factchecker/claimwatch"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c08",
+      "https://schema.org/text",
+      "The ransomware attack disrupted the systems of twelve hospitals."
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c05",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Claim"
+    ],
+    [
+      "N7aa6ecb9414f4fefbd151331756456d3",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Rating"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factchecker/vericheck",
+      "https://schema.org/name",
+      "VeriCheck Desk"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c27",
+      "https://schema.org/appearance",
+      "https://viral-feed.example.org/articles/a06"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c06",
+      "https://schema.org/appearance",
+      "https://daily-spark.example.org/articles/a05"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f08",
+      "https://schema.org/itemReviewed",
+      "https://w3id.org/newscred/resource/claim/c08"
+    ],
+    [
+      "N3e62931b1f25413a8faa9cd19f56b0a6",
+      "https://schema.org/ratingValue",
+      "0.0"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f05",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/ClaimReview"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f21",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/factchecker/checkpoint"
+    ],
+    [
+      "N0376245c01984788ac45527e05132d24",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Rating"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c22",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Claim"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c22",
+      "https://schema.org/appearance",
+      "https://viral-feed.example.org/articles/a21"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f13",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/ClaimReview"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f19",
+      "https://schema.org/url",
+      "https://checkpoint-review.example.org/reviews/f19"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f12",
+      "https://schema.org/datePublished",
+      "2026-09-15T12:00:00+00:00"
+    ],
+    [
+      "N0376245c01984788ac45527e05132d24",
+      "https://schema.org/alternateName",
+      "correct"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f22",
+      "https://schema.org/url",
+      "https://claimwatch.example.org/reviews/f22"
+    ],
+    [
+      "N36c0fa576ac64164bcd0213c18e55fcd",
+      "https://schema.org/alternateName",
+      "False"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f07",
+      "https://schema.org/itemReviewed",
+      "https://w3id.org/newscred/resource/claim/c07"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c03",
+      "https://schema.org/text",
+      "New solar plants near Aswan were connected to the national grid this month."
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f14",
+      "https://schema.org/reviewRating",
+      "N223185ad4f804d8face44de3bb961510"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c19",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Claim"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c20",
+      "https://schema.org/text",
+      "Parliament debated an amendment to the data protection law."
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f12",
+      "https://schema.org/reviewRating",
+      "Ne01ca3c1b0b84f0f9f1b69d05914a802"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c16",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Claim"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f16",
+      "https://schema.org/itemReviewed",
+      "https://w3id.org/newscred/resource/claim/c15"
+    ],
+    [
+      "N1869078e3c7a4112b88bf1af7deb48e9",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Rating"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c09",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Claim"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c17",
+      "https://schema.org/text",
+      "Taking megadoses of vitamin C cures the common cold."
+    ],
+    [
+      "N0211b0f2cd5c45ca904f23e3bb51deae",
+      "https://schema.org/alternateName",
+      "Exaggerated"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c04",
+      "https://schema.org/appearance",
+      "https://meridian-press.example.org/articles/a04"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f11",
+      "https://schema.org/itemReviewed",
+      "https://w3id.org/newscred/resource/claim/c10"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f06",
+      "https://schema.org/itemReviewed",
+      "https://w3id.org/newscred/resource/claim/c06"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f20",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/factchecker/factlens"
+    ],
+    [
+      "N0573ab1a479747f6a8415590ad72e498",
+      "https://schema.org/ratingValue",
+      "0.0"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f08",
+      "https://schema.org/url",
+      "https://vericheck.example.org/reviews/f08"
+    ],
+    [
+      "N1869078e3c7a4112b88bf1af7deb48e9",
+      "https://schema.org/alternateName",
+      "Correct"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f10",
+      "https://schema.org/reviewRating",
+      "N22e4a8d8029746b79e0290ff31f51b43"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f03",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/ClaimReview"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f05",
+      "https://schema.org/datePublished",
+      "2026-09-10T12:00:00+00:00"
+    ],
+    [
+      "Nc2acfa80ca4642d2b892ad55b6bd7dea",
+      "https://schema.org/ratingValue",
+      "1.0"
+    ],
+    [
+      "Nadbb09dfd1004111a0a7275527ef4fd7",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Rating"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f06",
+      "https://schema.org/url",
+      "https://factlens.example.org/reviews/f06"
+    ]
+  ]
+}

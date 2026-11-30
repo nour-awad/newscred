@@ -1,0 +1,53 @@
+{
+  "kind": "SELECT",
+  "variables": [
+    "other",
+    "otherHeadline",
+    "sharedCount",
+    "sharedTerms"
+  ],
+  "rows": [
+    {
+      "other": "https://w3id.org/newscred/resource/article/a01",
+      "otherHeadline": "Cairo metro expansion opens three new stations",
+      "sharedCount": "1",
+      "sharedTerms": "Egypt"
+    },
+    {
+      "other": "https://w3id.org/newscred/resource/article/a10",
+      "otherHeadline": "Central bank holds key interest rates steady",
+      "sharedCount": "1",
+      "sharedTerms": "Egypt"
+    },
+    {
+      "other": "https://w3id.org/newscred/resource/article/a24",
+      "otherHeadline": "Egypt launches national AI skills programme",
+      "sharedCount": "1",
+      "sharedTerms": "Egypt"
+    },
+    {
+      "other": "https://w3id.org/newscred/resource/article/a05",
+      "otherHeadline": "Hot water cure for influenza goes viral",
+      "sharedCount": "1",
+      "sharedTerms": "World Health Organization"
+    },
+    {
+      "other": "https://w3id.org/newscred/resource/article/a19",
+      "otherHeadline": "Parliament debates data protection amendment",
+      "sharedCount": "1",
+      "sharedTerms": "Egypt"
+    },
+    {
+      "other": "https://w3id.org/newscred/resource/article/a06",
+      "otherHeadline": "Post claims new vaccine makes people magnetic",
+      "sharedCount": "1",
+      "sharedTerms": "Vaccines"
+    },
+    {
+      "other": "https://w3id.org/newscred/resource/article/a03",
+      "otherHeadline": "Solar capacity in Aswan grows as new plants connect to the grid",
+      "sharedCount": "1",
+      "sharedTerms": "Egypt"
+    }
+  ]
+}

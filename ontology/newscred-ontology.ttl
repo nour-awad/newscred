@@ -1,0 +1,509 @@
+@prefix nc:      <https://w3id.org/newscred/ontology#> .
+@prefix schema:  <https://schema.org/> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+
+#################################################################
+# Ontology header (Active Ontology annotations)
+#################################################################
+
+<https://w3id.org/newscred/ontology> a owl:Ontology ;
+    owl:versionIRI <https://w3id.org/newscred/ontology/1.0.0> ;
+    owl:versionInfo "1.0.0" ;
+    rdfs:label "NewsCred Assistant ontology"@en , "أنطولوجيا مساعد NewsCred"@ar ;
+    dcterms:title "NewsCred: an ontology for personalised news recommendation with traceable credibility evidence"@en ;
+    dcterms:creator "Ummualkhair", "Nour" ;
+    dcterms:contributor "Module leader: Dr. Khaled Alsheshtawi" ;
+    dcterms:created "2026-10-23"^^xsd:date ;
+    dcterms:subject "Personalized News & Misinformation Detection (coursework Option B)"@en ;
+    dcterms:description """Application ontology for the NewsCred assistant. It models news articles, the sources that publish them, their authors, topics,
+named entities and the factual claims they make, together with external fact-check reports, user interest profiles and source trust assessments.
+The ontology is the semantic layer that an LLM-based assistant queries (via SPARQL) before it answers, so that every recommendation, credibility
+score and bias indicator can be traced back to an asserted or inferred graph path."""@en ;
+    rdfs:comment "Context: coursework for ISM 601 (2026/27). Intended use: (1) recommend articles that match a reader's topics, (2) attach a credibility score and bias indicator to each recommendation, (3) avoid sources that are low-trust for the requested topic, and (4) ground LLM answers in the knowledge graph to reduce hallucination. Extends the Week 5 starter schema."@en ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    rdfs:seeAlso <https://schema.org/ClaimReview> , <https://www.w3.org/TR/prov-o/> , <https://www.w3.org/TR/skos-reference/> .
+
+#################################################################
+# Annotation properties
+#################################################################
+
+dcterms:creator a owl:AnnotationProperty .
+dcterms:contributor a owl:AnnotationProperty .
+dcterms:created a owl:AnnotationProperty .
+dcterms:title a owl:AnnotationProperty .
+dcterms:subject a owl:AnnotationProperty .
+dcterms:description a owl:AnnotationProperty .
+dcterms:license a owl:AnnotationProperty .
+dcterms:source a owl:AnnotationProperty .
+skos:definition a owl:AnnotationProperty .
+skos:altLabel a owl:AnnotationProperty .
+skos:prefLabel a owl:AnnotationProperty .
+skos:example a owl:AnnotationProperty .
+skos:scopeNote a owl:AnnotationProperty .
+
+nc:competencyQuestion a owl:AnnotationProperty ;
+    rdfs:label "competency question"@en ;
+    rdfs:comment "Links an ontology term to the competency question(s) it helps answer."@en .
+
+nc:wikidataMatch a owl:AnnotationProperty ;
+    rdfs:label "Wikidata match"@en ;
+    rdfs:comment "IRI of the Wikidata item matched to this individual by the enrichment pipeline (exact label + expected type). Kept as an annotation, not owl:sameAs, so external statements do not enter OWL reasoning until a person has reviewed the match."@en .
+
+nc:metricDefinition a owl:AnnotationProperty ;
+    rdfs:label "metric definition"@en ;
+    rdfs:comment "Human-readable calculation logic of a governed metric stored in the graph."@en .
+
+#################################################################
+# Classes: content
+#################################################################
+
+nc:Article a owl:Class ;
+    rdfs:subClassOf schema:NewsArticle , prov:Entity ,
+        [ a owl:Restriction ; owl:onProperty nc:publishedBy ; owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ; owl:onClass nc:Source ] ,
+        [ a owl:Restriction ; owl:onProperty nc:reportsOn ; owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ; owl:onClass nc:Topic ] ,
+        [ a owl:Restriction ; owl:onProperty nc:headline ; owl:cardinality "1"^^xsd:nonNegativeInteger ] ;
+    rdfs:label "Article"@en , "مقال"@ar ;
+    skos:definition "A news item published by exactly one source and reporting on at least one topic."@en ;
+    rdfs:comment "Local Article is a subclass (not an equivalent) of schema:NewsArticle because NewsCred covers a narrower, project-specific subset."@en ;
+    nc:competencyQuestion "CQ1, CQ2, CQ4"@en .
+
+nc:NewsReport a owl:Class ;
+    rdfs:subClassOf nc:Article ;
+    rdfs:label "News report"@en , "تقرير إخباري"@ar ;
+    skos:definition "An article that presents events as factual reporting."@en .
+
+nc:OpinionArticle a owl:Class ;
+    rdfs:subClassOf nc:Article ;
+    owl:disjointWith nc:NewsReport ;
+    rdfs:label "Opinion article"@en , "مقال رأي"@ar ;
+    skos:definition "An article that presents the author's argument or opinion rather than straight reporting."@en .
+
+nc:Claim a owl:Class ;
+    rdfs:subClassOf prov:Entity ,
+        [ a owl:Restriction ; owl:onProperty nc:claimMadeIn ; owl:someValuesFrom nc:Article ] ,
+        [ a owl:Restriction ; owl:onProperty nc:claimText ; owl:cardinality "1"^^xsd:nonNegativeInteger ] ;
+    rdfs:label "Claim"@en , "ادعاء"@ar ;
+    skos:definition "A checkable factual statement identified in an article. A claim is separate from the article that contains it."@en ;
+    nc:competencyQuestion "CQ3, CQ5"@en .
+
+nc:CheckedClaim a owl:Class ;
+    owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( nc:Claim
+        [ a owl:Restriction ; owl:onProperty nc:hasFactCheck ; owl:someValuesFrom nc:FactCheckReport ] ) ] ;
+    rdfs:label "Checked claim"@en , "ادعاء تم التحقق منه"@ar ;
+    skos:definition "A claim that has at least one linked fact-check report (inferred)."@en .
+
+nc:SupportedClaim a owl:Class ;
+    owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( nc:Claim
+        [ a owl:Restriction ; owl:onProperty nc:hasFactCheck ; owl:someValuesFrom
+            [ a owl:Restriction ; owl:onProperty nc:hasNormalizedVerdict ; owl:someValuesFrom nc:PositiveVerdict ] ] ) ] ;
+    rdfs:label "Supported claim"@en , "ادعاء مدعوم"@ar ;
+    skos:definition "A claim with at least one fact-check whose normalised verdict is positive (True or Mostly true). Inferred by the reasoner."@en .
+
+nc:DisputedClaim a owl:Class ;
+    owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( nc:Claim
+        [ a owl:Restriction ; owl:onProperty nc:hasFactCheck ; owl:someValuesFrom
+            [ a owl:Restriction ; owl:onProperty nc:hasNormalizedVerdict ; owl:someValuesFrom nc:NegativeVerdict ] ] ) ] ;
+    rdfs:label "Disputed claim"@en , "ادعاء مُفنَّد"@ar ;
+    skos:definition "A claim with at least one fact-check whose normalised verdict is negative (False or Mostly false). Inferred by the reasoner."@en .
+
+nc:ContestedClaim a owl:Class ;
+    owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( nc:SupportedClaim nc:DisputedClaim ) ] ;
+    rdfs:label "Contested claim"@en , "ادعاء متنازع عليه"@ar ;
+    skos:definition "A claim that fact-checkers disagree on: it is both supported and disputed. SupportedClaim and DisputedClaim are deliberately NOT disjoint so that conflicting reviews remain visible instead of making the ontology inconsistent."@en .
+
+nc:FlaggedArticle a owl:Class ;
+    owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( nc:Article
+        [ a owl:Restriction ; owl:onProperty nc:makesClaim ; owl:someValuesFrom nc:DisputedClaim ] ) ] ;
+    rdfs:label "Flagged article"@en , "مقال عليه تحذير"@ar ;
+    skos:definition "An article that makes at least one disputed claim (inferred)."@en ;
+    nc:competencyQuestion "CQ6"@en .
+
+nc:ContestedArticle a owl:Class ;
+    owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( nc:Article
+        [ a owl:Restriction ; owl:onProperty nc:makesClaim ; owl:someValuesFrom nc:ContestedClaim ] ) ] ;
+    rdfs:label "Contested article"@en , "مقال متنازع على أحد ادعاءاته"@ar ;
+    skos:definition "An article that makes at least one contested claim, i.e. a claim on which fact-checkers disagree (inferred through a two-level chain of defined classes: ContestedClaim is itself inferred from SupportedClaim and DisputedClaim)."@en ;
+    nc:competencyQuestion "CQ6"@en .
+
+nc:FactCheckedArticle a owl:Class ;
+    owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( nc:Article
+        [ a owl:Restriction ; owl:onProperty nc:makesClaim ; owl:someValuesFrom nc:CheckedClaim ] ) ] ;
+    rdfs:label "Fact-checked article"@en , "مقال خضع للتحقق"@ar ;
+    skos:definition "An article with at least one claim that has a fact-check report (inferred)."@en .
+
+nc:LowTrustArticle a owl:Class ;
+    owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( nc:Article
+        [ a owl:Restriction ; owl:onProperty nc:publishedBy ; owl:someValuesFrom nc:LowTrustSource ] ) ] ;
+    rdfs:label "Low-trust article"@en , "مقال من مصدر منخفض الثقة"@ar ;
+    skos:definition "An article published by a low-trust source (inferred; needs a reasoner that supports datatype facets, e.g. HermiT)."@en .
+
+nc:TrustedSourceArticle a owl:Class ;
+    owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( nc:Article
+        [ a owl:Restriction ; owl:onProperty nc:publishedBy ; owl:allValuesFrom [ a owl:Class ; owl:complementOf nc:LowTrustSource ] ] ) ] ;
+    rdfs:label "Trusted-source article"@en , "مقال من مصدر غير منخفض الثقة"@ar ;
+    skos:definition "An article whose publisher is not a low-trust source. DL: TrustedSourceArticle ≡ Article ⊓ ∀publishedBy.¬LowTrustSource (universal restriction with a complement, the same pattern as AvailableBook in Lecture 7)."@en ;
+    rdfs:comment "Open-world assumption in action: the reasoner places an article here only when it can PROVE the publisher is not low-trust. It can because the publisher is closed off twice: an article has exactly one publisher (publishedBy is functional, and Article has a qualified cardinality of exactly 1), and a source has at most one trust score (trustScore is functional, and Source has maxCardinality 1). A known score of 0.4 or more then rules out any second score below 0.4. Tested with HermiT: 19 of 24 articles are inferred; with the trust-score closure removed only the 8 articles from HighTrustSource publishers remain (HighTrustSource is disjoint with LowTrustSource). Missing information is never read as false. owlrl does not derive this class; HermiT does."@en ;
+    nc:competencyQuestion "CQ1, CQ6"@en .
+
+#################################################################
+# Classes: sources, people, context
+#################################################################
+
+nc:Source a owl:Class ;
+    rdfs:subClassOf prov:Agent ,
+        [ a owl:Restriction ; owl:onProperty nc:trustScore ; owl:maxCardinality "1"^^xsd:nonNegativeInteger ] ,
+        [ a owl:Restriction ; owl:onProperty nc:hasBiasRating ; owl:allValuesFrom nc:BiasCategory ] ;
+    rdfs:label "Source"@en , "مصدر"@ar ;
+    skos:definition "An outlet or platform that publishes articles: a news agency, a blog or a social media platform."@en ;
+    rdfs:comment "Modelled as prov:Agent because a source is responsible for what it publishes. Mapping to schema:publisher is conditional (see Week 5 alignment notes)."@en ;
+    nc:competencyQuestion "CQ2, CQ6"@en .
+
+nc:NewsAgency a owl:Class ; rdfs:subClassOf nc:Source ;
+    rdfs:label "News agency"@en , "وكالة أنباء"@ar ;
+    skos:definition "A professional news-gathering organisation."@en .
+nc:Blog a owl:Class ; rdfs:subClassOf nc:Source ;
+    rdfs:label "Blog"@en , "مدونة"@ar ;
+    skos:definition "An independently run web publication, typically with lighter editorial control."@en .
+nc:SocialMediaPlatform a owl:Class ; rdfs:subClassOf nc:Source ;
+    rdfs:label "Social media platform"@en , "منصة تواصل اجتماعي"@ar ;
+    skos:definition "A platform where user posts are published with no editorial review."@en .
+
+[] a owl:AllDisjointClasses ; owl:members ( nc:NewsAgency nc:Blog nc:SocialMediaPlatform ) .
+
+nc:LowTrustSource a owl:Class ;
+    owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( nc:Source
+        [ a owl:Restriction ; owl:onProperty nc:trustScore ; owl:someValuesFrom
+            [ a rdfs:Datatype ; owl:onDatatype xsd:float ; owl:withRestrictions ( [ xsd:maxExclusive "0.4"^^xsd:float ] ) ] ] ) ] ;
+    rdfs:label "Low-trust source"@en , "مصدر منخفض الثقة"@ar ;
+    skos:definition "A source whose overall trust score is below 0.4 (inferred from a datatype facet restriction)."@en .
+
+nc:HighTrustSource a owl:Class ;
+    owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( nc:Source
+        [ a owl:Restriction ; owl:onProperty nc:trustScore ; owl:someValuesFrom
+            [ a rdfs:Datatype ; owl:onDatatype xsd:float ; owl:withRestrictions ( [ xsd:minInclusive "0.7"^^xsd:float ] ) ] ] ) ] ;
+    owl:disjointWith nc:LowTrustSource ;
+    rdfs:label "High-trust source"@en , "مصدر عالي الثقة"@ar ;
+    skos:definition "A source whose overall trust score is at least 0.7 (inferred)."@en .
+
+nc:EgyptianSource a owl:Class ;
+    owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( nc:Source
+        [ a owl:Restriction ; owl:onProperty nc:basedIn ; owl:hasValue <https://w3id.org/newscred/resource/location/egypt> ] ) ] ;
+    rdfs:label "Egyptian source"@en , "مصدر مصري"@ar ;
+    skos:definition "A source based anywhere in Egypt. Inferred through the property chain basedIn ∘ locatedIn and an owl:hasValue restriction."@en .
+
+nc:Author a owl:Class ;
+    rdfs:subClassOf prov:Agent ;
+    rdfs:label "Author"@en , "كاتب"@ar ;
+    skos:definition "A person or account credited with writing an article. Publisher and author are different roles."@en .
+
+nc:Topic a owl:Class ;
+    rdfs:subClassOf skos:Concept ;
+    rdfs:label "Topic"@en , "موضوع"@ar ;
+    skos:definition "A subject concept used for categorisation and personalisation. Topics form a hierarchy through subTopicOf."@en .
+
+nc:Entity a owl:Class ;
+    rdfs:label "Named entity"@en , "كيان مسمّى"@ar ;
+    skos:definition "A real-world person, organisation or place that an article mentions or a claim is about."@en .
+nc:Person a owl:Class ; rdfs:subClassOf nc:Entity , schema:Person ;
+    rdfs:label "Person"@en , "شخص"@ar .
+nc:Organization a owl:Class ; rdfs:subClassOf nc:Entity , schema:Organization ;
+    rdfs:label "Organization"@en , "منظمة"@ar .
+nc:Location a owl:Class ; rdfs:subClassOf nc:Entity , schema:Place ;
+    rdfs:label "Location"@en , "موقع"@ar .
+
+[] a owl:AllDisjointClasses ; owl:members ( nc:Person nc:Organization nc:Location ) .
+
+nc:FactCheckReport a owl:Class ;
+    rdfs:subClassOf schema:ClaimReview , prov:Entity ,
+        [ a owl:Restriction ; owl:onProperty nc:issuedBy ; owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ; owl:onClass nc:FactChecker ] ,
+        [ a owl:Restriction ; owl:onProperty nc:reviewsClaim ; owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ; owl:onClass nc:Claim ] ,
+        [ a owl:Restriction ; owl:onProperty nc:reviewURL ; owl:minCardinality "1"^^xsd:nonNegativeInteger ] ;
+    rdfs:label "Fact-check report"@en , "تقرير تحقق"@ar ;
+    skos:definition "An external review of one claim, issued by one fact-checker. The fact-checker's own rating text is preserved in reportedVerdict."@en ;
+    nc:competencyQuestion "CQ3, CQ6"@en .
+
+nc:FactChecker a owl:Class ;
+    rdfs:subClassOf prov:Agent ;
+    rdfs:label "Fact-checker"@en , "جهة تحقق"@ar ;
+    skos:definition "An organisation that publishes fact-check reports."@en .
+
+nc:UserProfile a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ; owl:onProperty nc:userInterest ; owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ; owl:onClass nc:Topic ] ;
+    rdfs:label "User profile"@en , "ملف المستخدم"@ar ;
+    skos:definition "A reader profile with explicitly selected topics and reading history. Prototype profiles are synthetic test data."@en ;
+    nc:competencyQuestion "CQ1"@en .
+
+nc:TrustAssessment a owl:Class ;
+    rdfs:subClassOf prov:Entity ,
+        [ a owl:Restriction ; owl:onProperty nc:assessesSource ; owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ; owl:onClass nc:Source ] ,
+        [ a owl:Restriction ; owl:onProperty nc:assessesTopic ; owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ; owl:onClass nc:Topic ] ,
+        [ a owl:Restriction ; owl:onProperty nc:topicTrustScore ; owl:cardinality "1"^^xsd:nonNegativeInteger ] ;
+    rdfs:label "Trust assessment"@en , "تقييم الثقة"@ar ;
+    skos:definition "A topic-specific trust score for one source (n-ary relation pattern: source × topic → score, with the number of reviewed claims it is based on)."@en ;
+    nc:metricDefinition "topicTrustScore(s,t) = (Σ verdictScore(c) + 1) / (n + 2) over the n fact-checked claims c made in articles of source s that cover topic t (including sub-topics). verdictScore: True 1.0, Mostly true 0.75, Mixture 0.5, Mostly false 0.25, False 0.0; Unproven is excluded; a claim with several reviews uses their mean. Laplace smoothing gives 0.5 when n = 0."@en .
+
+nc:VerdictCategory a owl:Class ;
+    owl:equivalentClass [ a owl:Class ; owl:oneOf ( nc:Verdict_True nc:Verdict_MostlyTrue nc:Verdict_Mixture nc:Verdict_MostlyFalse nc:Verdict_False nc:Verdict_Unproven ) ] ;
+    rdfs:label "Verdict category"@en , "فئة الحكم"@ar ;
+    skos:definition "Closed set of normalised verdicts used to compare ratings from fact-checkers that use different scales."@en .
+nc:PositiveVerdict a owl:Class ; rdfs:subClassOf nc:VerdictCategory ; rdfs:label "Positive verdict"@en , "حكم إيجابي"@ar .
+nc:NegativeVerdict a owl:Class ; rdfs:subClassOf nc:VerdictCategory ; rdfs:label "Negative verdict"@en , "حكم سلبي"@ar .
+nc:NeutralVerdict a owl:Class ; rdfs:subClassOf nc:VerdictCategory ; rdfs:label "Neutral or inconclusive verdict"@en , "حكم محايد"@ar .
+nc:VerdictCategory owl:disjointUnionOf ( nc:PositiveVerdict nc:NegativeVerdict nc:NeutralVerdict ) .
+# disjointUnionOf (OWL 2 DL) also says the three groups cover every verdict. It is outside OWL 2 RL, so the pairwise
+# disjointness is stated again with AllDisjointClasses for the pure-Python owlrl engine.
+[] a owl:AllDisjointClasses ; owl:members ( nc:PositiveVerdict nc:NegativeVerdict nc:NeutralVerdict ) .
+
+nc:BiasCategory a owl:Class ;
+    owl:equivalentClass [ a owl:Class ; owl:oneOf ( nc:Bias_Left nc:Bias_LeanLeft nc:Bias_Center nc:Bias_LeanRight nc:Bias_Right ) ] ;
+    rdfs:label "Bias category"@en , "فئة الانحياز"@ar ;
+    skos:definition "Closed set of editorial-bias ratings used for the bias indicator."@en ;
+    skos:scopeNote "A left/right scale is a simplification that fits some media systems better than others; it is reported with its rater, never computed by NewsCred."@en .
+
+[] a owl:AllDisjointClasses ; owl:members ( nc:Article nc:Source nc:Author nc:Topic nc:Entity nc:Claim nc:FactCheckReport nc:UserProfile nc:TrustAssessment nc:VerdictCategory nc:BiasCategory ) .
+
+#################################################################
+# Enumerated individuals (part of the schema)
+#################################################################
+
+nc:Verdict_True a owl:NamedIndividual , nc:PositiveVerdict ; rdfs:label "True"@en , "صحيح"@ar ; nc:verdictScore "1.0"^^xsd:float .
+nc:Verdict_MostlyTrue a owl:NamedIndividual , nc:PositiveVerdict ; rdfs:label "Mostly true"@en , "صحيح في معظمه"@ar ; nc:verdictScore "0.75"^^xsd:float .
+nc:Verdict_Mixture a owl:NamedIndividual , nc:NeutralVerdict ; rdfs:label "Mixture"@en , "مختلط"@ar ; nc:verdictScore "0.5"^^xsd:float .
+nc:Verdict_MostlyFalse a owl:NamedIndividual , nc:NegativeVerdict ; rdfs:label "Mostly false"@en , "خاطئ في معظمه"@ar ; nc:verdictScore "0.25"^^xsd:float .
+nc:Verdict_False a owl:NamedIndividual , nc:NegativeVerdict ; rdfs:label "False"@en , "خاطئ"@ar ; nc:verdictScore "0.0"^^xsd:float .
+nc:Verdict_Unproven a owl:NamedIndividual , nc:NeutralVerdict ; rdfs:label "Unproven"@en , "غير مثبت"@ar ;
+    rdfs:comment "Excluded from trust scores: an unproven verdict is absence of evidence, not evidence."@en .
+
+[] a owl:AllDifferent ; owl:distinctMembers ( nc:Verdict_True nc:Verdict_MostlyTrue nc:Verdict_Mixture nc:Verdict_MostlyFalse nc:Verdict_False nc:Verdict_Unproven ) .
+
+nc:Bias_Left a owl:NamedIndividual , nc:BiasCategory ; rdfs:label "Left"@en , "يسار"@ar .
+nc:Bias_LeanLeft a owl:NamedIndividual , nc:BiasCategory ; rdfs:label "Lean left"@en , "يميل لليسار"@ar .
+nc:Bias_Center a owl:NamedIndividual , nc:BiasCategory ; rdfs:label "Center"@en , "وسط"@ar .
+nc:Bias_LeanRight a owl:NamedIndividual , nc:BiasCategory ; rdfs:label "Lean right"@en , "يميل لليمين"@ar .
+nc:Bias_Right a owl:NamedIndividual , nc:BiasCategory ; rdfs:label "Right"@en , "يمين"@ar .
+
+[] a owl:AllDifferent ; owl:distinctMembers ( nc:Bias_Left nc:Bias_LeanLeft nc:Bias_Center nc:Bias_LeanRight nc:Bias_Right ) .
+
+#################################################################
+# Object properties
+#################################################################
+
+nc:publishedBy a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:domain nc:Article ; rdfs:range nc:Source ;
+    owl:inverseOf nc:publishes ;
+    rdfs:label "published by"@en , "نشره"@ar ;
+    skos:definition "Links an article to the one source that published it (brief: publishedBy Article → Source)."@en .
+
+nc:publishes a owl:ObjectProperty ;
+    rdfs:domain nc:Source ; rdfs:range nc:Article ;
+    rdfs:label "publishes"@en , "ينشر"@ar ;
+    rdfs:comment "Inverse of publishedBy; never asserted, always inferred."@en .
+
+nc:writtenBy a owl:ObjectProperty ;
+    rdfs:domain nc:Article ; rdfs:range nc:Author ;
+    owl:inverseOf nc:authorOf ;
+    rdfs:label "written by"@en , "كتبه"@ar .
+
+nc:authorOf a owl:ObjectProperty ;
+    rdfs:domain nc:Author ; rdfs:range nc:Article ;
+    rdfs:label "author of"@en , "كاتب"@ar ;
+    rdfs:comment "Inverse of writtenBy; inferred."@en .
+
+nc:affiliatedWith a owl:ObjectProperty ;
+    rdfs:domain nc:Author ; rdfs:range nc:Source ;
+    rdfs:label "affiliated with"@en , "تابع لـ"@ar .
+
+nc:reportsOn a owl:ObjectProperty ;
+    rdfs:subPropertyOf nc:coversTopic , schema:about ;
+    rdfs:domain nc:Article ; rdfs:range nc:Topic ;
+    rdfs:label "reports on"@en , "يتناول"@ar ;
+    skos:definition "Directly asserted topic of an article (brief: reportsOn Article → Topic)."@en .
+
+nc:coversTopic a owl:ObjectProperty ;
+    rdfs:domain nc:Article ; rdfs:range nc:Topic ;
+    owl:propertyChainAxiom ( nc:reportsOn nc:subTopicOf ) ;
+    rdfs:label "covers topic"@en , "يغطي موضوع"@ar ;
+    skos:definition "Topic coverage including every broader topic. Inferred from reportsOn and the chain reportsOn ∘ subTopicOf."@en .
+
+nc:subTopicOf a owl:ObjectProperty , owl:TransitiveProperty ;
+    rdfs:domain nc:Topic ; rdfs:range nc:Topic ;
+    rdfs:label "sub-topic of"@en , "موضوع فرعي من"@ar ;
+    rdfs:comment "Transitive. Mirrors skos:broaderTransitive for NewsCred topics; kept local so the OWL hierarchy stays under our control."@en .
+
+nc:relatedTopic a owl:ObjectProperty , owl:SymmetricProperty , owl:IrreflexiveProperty ;
+    rdfs:domain nc:Topic ; rdfs:range nc:Topic ;
+    rdfs:label "related topic"@en , "موضوع ذو صلة"@ar ;
+    rdfs:comment "Symmetric and irreflexive associative link between topics (like skos:related)."@en .
+
+nc:mentions a owl:ObjectProperty ;
+    rdfs:subPropertyOf schema:mentions ;
+    rdfs:domain nc:Article ; rdfs:range nc:Entity ;
+    rdfs:label "mentions"@en , "يذكر"@ar .
+
+nc:makesClaim a owl:ObjectProperty ;
+    rdfs:domain nc:Article ; rdfs:range nc:Claim ;
+    owl:inverseOf nc:claimMadeIn ;
+    rdfs:label "makes claim"@en , "يطرح ادعاء"@ar .
+
+nc:claimMadeIn a owl:ObjectProperty ;
+    rdfs:domain nc:Claim ; rdfs:range nc:Article ;
+    rdfs:label "claim made in"@en , "ورد الادعاء في"@ar .
+
+nc:claimAbout a owl:ObjectProperty ;
+    rdfs:domain nc:Claim ; rdfs:range nc:Entity ;
+    rdfs:label "claim about"@en , "ادعاء عن"@ar .
+
+nc:hasFactCheck a owl:ObjectProperty , owl:InverseFunctionalProperty ;
+    rdfs:domain nc:Claim ; rdfs:range nc:FactCheckReport ;
+    owl:inverseOf nc:reviewsClaim ;
+    rdfs:label "has fact-check report"@en , "له تقرير تحقق"@ar ;
+    rdfs:comment "Inverse-functional: a report reviews exactly one claim."@en .
+
+nc:reviewsClaim a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:domain nc:FactCheckReport ; rdfs:range nc:Claim ;
+    rdfs:label "reviews claim"@en , "يراجع ادعاء"@ar .
+
+nc:issuedBy a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:subPropertyOf prov:wasAttributedTo ;
+    rdfs:domain nc:FactCheckReport ; rdfs:range nc:FactChecker ;
+    rdfs:label "issued by"@en , "صادر عن"@ar .
+
+nc:hasNormalizedVerdict a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:domain nc:FactCheckReport ; rdfs:range nc:VerdictCategory ;
+    rdfs:label "has normalised verdict"@en , "له حكم موحد"@ar ;
+    rdfs:comment "Maps the fact-checker's own rating to the shared VerdictCategory scale. The original text stays in reportedVerdict."@en .
+
+nc:checkedBy a owl:ObjectProperty ;
+    rdfs:domain nc:Article ; rdfs:range nc:FactChecker ;
+    owl:propertyChainAxiom ( nc:makesClaim nc:hasFactCheck nc:issuedBy ) ;
+    rdfs:label "checked by"@en , "تحققت منه"@ar ;
+    skos:definition "An article is checked by a fact-checker when one of its claims has a report issued by that fact-checker. Inferred via a three-step property chain."@en .
+
+nc:userInterest a owl:ObjectProperty ;
+    rdfs:domain nc:UserProfile ; rdfs:range nc:Topic ;
+    rdfs:label "user interest"@en , "اهتمام المستخدم"@ar ;
+    skos:altLabel "interested in"@en ;
+    skos:definition "A topic the reader selected (brief: userInterest UserProfile → Topic). Called interestedIn in the Week 5 deck."@en .
+
+nc:hasRead a owl:ObjectProperty ;
+    rdfs:domain nc:UserProfile ; rdfs:range nc:Article ;
+    rdfs:label "has read"@en , "قرأ"@ar ;
+    skos:definition "Reading history; the agent does not recommend articles already read."@en .
+
+nc:hasBiasRating a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:domain nc:Source ; rdfs:range nc:BiasCategory ;
+    rdfs:label "has bias rating"@en , "تصنيف الانحياز"@ar .
+
+nc:basedIn a owl:ObjectProperty ;
+    rdfs:domain nc:Source ; rdfs:range nc:Location ;
+    owl:propertyChainAxiom ( nc:basedIn nc:locatedIn ) ;
+    rdfs:label "based in"@en , "مقره في"@ar ;
+    rdfs:comment "The chain basedIn ∘ locatedIn ⊑ basedIn lets a source based in Cairo be inferred as based in Egypt and in Africa."@en .
+
+nc:locatedIn a owl:ObjectProperty , owl:TransitiveProperty ;
+    rdfs:domain nc:Location ; rdfs:range nc:Location ;
+    rdfs:label "located in"@en , "يقع في"@ar .
+
+nc:assessesSource a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:domain nc:TrustAssessment ; rdfs:range nc:Source ;
+    owl:inverseOf nc:hasTrustAssessment ;
+    rdfs:label "assesses source"@en , "يقيّم المصدر"@ar .
+
+nc:hasTrustAssessment a owl:ObjectProperty ;
+    rdfs:domain nc:Source ; rdfs:range nc:TrustAssessment ;
+    rdfs:label "has trust assessment"@en , "له تقييم ثقة"@ar .
+
+nc:assessesTopic a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:domain nc:TrustAssessment ; rdfs:range nc:Topic ;
+    rdfs:label "assesses topic"@en , "يقيّم الموضوع"@ar .
+
+nc:wasDerivedFromDataset a owl:ObjectProperty ;
+    rdfs:subPropertyOf prov:wasDerivedFrom ;
+    rdfs:domain prov:Entity ; rdfs:range prov:Entity ;
+    rdfs:label "was derived from dataset record"@en .
+
+#################################################################
+# Datatype properties
+#################################################################
+
+nc:headline a owl:DatatypeProperty ;
+    rdfs:subPropertyOf schema:headline ;
+    rdfs:domain nc:Article ; rdfs:range xsd:string ;
+    rdfs:label "headline"@en , "العنوان"@ar .
+
+nc:articleURL a owl:DatatypeProperty ;
+    rdfs:domain nc:Article ; rdfs:range xsd:anyURI ;
+    rdfs:label "article URL"@en .
+
+nc:publicationDate a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:subPropertyOf schema:datePublished ;
+    rdfs:domain nc:Article ; rdfs:range xsd:dateTime ;
+    rdfs:label "publication date"@en , "تاريخ النشر"@ar .
+
+nc:inLanguage a owl:DatatypeProperty ;
+    rdfs:subPropertyOf schema:inLanguage ;
+    rdfs:range xsd:language ;
+    rdfs:label "in language"@en , "اللغة"@ar ;
+    rdfs:comment "BCP 47 language code of an article, or the preferred language of a user profile."@en .
+
+nc:claimText a owl:DatatypeProperty ;
+    rdfs:domain nc:Claim ; rdfs:range xsd:string ;
+    rdfs:label "claim text"@en , "نص الادعاء"@ar .
+
+nc:reviewedClaimText a owl:DatatypeProperty ;
+    rdfs:subPropertyOf schema:claimReviewed ;
+    rdfs:domain nc:FactCheckReport ; rdfs:range xsd:string ;
+    rdfs:label "claim text as reviewed by the fact-checker"@en .
+
+nc:reviewURL a owl:DatatypeProperty ;
+    rdfs:domain nc:FactCheckReport ; rdfs:range xsd:anyURI ;
+    rdfs:label "review URL"@en .
+
+nc:reviewDate a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:domain nc:FactCheckReport ; rdfs:range xsd:dateTime ;
+    rdfs:label "review date"@en , "تاريخ المراجعة"@ar .
+
+nc:reportedVerdict a owl:DatatypeProperty ;
+    rdfs:domain nc:FactCheckReport ; rdfs:range xsd:string ;
+    rdfs:label "reported verdict"@en , "الحكم المعلن"@ar ;
+    rdfs:comment "The fact-checker's original rating text, kept verbatim."@en .
+
+nc:verdictScore a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:domain nc:VerdictCategory ; rdfs:range xsd:float ;
+    rdfs:label "verdict score"@en ;
+    rdfs:comment "Numeric value of a normalised verdict used by the trust metric."@en .
+
+nc:trustScore a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:domain nc:Source ; rdfs:range xsd:float ;
+    rdfs:label "trust score"@en , "درجة الثقة"@ar ;
+    skos:definition "Overall trust score of a source in [0,1] (brief: trustScore Source → xsd:float)."@en ;
+    nc:metricDefinition "trustScore(s) = (Σ verdictScore(c) + 1) / (n + 2) over the n fact-checked claims made in articles of source s. Computed by the NewsCred pipeline from the graph, not entered by hand."@en .
+
+nc:topicTrustScore a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:domain nc:TrustAssessment ; rdfs:range xsd:float ;
+    rdfs:label "topic trust score"@en , "درجة الثقة في الموضوع"@ar .
+
+nc:assessmentBasis a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:domain nc:TrustAssessment ; rdfs:range xsd:nonNegativeInteger ;
+    rdfs:label "number of reviewed claims"@en ;
+    rdfs:comment "How many fact-checked claims the assessment is based on; low values mean low confidence."@en .
+
+nc:homepage a owl:DatatypeProperty ;
+    rdfs:domain [ a owl:Class ; owl:unionOf ( nc:Source nc:FactChecker ) ] ; rdfs:range xsd:anyURI ;
+    rdfs:label "homepage"@en .
+
+nc:isSynthetic a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:range xsd:boolean ;
+    rdfs:label "is synthetic test data"@en ;
+    rdfs:comment "True for records created for the prototype; they must never be shown as real news."@en .
+
+nc:sourceRecordID a owl:DatatypeProperty ;
+    rdfs:range xsd:string ;
+    rdfs:label "source record identifier"@en ;
+    rdfs:comment "Identifier of the row in the input dataset this resource was converted from."@en .

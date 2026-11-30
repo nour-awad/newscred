@@ -1,0 +1,27 @@
+# title: Export fact-checks as schema.org ClaimReview (data transformation)
+# type: CONSTRUCT
+# features: CONSTRUCT with blank nodes, OPTIONAL, BIND, STR
+# description: Transforms NewsCred reports into the schema.org ClaimReview structure that search engines and fact-check
+#              aggregators understand, so the graph can be republished as linked data / JSON-LD.
+CONSTRUCT {
+  ?report a schema:ClaimReview ;
+          schema:url ?reviewURL ;
+          schema:datePublished ?reviewDate ;
+          schema:claimReviewed ?claimText ;
+          schema:author ?checker ;
+          schema:reviewRating [ a schema:Rating ; schema:alternateName ?reportedVerdict ; schema:ratingValue ?score ] ;
+          schema:itemReviewed ?claim .
+  ?checker a schema:Organization ; schema:name ?checkerName .
+  ?claim a schema:Claim ; schema:text ?claimText ; schema:appearance ?articleURL .
+}
+WHERE {
+  ?claim nc:hasFactCheck ?report ;
+         nc:claimText ?claimText .
+  ?report nc:reviewURL ?reviewURL ;
+          nc:reviewDate ?reviewDate ;
+          nc:reportedVerdict ?reportedVerdict ;
+          nc:issuedBy ?checker ;
+          nc:hasNormalizedVerdict/nc:verdictScore ?score .
+  ?checker rdfs:label ?checkerName .
+  OPTIONAL { ?article nc:makesClaim ?claim ; nc:articleURL ?articleURL . }
+}

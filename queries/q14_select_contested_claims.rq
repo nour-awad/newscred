@@ -1,0 +1,19 @@
+# title: Contested claims: reports that support and reports that dispute (CQ3, CQ6)
+# type: SELECT
+# features: inferred class ContestedClaim, two OPTIONAL branches, property path with rdf:type, COUNT DISTINCT, GROUP BY
+# description: A claim is contested when fact-checkers disagree. The class is inferred, not asserted. For every contested
+#              claim this lists the article that made it and how many reports support it and how many dispute it.
+SELECT ?claimText ?headline ?sourceName
+       (COUNT(DISTINCT ?supportingReport) AS ?supporting)
+       (COUNT(DISTINCT ?disputingReport) AS ?disputing)
+WHERE {
+  ?claim a nc:ContestedClaim ;
+         nc:claimText ?claimText .
+  ?article nc:makesClaim ?claim ;
+           nc:headline ?headline ;
+           nc:publishedBy/rdfs:label ?sourceName .
+  OPTIONAL { ?claim nc:hasFactCheck ?supportingReport . ?supportingReport nc:hasNormalizedVerdict/a nc:PositiveVerdict }
+  OPTIONAL { ?claim nc:hasFactCheck ?disputingReport . ?disputingReport nc:hasNormalizedVerdict/a nc:NegativeVerdict }
+}
+GROUP BY ?claimText ?headline ?sourceName
+ORDER BY DESC(?disputing) ?claimText

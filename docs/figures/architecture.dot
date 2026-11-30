@@ -1,0 +1,31 @@
+digraph arch {
+  rankdir=LR; bgcolor="white"; pad=0.3; nodesep=0.35; ranksep=0.55;
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=11, color="#64748b", fillcolor="#f8fafc", penwidth=1.2];
+  edge [color="#475569", fontname="Helvetica", fontsize=9, arrowsize=0.7];
+  subgraph cluster_k { label="Knowledge layer"; fontname="Helvetica-Bold"; fontsize=12; color="#cbd5e1"; style="rounded";
+    raw [label="Inputs\n9 CSV files + ClaimReview JSON-LD"];
+    clean [label="cleaning.py + build_kg.py\nnormalise, mint IRIs, reject bad records\n1,772 ABox triples"];
+    tbox [label="newscred-ontology.ttl\nOWL 2 DL TBox (35 classes)", fillcolor="#fef3c7"];
+    reason [label="reason.py\nowlrl (OWL 2 RL) + HermiT (OWL 2 DL)\n410 inferred triples"];
+    shacl [label="validate.py\nSHACL shapes + coverage checks"];
+    wd [label="enrich_wikidata.py\nnc:wikidataMatch (reviewed)", fillcolor="#ecfeff"];
+    raw -> clean -> reason; tbox -> reason; tbox -> clean [style=dashed, label="vocabulary"]; reason -> shacl; wd -> reason [style=dashed];
+  }
+  subgraph cluster_q { label="Query and agent layer"; fontname="Helvetica-Bold"; fontsize=12; color="#cbd5e1"; style="rounded";
+    store [label="store.py\nRDFLib in memory or GraphDB\nread-only guard"];
+    q [label="17 SPARQL queries\nq01–q17 (+ federated f01)"];
+    agent [label="agent.py\ncredibility score, bias, warnings,\nevidence path"];
+    store -> q -> agent;
+  }
+  subgraph cluster_l { label="LLM question answering"; fontname="Helvetica-Bold"; fontsize=12; color="#cbd5e1"; style="rounded";
+    map [label="concept mapping\nEN/AR labels, intent templates"];
+    rag [label="GraphRAG retrieval\nbounded neighbourhood\nnumbered [E#] evidence", fillcolor="#e0f2fe"];
+    llm [label="LLM + citation check\nabstain when no evidence"];
+    map -> rag -> llm;
+  }
+  web [label="web/ (FastAPI)\nOntology · SPARQL · Recommend · Ask · Guide\nEnglish / Arabic", fillcolor="#ecfdf5"];
+  protege [label="Protégé 5.6 + HermiT\nnewscred-full.owl"];
+  reason -> store; reason -> protege [style=dashed];
+  q -> rag [label="templates"]; store -> rag;
+  agent -> web; llm -> web; q -> web;
+}

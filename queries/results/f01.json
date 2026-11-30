@@ -1,0 +1,85 @@
+{
+  "kind": "SELECT",
+  "variables": [
+    "placeLabel",
+    "wd",
+    "population"
+  ],
+  "rows": [
+    {
+      "placeLabel": "Africa",
+      "wd": "http://www.wikidata.org/entity/Q15",
+      "population": "1549862036"
+    },
+    {
+      "placeLabel": "Europe",
+      "wd": "http://www.wikidata.org/entity/Q46",
+      "population": "744094971"
+    },
+    {
+      "placeLabel": "North America",
+      "wd": "http://www.wikidata.org/entity/Q49",
+      "population": "617280500"
+    },
+    {
+      "placeLabel": "United States",
+      "wd": "http://www.wikidata.org/entity/Q30",
+      "population": "340110988"
+    },
+    {
+      "placeLabel": "Ethiopia",
+      "wd": "http://www.wikidata.org/entity/Q115",
+      "population": "128691692"
+    },
+    {
+      "placeLabel": "Egypt",
+      "wd": "http://www.wikidata.org/entity/Q79",
+      "population": "114535772"
+    },
+    {
+      "placeLabel": "Germany",
+      "wd": "http://www.wikidata.org/entity/Q183",
+      "population": "83467117"
+    },
+    {
+      "placeLabel": "United Kingdom",
+      "wd": "http://www.wikidata.org/entity/Q145",
+      "population": "67326569"
+    },
+    {
+      "placeLabel": "Cairo",
+      "wd": "http://www.wikidata.org/entity/Q85",
+      "population": "9801536"
+    },
+    {
+      "placeLabel": "London",
+      "wd": "http://www.wikidata.org/entity/Q84",
+      "population": "8799728"
+    },
+    {
+      "placeLabel": "Addis Ababa",
+      "wd": "http://www.wikidata.org/entity/Q3624",
+      "population": "5704000"
+    },
+    {
+      "placeLabel": "Alexandria",
+      "wd": "http://www.wikidata.org/entity/Q87",
+      "population": "5362517"
+    },
+    {
+      "placeLabel": "Giza",
+      "wd": "http://www.wikidata.org/entity/Q81788",
+      "population": "4458135"
+    },
+    {
+      "placeLabel": "Berlin",
+      "wd": "http://www.wikidata.org/entity/Q64",
+      "population": "3700577"
+    },
+    {
+      "placeLabel": "Aswan",
+      "wd": "http://www.wikidata.org/entity/Q29888",
+      "population": "401890"
+    }
+  ]
+}

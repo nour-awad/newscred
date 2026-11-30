@@ -1,0 +1,65 @@
+{
+  "kind": "SELECT",
+  "variables": [
+    "inferredClass",
+    "members",
+    "example"
+  ],
+  "rows": [
+    {
+      "inferredClass": "https://w3id.org/newscred/ontology#FactCheckedArticle",
+      "members": "23",
+      "example": "Cairo metro expansion opens three new stations"
+    },
+    {
+      "inferredClass": "https://w3id.org/newscred/ontology#TrustedSourceArticle",
+      "members": "19",
+      "example": "Cairo metro expansion opens three new stations"
+    },
+    {
+      "inferredClass": "https://w3id.org/newscred/ontology#SupportedClaim",
+      "members": "14",
+      "example": "The metro expansion added three new stations in Cairo."
+    },
+    {
+      "inferredClass": "https://w3id.org/newscred/ontology#DisputedClaim",
+      "members": "11",
+      "example": "Drinking hot water every 15 minutes kills the influenza virus."
+    },
+    {
+      "inferredClass": "https://w3id.org/newscred/ontology#FlaggedArticle",
+      "members": "9",
+      "example": "Ransomware attack disrupts regional hospital systems"
+    },
+    {
+      "inferredClass": "https://w3id.org/newscred/ontology#LowTrustArticle",
+      "members": "5",
+      "example": "Post calls climate change a hoax invented by scientists"
+    },
+    {
+      "inferredClass": "https://w3id.org/newscred/ontology#EgyptianSource",
+      "members": "3",
+      "example": "Daily Spark Blog"
+    },
+    {
+      "inferredClass": "https://w3id.org/newscred/ontology#HighTrustSource",
+      "members": "2",
+      "example": "Meridian Press Agency"
+    },
+    {
+      "inferredClass": "https://w3id.org/newscred/ontology#LowTrustSource",
+      "members": "2",
+      "example": "Daily Spark Blog"
+    },
+    {
+      "inferredClass": "https://w3id.org/newscred/ontology#ContestedArticle",
+      "members": "1",
+      "example": "Ransomware attack disrupts regional hospital systems"
+    },
+    {
+      "inferredClass": "https://w3id.org/newscred/ontology#ContestedClaim",
+      "members": "1",
+      "example": "The ransomware attack disrupted the systems of twelve hospitals."
+    }
+  ]
+}

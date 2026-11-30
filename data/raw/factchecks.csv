@@ -1,0 +1,26 @@
+id,claim,factchecker,reported_verdict,normalized_verdict,review_date,url,reviewed_claim_text
+f01,c01,factlens,Correct,True,2026-09-03T12:00:00Z,https://factlens.example.org/reviews/f01,Cairo metro expansion added three stations.
+f02,c02,vericheck,Accurate,True,2026-09-06T12:00:00Z,https://vericheck.example.org/reviews/f02,Flu vaccine uptake in Egypt increased this season.
+f03,c03,factlens,Correct,True,2026-09-08T12:00:00Z,https://factlens.example.org/reviews/f03,Aswan solar plants connected to grid.
+f04,c04,claimwatch,Mostly accurate,MostlyTrue,2026-09-09T12:00:00Z,https://claimwatch.example.org/reviews/f04,EU AI rules classify systems by risk.
+f05,c05,vericheck,False,False,2026-09-10T12:00:00Z,https://vericheck.example.org/reviews/f05,Hot water every 15 minutes kills flu virus.
+f06,c06,factlens,Fabricated,False,2026-09-10T15:00:00Z,https://factlens.example.org/reviews/f06,WHO recommends hot water as flu cure.
+f07,c07,checkpoint,Pants on fire,False,2026-09-11T12:00:00Z,https://checkpoint-review.example.org/reviews/f07,Vaccine makes skin magnetic.
+f08,c08,vericheck,Mostly accurate,MostlyTrue,2026-09-12T12:00:00Z,https://vericheck.example.org/reviews/f08,Ransomware disrupted twelve hospitals.
+f09,c08,claimwatch,Exaggerated,MostlyFalse,2026-09-13T12:00:00Z,https://claimwatch.example.org/reviews/f09,Ransomware attack disrupted 12 hospitals.
+f10,c09,factlens,Mostly correct,MostlyTrue,2026-09-13T12:00:00Z,https://factlens.example.org/reviews/f10,Lunar survey mapped ice near south pole.
+f11,c10,vericheck,False,False,2026-09-14T12:00:00Z,https://vericheck.example.org/reviews/f11,Coffee prevents all cancers.
+f12,c11,factlens,Correct,True,2026-09-15T12:00:00Z,https://factlens.example.org/reviews/f12,Central bank held rates steady.
+f13,c12,claimwatch,Mostly accurate,MostlyTrue,2026-09-16T12:00:00Z,https://claimwatch.example.org/reviews/f13,Oil demand growth slowing as EV sales rise.
+f14,c13,checkpoint,False,False,2026-09-17T12:00:00Z,https://checkpoint-review.example.org/reviews/f14,Election decided before voting.
+f15,c14,vericheck,No evidence; false,False,2026-09-18T12:00:00Z,https://vericheck.example.org/reviews/f15,5G masts cause headaches.
+f16,c15,claimwatch,Accurate,True,2026-09-19T12:00:00Z,https://claimwatch.example.org/reviews/f16,Alexandria council approved bike lanes.
+f17,c16,factlens,Mostly correct,MostlyTrue,2026-09-20T12:00:00Z,https://factlens.example.org/reviews/f17,Mediterranean diet linked to lower heart risk.
+f18,c17,vericheck,False,False,2026-09-21T12:00:00Z,https://vericheck.example.org/reviews/f18,Vitamin C megadoses cure colds.
+f19,c19,checkpoint,Half true,Mixture,2026-09-23T12:00:00Z,https://checkpoint-review.example.org/reviews/f19,Phishing succeeds because of password reuse.
+f20,c21,factlens,Correct,True,2026-09-25T12:00:00Z,https://factlens.example.org/reviews/f20,Southern European cities set heat records.
+f21,c22,checkpoint,False,False,2026-09-26T12:00:00Z,https://checkpoint-review.example.org/reviews/f21,Climate change is a hoax.
+f22,c23,claimwatch,Mostly accurate,MostlyTrue,2026-09-27T12:00:00Z,https://claimwatch.example.org/reviews/f22,AU summit put energy access on agenda.
+f23,c24,vericheck,False,False,2026-09-28T12:00:00Z,https://vericheck.example.org/reviews/f23,Chocolate-only diet melts belly fat.
+f24,c26,checkpoint,Unsupported,Unproven,2026-09-18T12:00:00Z,https://checkpoint-review.example.org/reviews/f24,Ballot boxes filled before polls opened.
+f25,c27,factlens,False,False,2026-09-12T12:00:00Z,https://factlens.example.org/reviews/f25,Vaccines contain tracking microchips.

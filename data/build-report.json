@@ -1,0 +1,30 @@
+{
+  "kg_file": "data/newscred-kg.ttl",
+  "abox_triples": 1772,
+  "tbox_triples": 852,
+  "full_ontology_triples": 2723,
+  "individuals": 185,
+  "blank_nodes_in_abox": 0,
+  "cleaning": {
+    "accepted": {
+      "topics": 13,
+      "entities": 24,
+      "sources": 8,
+      "authors": 12,
+      "factcheckers": 4,
+      "articles": 24,
+      "claims": 30,
+      "factchecks": 25,
+      "claimreview_feed": 2,
+      "users": 5
+    },
+    "fixes": [
+      "claimreview_feed/f26: whitespace normalised in claimReviewed"
+    ],
+    "rejected": [
+      "claimreview_feed/f27: duplicate review (first occurrence kept)",
+      "claimreview_feed/f28: unknown fact-checker 'unknown checker'; invalid review date '31/02/2026'; invalid review URL 'not-a-url'",
+      "claimreview_feed/f29: claim 'c99' not in graph"
+    ]
+  }
+}

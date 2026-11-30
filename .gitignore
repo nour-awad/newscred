@@ -1,0 +1,25 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Secrets and local config: never commit
+.env
+.env.*
+*.key
+*.pem
+secrets*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local evaluation runs (regenerate with `python -m newscred evaluate`)
+eval/results/

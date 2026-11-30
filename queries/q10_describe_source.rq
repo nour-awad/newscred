@@ -1,0 +1,11 @@
+# title: Explore a source and everything said about it
+# type: DESCRIBE
+# features: DESCRIBE with a WHERE clause (resource exploration)
+# param: source | Source | res:source/global-brief
+# description: Returns the triples describing the source and its topic trust assessments.
+DESCRIBE ?source ?assessment
+WHERE {
+  #PARAMS
+  ?source a nc:Source .
+  OPTIONAL { ?assessment nc:assessesSource ?source }
+}

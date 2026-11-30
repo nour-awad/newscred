@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>NewsCred</title>
+  <meta name="description" content="Ontology-grounded news recommendation with traceable credibility evidence (ISM 601 prototype).">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    /* Apply the saved theme before first paint so the page never flashes the wrong palette. */
+    try { const t = localStorage.getItem("nc.theme"); if (t) document.documentElement.dataset.theme = t;
+          const l = localStorage.getItem("nc.lang"); if (l === "ar") { document.documentElement.lang = "ar"; document.documentElement.dir = "rtl"; } } catch (e) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%2314181f%22/%3E%3Cpath d=%22M10 11 L22 11 L16 22 Z%22 fill=%22none%22 stroke=%22%23f2efe8%22 stroke-width=%221.6%22/%3E%3Ccircle cx=%2210%22 cy=%2211%22 r=%223%22 fill=%22%23ff5a36%22/%3E%3Ccircle cx=%2222%22 cy=%2211%22 r=%223%22 fill=%22%23f2efe8%22/%3E%3Ccircle cx=%2216%22 cy=%2222%22 r=%223%22 fill=%22%23f2efe8%22/%3E%3C/svg%3E">
+</head>
+<body>
+  <!-- Icon sprite: inline SVG symbols, no icon font or extra request. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-graph" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="11" cy="18" r="2.5"/><path d="M8.3 6.4 15.5 6.8M7.2 8.2l2.6 7.6M16.6 9.1l-4.3 6.9"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6.3 6.3l2.5 2.5M15.2 15.2l2.5 2.5M6.3 17.7l2.5-2.5M15.2 8.8l2.5-2.5"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5c-.8 0-1.5-.7-1.5-1.5zM20 5.5c0-.8-.7-1.5-1.5-1.5H13v16h5.5c.8 0 1.5-.7 1.5-1.5z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 5v14l12-7z"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3.5 2.5 20h19z"/><path d="M12 10v4.5M12 17.2v.3"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.7v.3"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.2 7.5 9.5 4.3-1.3 7.5-4.9 7.5-9.5V6z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></symbol>
+    <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9.5 3.5h5M10.5 3.5v6L5 19a1.3 1.3 0 0 0 1.1 2h11.8a1.3 1.3 0 0 0 1.1-2l-5.5-9.5v-6"/><path d="M7.5 15h9"/></symbol>
+  </svg>
+
+  <a class="skip" href="#main" data-i18n="a11y.skip"></a>
+
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a class="brand" href="#" data-view="explore" aria-label="NewsCred">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><path d="M10 11 L22 11 L16 22 Z"/><circle cx="10" cy="11" r="3" class="brand__dot--hot"/><circle cx="22" cy="11" r="3"/><circle cx="16" cy="22" r="3"/></svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name" data-i18n="app.title"></span>
+          <span class="brand__tagline" data-i18n="app.tagline"></span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Primary" data-i18n-aria="a11y.nav">
+        <div class="nav__list" role="tablist" id="tablist">
+          <button role="tab" class="nav__tab" id="tab-explore" data-view="explore" aria-controls="view-explore"><svg class="ico" aria-hidden="true"><use href="#i-graph"/></svg><span data-i18n="nav.explore"></span></button>
+          <button role="tab" class="nav__tab" id="tab-queries" data-view="queries" aria-controls="view-queries"><svg class="ico" aria-hidden="true"><use href="#i-code"/></svg><span data-i18n="nav.queries"></span></button>
+          <button role="tab" class="nav__tab" id="tab-recommend" data-view="recommend" aria-controls="view-recommend"><svg class="ico" aria-hidden="true"><use href="#i-spark"/></svg><span data-i18n="nav.recommend"></span></button>
+          <button role="tab" class="nav__tab" id="tab-ask" data-view="ask" aria-controls="view-ask"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg><span data-i18n="nav.ask"></span></button>
+          <button role="tab" class="nav__tab" id="tab-guide" data-view="guide" aria-controls="view-guide"><svg class="ico" aria-hidden="true"><use href="#i-book"/></svg><span data-i18n="nav.guide"></span></button>
+          <span class="nav__indicator" aria-hidden="true"></span>
+        </div>
+      </nav>
+
+      <div class="tools">
+        <button class="icon-btn icon-btn--label" id="lang-toggle" type="button">
+          <svg class="ico" aria-hidden="true"><use href="#i-globe"/></svg><span data-i18n="lang.toggle"></span>
+        </button>
+        <button class="icon-btn" id="theme-toggle" type="button" data-i18n-aria="theme.toggle" aria-pressed="false">
+          <svg class="ico ico--sun" aria-hidden="true"><use href="#i-sun"/></svg>
+          <svg class="ico ico--moon" aria-hidden="true"><use href="#i-moon"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="vitals" aria-labelledby="vitals-title">
+    <div class="vitals__inner">
+      <h2 class="sr-only" id="vitals-title" data-i18n="stats.title"></h2>
+      <dl class="vitals__list" id="stats" aria-live="polite">
+        <div class="vital skeleton"></div><div class="vital skeleton"></div><div class="vital skeleton"></div><div class="vital skeleton"></div><div class="vital skeleton"></div>
+      </dl>
+      <p class="badge badge--synthetic"><svg class="ico" aria-hidden="true"><use href="#i-flask"/></svg><span data-i18n="app.synthetic"></span></p>
+    </div>
+  </section>
+
+  <main id="main" tabindex="-1">
+    <!-- ============================================================ ONTOLOGY -->
+    <section class="view" id="view-explore" role="tabpanel" aria-labelledby="tab-explore">
+      <header class="view__head">
+        <p class="eyebrow" data-i18n="explore.eyebrow"></p>
+        <h1 class="view__title" data-i18n="explore.title"></h1>
+        <p class="view__lede" data-i18n="explore.lede"></p>
+      </header>
+
+      <div class="explorer">
+        <aside class="pane pane--classes" aria-labelledby="classes-h">
+          <div class="pane__head">
+            <h2 class="pane__title" id="classes-h" data-i18n="explore.classes"></h2>
+            <span class="pane__meta" id="class-count"></span>
+          </div>
+          <label class="search">
+            <svg class="ico" aria-hidden="true"><use href="#i-search"/></svg>
+            <span class="sr-only" data-i18n="explore.filterClasses"></span>
+            <input type="search" id="class-filter" autocomplete="off" data-i18n-placeholder="explore.filterClasses">
+          </label>
+          <ul class="tree" id="class-tree" role="list"></ul>
+          <p class="hint"><span class="defined-mark" aria-hidden="true">≡</span> <span data-i18n="explore.definedHint"></span></p>
+          <details class="disclosure" id="props-disclosure">
+            <summary><span data-i18n="explore.properties"></span> <span class="pane__meta" id="prop-count"></span></summary>
+            <ul class="props" id="prop-list" role="list"></ul>
+          </details>
+        </aside>
+
+        <section class="pane pane--instances" aria-labelledby="instances-h">
+          <div class="pane__head">
+            <h2 class="pane__title" id="instances-h" data-i18n="explore.instances"></h2>
+            <span class="pane__meta" id="instance-count"></span>
+          </div>
+          <div class="class-card" id="class-info"><p class="empty" data-i18n="explore.pickClass"></p></div>
+          <ul class="instances" id="instance-list" role="list"></ul>
+        </section>
+
+        <section class="pane pane--detail" aria-labelledby="detail-h">
+          <div id="resource-detail"><h2 class="sr-only" id="detail-h" data-i18n="explore.detail"></h2><p class="empty" data-i18n="explore.pickResource"></p></div>
+          <figure class="graph-card">
+            <figcaption class="graph-card__head">
+              <span class="pane__title" data-i18n="explore.graph"></span>
+              <span class="legend" id="graph-legend"></span>
+            </figcaption>
+            <div id="graph" class="graph" role="img" data-i18n-aria="explore.graphAria"></div>
+            <p class="graph-card__hint" data-i18n="explore.graphHint"></p>
+          </figure>
+          <div id="resource-statements"></div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ============================================================ SPARQL -->
+    <section class="view" id="view-queries" role="tabpanel" aria-labelledby="tab-queries" hidden>
+      <header class="view__head">
+        <p class="eyebrow" data-i18n="queries.eyebrow"></p>
+        <h1 class="view__title" data-i18n="queries.title"></h1>
+        <p class="view__lede" data-i18n="queries.lede"></p>
+      </header>
+      <div class="workbench">
+        <aside class="pane pane--queries" aria-labelledby="queries-h">
+          <div class="pane__head"><h2 class="pane__title" id="queries-h" data-i18n="queries.stored"></h2></div>
+          <ol class="query-list" id="query-list"></ol>
+        </aside>
+        <section class="pane pane--query">
+          <div id="query-form"><p class="empty" data-i18n="queries.pick"></p></div>
+          <div id="query-results" class="results" aria-live="polite"></div>
+          <details class="disclosure disclosure--card" id="custom-editor">
+            <summary><svg class="ico" aria-hidden="true"><use href="#i-code"/></svg><span data-i18n="queries.editor"></span></summary>
+            <p class="hint" data-i18n="queries.editorHint"></p>
+            <label class="sr-only" for="sparql-editor" data-i18n="queries.editor"></label>
+            <textarea id="sparql-editor" class="code-input" spellcheck="false" dir="ltr" rows="7">SELECT ?source ?name ?trust WHERE {
+  ?source a nc:Source ; rdfs:label ?name ; nc:trustScore ?trust .
+} ORDER BY ?trust</textarea>
+            <div class="row-end"><button class="btn btn--primary" id="run-custom" type="button"><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg><span data-i18n="queries.runCustom"></span></button></div>
+          </details>
+        </section>
+      </div>
+    </section>
+
+    <!-- ============================================================ RECOMMEND -->
+    <section class="view" id="view-recommend" role="tabpanel" aria-labelledby="tab-recommend" hidden>
+      <header class="view__head">
+        <p class="eyebrow" data-i18n="recommend.eyebrow"></p>
+        <h1 class="view__title" data-i18n="recommend.title"></h1>
+        <p class="view__lede" data-i18n="recommend.lede"></p>
+      </header>
+      <form class="reader-picker" id="recommend-form">
+        <fieldset>
+          <legend class="pane__title" data-i18n="recommend.user"></legend>
+          <div class="reader-picker__options" id="user-options"></div>
+        </fieldset>
+      </form>
+      <div id="recommendations" aria-live="polite"></div>
+    </section>
+
+    <!-- ============================================================ ASK -->
+    <section class="view" id="view-ask" role="tabpanel" aria-labelledby="tab-ask" hidden>
+      <header class="view__head">
+        <p class="eyebrow" data-i18n="ask.eyebrow"></p>
+        <h1 class="view__title" data-i18n="ask.title"></h1>
+        <p class="view__lede" data-i18n="ask.lede"></p>
+      </header>
+      <form id="ask-form" class="composer">
+        <label class="sr-only" for="question" data-i18n="ask.label"></label>
+        <textarea id="question" rows="2" dir="auto" data-i18n-placeholder="ask.placeholder"></textarea>
+        <div class="composer__bar">
+          <label class="switch">
+            <input type="checkbox" id="compare" role="switch" checked>
+            <span class="switch__track" aria-hidden="true"><span class="switch__thumb"></span></span>
+            <span data-i18n="ask.compare"></span>
+          </label>
+          <button class="btn btn--primary" type="submit"><span data-i18n="ask.run"></span><svg class="ico ico--flip" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        </div>
+      </form>
+      <div class="examples" id="examples"></div>
+      <div id="answers" aria-live="polite"></div>
+    </section>
+
+    <!-- ============================================================ GUIDE -->
+    <section class="view" id="view-guide" role="tabpanel" aria-labelledby="tab-guide" hidden>
+      <header class="view__head">
+        <p class="eyebrow" data-i18n="guide.eyebrow"></p>
+        <h1 class="view__title" data-i18n="guide.title"></h1>
+        <p class="view__lede" data-i18n="guide.lede"></p>
+      </header>
+      <ol class="guide" id="guide"></ol>
+    </section>
+  </main>
+
+  <footer class="footer"><p data-i18n="app.footer"></p></footer>
+
+  <div class="tooltip" id="tooltip" role="tooltip" hidden></div>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <script src="/static/vendor/cytoscape-3.34.3.min.js"></script>
+  <script type="module" src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,538 @@
+@prefix nc: <https://w3id.org/newscred/ontology#> .
+
+<https://w3id.org/newscred/resource/author/amara-okafor> nc:authorOf <https://w3id.org/newscred/resource/article/a04>,
+        <https://w3id.org/newscred/resource/article/a22> .
+
+<https://w3id.org/newscred/resource/author/daniel-ruiz> nc:authorOf <https://w3id.org/newscred/resource/article/a08>,
+        <https://w3id.org/newscred/resource/article/a10> .
+
+<https://w3id.org/newscred/resource/author/eleanor-hughes> nc:authorOf <https://w3id.org/newscred/resource/article/a03>,
+        <https://w3id.org/newscred/resource/article/a20> .
+
+<https://w3id.org/newscred/resource/author/grace-lin> nc:authorOf <https://w3id.org/newscred/resource/article/a09>,
+        <https://w3id.org/newscred/resource/article/a11> .
+
+<https://w3id.org/newscred/resource/author/hana-farouk> nc:authorOf <https://w3id.org/newscred/resource/article/a01>,
+        <https://w3id.org/newscred/resource/article/a19> .
+
+<https://w3id.org/newscred/resource/author/lukas-weber> nc:authorOf <https://w3id.org/newscred/resource/article/a07> .
+
+<https://w3id.org/newscred/resource/author/mona-adel> nc:authorOf <https://w3id.org/newscred/resource/article/a15>,
+        <https://w3id.org/newscred/resource/article/a16> .
+
+<https://w3id.org/newscred/resource/author/rami-nabil> nc:authorOf <https://w3id.org/newscred/resource/article/a05>,
+        <https://w3id.org/newscred/resource/article/a12>,
+        <https://w3id.org/newscred/resource/article/a23> .
+
+<https://w3id.org/newscred/resource/author/sophie-brandt> nc:authorOf <https://w3id.org/newscred/resource/article/a17>,
+        <https://w3id.org/newscred/resource/article/a18> .
+
+<https://w3id.org/newscred/resource/author/tarek-samir> nc:authorOf <https://w3id.org/newscred/resource/article/a02>,
+        <https://w3id.org/newscred/resource/article/a24> .
+
+<https://w3id.org/newscred/resource/author/truthline-healthwatch> nc:authorOf <https://w3id.org/newscred/resource/article/a13>,
+        <https://w3id.org/newscred/resource/article/a14> .
+
+<https://w3id.org/newscred/resource/author/viralfeed-newsdrop> nc:authorOf <https://w3id.org/newscred/resource/article/a06>,
+        <https://w3id.org/newscred/resource/article/a21> .
+
+<https://w3id.org/newscred/resource/claim/c18> nc:claimMadeIn <https://w3id.org/newscred/resource/article/a17> .
+
+<https://w3id.org/newscred/resource/claim/c28> nc:claimMadeIn <https://w3id.org/newscred/resource/article/a19> .
+
+<https://w3id.org/newscred/resource/claim/c29> nc:claimMadeIn <https://w3id.org/newscred/resource/article/a11> .
+
+<https://w3id.org/newscred/resource/claim/c30> nc:claimMadeIn <https://w3id.org/newscred/resource/article/a14> .
+
+<https://w3id.org/newscred/resource/factcheck/f01> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c01> .
+
+<https://w3id.org/newscred/resource/factcheck/f02> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c02> .
+
+<https://w3id.org/newscred/resource/factcheck/f03> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c03> .
+
+<https://w3id.org/newscred/resource/factcheck/f04> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c04> .
+
+<https://w3id.org/newscred/resource/factcheck/f05> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c05> .
+
+<https://w3id.org/newscred/resource/factcheck/f06> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c06> .
+
+<https://w3id.org/newscred/resource/factcheck/f07> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c07> .
+
+<https://w3id.org/newscred/resource/factcheck/f08> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c08> .
+
+<https://w3id.org/newscred/resource/factcheck/f09> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c08> .
+
+<https://w3id.org/newscred/resource/factcheck/f10> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c09> .
+
+<https://w3id.org/newscred/resource/factcheck/f11> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c10> .
+
+<https://w3id.org/newscred/resource/factcheck/f12> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c11> .
+
+<https://w3id.org/newscred/resource/factcheck/f13> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c12> .
+
+<https://w3id.org/newscred/resource/factcheck/f14> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c13> .
+
+<https://w3id.org/newscred/resource/factcheck/f15> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c14> .
+
+<https://w3id.org/newscred/resource/factcheck/f16> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c15> .
+
+<https://w3id.org/newscred/resource/factcheck/f17> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c16> .
+
+<https://w3id.org/newscred/resource/factcheck/f18> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c17> .
+
+<https://w3id.org/newscred/resource/factcheck/f19> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c19> .
+
+<https://w3id.org/newscred/resource/factcheck/f20> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c21> .
+
+<https://w3id.org/newscred/resource/factcheck/f21> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c22> .
+
+<https://w3id.org/newscred/resource/factcheck/f22> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c23> .
+
+<https://w3id.org/newscred/resource/factcheck/f23> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c24> .
+
+<https://w3id.org/newscred/resource/factcheck/f24> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c26> .
+
+<https://w3id.org/newscred/resource/factcheck/f25> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c27> .
+
+<https://w3id.org/newscred/resource/factcheck/f26> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c25> .
+
+<https://w3id.org/newscred/resource/factcheck/f27> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c20> .
+
+<https://w3id.org/newscred/resource/location/addis-ababa> a nc:Entity ;
+    nc:locatedIn <https://w3id.org/newscred/resource/location/africa> .
+
+<https://w3id.org/newscred/resource/location/alexandria> a nc:Entity ;
+    nc:locatedIn <https://w3id.org/newscred/resource/location/africa> .
+
+<https://w3id.org/newscred/resource/location/aswan> a nc:Entity ;
+    nc:locatedIn <https://w3id.org/newscred/resource/location/africa> .
+
+<https://w3id.org/newscred/resource/location/berlin> a nc:Entity ;
+    nc:locatedIn <https://w3id.org/newscred/resource/location/europe> .
+
+<https://w3id.org/newscred/resource/location/cairo> a nc:Entity ;
+    nc:locatedIn <https://w3id.org/newscred/resource/location/africa> .
+
+<https://w3id.org/newscred/resource/location/ethiopia> a nc:Entity .
+
+<https://w3id.org/newscred/resource/location/giza> a nc:Entity ;
+    nc:locatedIn <https://w3id.org/newscred/resource/location/africa> .
+
+<https://w3id.org/newscred/resource/location/london> a nc:Entity ;
+    nc:locatedIn <https://w3id.org/newscred/resource/location/europe> .
+
+<https://w3id.org/newscred/resource/location/new-york-city> a nc:Entity ;
+    nc:locatedIn <https://w3id.org/newscred/resource/location/north-america> .
+
+<https://w3id.org/newscred/resource/organization/african-union> a nc:Entity .
+
+<https://w3id.org/newscred/resource/organization/central-bank-of-egypt> a nc:Entity .
+
+<https://w3id.org/newscred/resource/organization/european-union> a nc:Entity .
+
+<https://w3id.org/newscred/resource/organization/iea> a nc:Entity .
+
+<https://w3id.org/newscred/resource/organization/nasa> a nc:Entity .
+
+<https://w3id.org/newscred/resource/organization/who> a nc:Entity .
+
+<https://w3id.org/newscred/resource/person/karim-adel> a nc:Entity .
+
+<https://w3id.org/newscred/resource/person/laila-mansour> a nc:Entity .
+
+<https://w3id.org/newscred/resource/source/daily-spark> a nc:EgyptianSource,
+        nc:LowTrustSource,
+        nc:Source ;
+    nc:basedIn <https://w3id.org/newscred/resource/location/africa>,
+        <https://w3id.org/newscred/resource/location/egypt> ;
+    nc:hasTrustAssessment <https://w3id.org/newscred/resource/assessment/daily-spark--elections>,
+        <https://w3id.org/newscred/resource/assessment/daily-spark--health>,
+        <https://w3id.org/newscred/resource/assessment/daily-spark--nutrition>,
+        <https://w3id.org/newscred/resource/assessment/daily-spark--politics> ;
+    nc:publishes <https://w3id.org/newscred/resource/article/a05>,
+        <https://w3id.org/newscred/resource/article/a12>,
+        <https://w3id.org/newscred/resource/article/a23> .
+
+<https://w3id.org/newscred/resource/source/global-brief> a nc:Source ;
+    nc:basedIn <https://w3id.org/newscred/resource/location/north-america>,
+        <https://w3id.org/newscred/resource/location/united-states> ;
+    nc:hasTrustAssessment <https://w3id.org/newscred/resource/assessment/global-brief--economy>,
+        <https://w3id.org/newscred/resource/assessment/global-brief--energy>,
+        <https://w3id.org/newscred/resource/assessment/global-brief--health>,
+        <https://w3id.org/newscred/resource/assessment/global-brief--nutrition>,
+        <https://w3id.org/newscred/resource/assessment/global-brief--science>,
+        <https://w3id.org/newscred/resource/assessment/global-brief--space> ;
+    nc:publishes <https://w3id.org/newscred/resource/article/a08>,
+        <https://w3id.org/newscred/resource/article/a09>,
+        <https://w3id.org/newscred/resource/article/a10>,
+        <https://w3id.org/newscred/resource/article/a11> .
+
+<https://w3id.org/newscred/resource/source/meridian-press> a nc:HighTrustSource,
+        nc:Source ;
+    nc:basedIn <https://w3id.org/newscred/resource/location/europe>,
+        <https://w3id.org/newscred/resource/location/united-kingdom> ;
+    nc:hasTrustAssessment <https://w3id.org/newscred/resource/assessment/meridian-press--artificial-intelligence>,
+        <https://w3id.org/newscred/resource/assessment/meridian-press--climate>,
+        <https://w3id.org/newscred/resource/assessment/meridian-press--economy>,
+        <https://w3id.org/newscred/resource/assessment/meridian-press--energy>,
+        <https://w3id.org/newscred/resource/assessment/meridian-press--politics>,
+        <https://w3id.org/newscred/resource/assessment/meridian-press--science>,
+        <https://w3id.org/newscred/resource/assessment/meridian-press--technology> ;
+    nc:publishes <https://w3id.org/newscred/resource/article/a03>,
+        <https://w3id.org/newscred/resource/article/a04>,
+        <https://w3id.org/newscred/resource/article/a20>,
+        <https://w3id.org/newscred/resource/article/a22> .
+
+<https://w3id.org/newscred/resource/source/nile-wire> a nc:EgyptianSource,
+        nc:HighTrustSource,
+        nc:Source ;
+    nc:basedIn <https://w3id.org/newscred/resource/location/africa>,
+        <https://w3id.org/newscred/resource/location/egypt> ;
+    nc:hasTrustAssessment <https://w3id.org/newscred/resource/assessment/nile-wire--artificial-intelligence>,
+        <https://w3id.org/newscred/resource/assessment/nile-wire--cybersecurity>,
+        <https://w3id.org/newscred/resource/assessment/nile-wire--economy>,
+        <https://w3id.org/newscred/resource/assessment/nile-wire--health>,
+        <https://w3id.org/newscred/resource/assessment/nile-wire--politics>,
+        <https://w3id.org/newscred/resource/assessment/nile-wire--technology>,
+        <https://w3id.org/newscred/resource/assessment/nile-wire--vaccines> ;
+    nc:publishes <https://w3id.org/newscred/resource/article/a01>,
+        <https://w3id.org/newscred/resource/article/a02>,
+        <https://w3id.org/newscred/resource/article/a19>,
+        <https://w3id.org/newscred/resource/article/a24> .
+
+<https://w3id.org/newscred/resource/source/pharos-health> a nc:EgyptianSource,
+        nc:Source ;
+    nc:basedIn <https://w3id.org/newscred/resource/location/africa>,
+        <https://w3id.org/newscred/resource/location/egypt> ;
+    nc:hasTrustAssessment <https://w3id.org/newscred/resource/assessment/pharos-health--health>,
+        <https://w3id.org/newscred/resource/assessment/pharos-health--nutrition> ;
+    nc:publishes <https://w3id.org/newscred/resource/article/a15>,
+        <https://w3id.org/newscred/resource/article/a16> .
+
+<https://w3id.org/newscred/resource/source/techpulse> a nc:Source ;
+    nc:basedIn <https://w3id.org/newscred/resource/location/europe>,
+        <https://w3id.org/newscred/resource/location/germany> ;
+    nc:hasTrustAssessment <https://w3id.org/newscred/resource/assessment/techpulse--cybersecurity>,
+        <https://w3id.org/newscred/resource/assessment/techpulse--health>,
+        <https://w3id.org/newscred/resource/assessment/techpulse--technology> ;
+    nc:publishes <https://w3id.org/newscred/resource/article/a07>,
+        <https://w3id.org/newscred/resource/article/a17>,
+        <https://w3id.org/newscred/resource/article/a18> .
+
+<https://w3id.org/newscred/resource/source/truthline> a nc:Source ;
+    nc:hasTrustAssessment <https://w3id.org/newscred/resource/assessment/truthline--health>,
+        <https://w3id.org/newscred/resource/assessment/truthline--politics>,
+        <https://w3id.org/newscred/resource/assessment/truthline--technology> ;
+    nc:publishes <https://w3id.org/newscred/resource/article/a13>,
+        <https://w3id.org/newscred/resource/article/a14> .
+
+<https://w3id.org/newscred/resource/source/viral-feed> a nc:LowTrustSource,
+        nc:Source ;
+    nc:hasTrustAssessment <https://w3id.org/newscred/resource/assessment/viral-feed--climate>,
+        <https://w3id.org/newscred/resource/assessment/viral-feed--health>,
+        <https://w3id.org/newscred/resource/assessment/viral-feed--science>,
+        <https://w3id.org/newscred/resource/assessment/viral-feed--vaccines> ;
+    nc:publishes <https://w3id.org/newscred/resource/article/a06>,
+        <https://w3id.org/newscred/resource/article/a21> .
+
+<https://w3id.org/newscred/resource/claim/c01> a nc:CheckedClaim,
+        nc:SupportedClaim ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a01> .
+
+<https://w3id.org/newscred/resource/claim/c02> a nc:CheckedClaim,
+        nc:SupportedClaim ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a02> .
+
+<https://w3id.org/newscred/resource/claim/c03> a nc:CheckedClaim,
+        nc:SupportedClaim ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a03> .
+
+<https://w3id.org/newscred/resource/claim/c04> a nc:CheckedClaim,
+        nc:SupportedClaim ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a04> .
+
+<https://w3id.org/newscred/resource/claim/c05> a nc:CheckedClaim,
+        nc:DisputedClaim ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a05> .
+
+<https://w3id.org/newscred/resource/claim/c06> a nc:CheckedClaim,
+        nc:DisputedClaim ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a05> .
+
+<https://w3id.org/newscred/resource/claim/c07> a nc:CheckedClaim,
+        nc:DisputedClaim ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a06> .
+
+<https://w3id.org/newscred/resource/claim/c09> a nc:CheckedClaim,
+        nc:SupportedClaim ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a08> .
+
+<https://w3id.org/newscred/resource/claim/c10> a nc:CheckedClaim,
+        nc:DisputedClaim ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a09> .
+
+<https://w3id.org/newscred/resource/claim/c11> a nc:CheckedClaim,
+        nc:SupportedClaim ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a10> .
+
+<https://w3id.org/newscred/resource/claim/c12> a nc:CheckedClaim,
+        nc:SupportedClaim ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a11> .
+
+<https://w3id.org/newscred/resource/claim/c13> a nc:CheckedClaim,
+        nc:DisputedClaim ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a12> .
+
+<https://w3id.org/newscred/resource/claim/c14> a nc:CheckedClaim,
+        nc:DisputedClaim ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a13> .
+
+<https://w3id.org/newscred/resource/claim/c15> a nc:CheckedClaim,
+        nc:SupportedClaim ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a14> .
+
+<https://w3id.org/newscred/resource/claim/c16> a nc:CheckedClaim,
+        nc:SupportedClaim ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a15> .
+
+<https://w3id.org/newscred/resource/claim/c17> a nc:CheckedClaim,
+        nc:DisputedClaim ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a16> .
+
+<https://w3id.org/newscred/resource/claim/c19> a nc:CheckedClaim ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a18> .
+
+<https://w3id.org/newscred/resource/claim/c20> a nc:CheckedClaim,
+        nc:SupportedClaim ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a19> .
+
+<https://w3id.org/newscred/resource/claim/c21> a nc:CheckedClaim,
+        nc:SupportedClaim ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a20> .
+
+<https://w3id.org/newscred/resource/claim/c22> a nc:CheckedClaim,
+        nc:DisputedClaim ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a21> .
+
+<https://w3id.org/newscred/resource/claim/c23> a nc:CheckedClaim,
+        nc:SupportedClaim ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a22> .
+
+<https://w3id.org/newscred/resource/claim/c24> a nc:CheckedClaim,
+        nc:DisputedClaim ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a23> .
+
+<https://w3id.org/newscred/resource/claim/c25> a nc:CheckedClaim,
+        nc:SupportedClaim ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a24> .
+
+<https://w3id.org/newscred/resource/claim/c26> a nc:CheckedClaim ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a12> .
+
+<https://w3id.org/newscred/resource/claim/c27> a nc:CheckedClaim,
+        nc:DisputedClaim ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a06> .
+
+<https://w3id.org/newscred/resource/location/germany> a nc:Entity .
+
+<https://w3id.org/newscred/resource/location/united-kingdom> a nc:Entity .
+
+<https://w3id.org/newscred/resource/location/united-states> a nc:Entity .
+
+<https://w3id.org/newscred/resource/claim/c08> a nc:CheckedClaim,
+        nc:ContestedClaim,
+        nc:DisputedClaim,
+        nc:SupportedClaim ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a07> .
+
+<https://w3id.org/newscred/resource/location/north-america> a nc:Entity .
+
+<https://w3id.org/newscred/resource/article/a01> a nc:Article,
+        nc:FactCheckedArticle,
+        nc:TrustedSourceArticle ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/economy> .
+
+<https://w3id.org/newscred/resource/article/a02> a nc:Article,
+        nc:FactCheckedArticle,
+        nc:TrustedSourceArticle ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/vericheck> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/health>,
+        <https://w3id.org/newscred/resource/topic/vaccines> .
+
+<https://w3id.org/newscred/resource/article/a03> a nc:Article,
+        nc:FactCheckedArticle,
+        nc:TrustedSourceArticle ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/climate>,
+        <https://w3id.org/newscred/resource/topic/economy>,
+        <https://w3id.org/newscred/resource/topic/energy>,
+        <https://w3id.org/newscred/resource/topic/science> .
+
+<https://w3id.org/newscred/resource/article/a04> a nc:Article,
+        nc:FactCheckedArticle,
+        nc:TrustedSourceArticle ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/artificial-intelligence>,
+        <https://w3id.org/newscred/resource/topic/politics>,
+        <https://w3id.org/newscred/resource/topic/technology> .
+
+<https://w3id.org/newscred/resource/article/a07> a nc:Article,
+        nc:ContestedArticle,
+        nc:FactCheckedArticle,
+        nc:FlaggedArticle,
+        nc:TrustedSourceArticle ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/claimwatch>,
+        <https://w3id.org/newscred/resource/factchecker/vericheck> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/cybersecurity>,
+        <https://w3id.org/newscred/resource/topic/health>,
+        <https://w3id.org/newscred/resource/topic/technology> .
+
+<https://w3id.org/newscred/resource/article/a08> a nc:Article,
+        nc:FactCheckedArticle,
+        nc:TrustedSourceArticle ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/science>,
+        <https://w3id.org/newscred/resource/topic/space> .
+
+<https://w3id.org/newscred/resource/article/a09> a nc:Article,
+        nc:FactCheckedArticle,
+        nc:FlaggedArticle,
+        nc:TrustedSourceArticle ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/vericheck> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/health>,
+        <https://w3id.org/newscred/resource/topic/nutrition> .
+
+<https://w3id.org/newscred/resource/article/a10> a nc:Article,
+        nc:FactCheckedArticle,
+        nc:TrustedSourceArticle ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/economy> .
+
+<https://w3id.org/newscred/resource/article/a13> a nc:Article,
+        nc:FactCheckedArticle,
+        nc:FlaggedArticle,
+        nc:TrustedSourceArticle ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/vericheck> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/health>,
+        <https://w3id.org/newscred/resource/topic/technology> .
+
+<https://w3id.org/newscred/resource/article/a15> a nc:Article,
+        nc:FactCheckedArticle,
+        nc:TrustedSourceArticle ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/health>,
+        <https://w3id.org/newscred/resource/topic/nutrition> .
+
+<https://w3id.org/newscred/resource/article/a16> a nc:Article,
+        nc:FactCheckedArticle,
+        nc:FlaggedArticle,
+        nc:TrustedSourceArticle ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/vericheck> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/health>,
+        <https://w3id.org/newscred/resource/topic/nutrition> .
+
+<https://w3id.org/newscred/resource/article/a17> a nc:Article,
+        nc:TrustedSourceArticle ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/artificial-intelligence>,
+        <https://w3id.org/newscred/resource/topic/technology> .
+
+<https://w3id.org/newscred/resource/article/a18> a nc:Article,
+        nc:FactCheckedArticle,
+        nc:TrustedSourceArticle ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/checkpoint> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/cybersecurity>,
+        <https://w3id.org/newscred/resource/topic/technology> .
+
+<https://w3id.org/newscred/resource/article/a20> a nc:Article,
+        nc:FactCheckedArticle,
+        nc:TrustedSourceArticle ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/climate>,
+        <https://w3id.org/newscred/resource/topic/science> .
+
+<https://w3id.org/newscred/resource/article/a21> a nc:Article,
+        nc:FactCheckedArticle,
+        nc:FlaggedArticle,
+        nc:LowTrustArticle ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/checkpoint> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/climate>,
+        <https://w3id.org/newscred/resource/topic/science> .
+
+<https://w3id.org/newscred/resource/article/a22> a nc:Article,
+        nc:FactCheckedArticle,
+        nc:TrustedSourceArticle ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/economy>,
+        <https://w3id.org/newscred/resource/topic/energy>,
+        <https://w3id.org/newscred/resource/topic/politics> .
+
+<https://w3id.org/newscred/resource/article/a23> a nc:Article,
+        nc:FactCheckedArticle,
+        nc:FlaggedArticle,
+        nc:LowTrustArticle ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/vericheck> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/health>,
+        <https://w3id.org/newscred/resource/topic/nutrition> .
+
+<https://w3id.org/newscred/resource/article/a24> a nc:Article,
+        nc:FactCheckedArticle,
+        nc:TrustedSourceArticle ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/artificial-intelligence>,
+        <https://w3id.org/newscred/resource/topic/technology> .
+
+<https://w3id.org/newscred/resource/location/egypt> a nc:Entity .
+
+<https://w3id.org/newscred/resource/topic/energy> nc:relatedTopic <https://w3id.org/newscred/resource/topic/climate> .
+
+<https://w3id.org/newscred/resource/article/a05> a nc:Article,
+        nc:FactCheckedArticle,
+        nc:FlaggedArticle,
+        nc:LowTrustArticle ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/factlens>,
+        <https://w3id.org/newscred/resource/factchecker/vericheck> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/health> .
+
+<https://w3id.org/newscred/resource/article/a06> a nc:Article,
+        nc:FactCheckedArticle,
+        nc:FlaggedArticle,
+        nc:LowTrustArticle ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/checkpoint>,
+        <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/health>,
+        <https://w3id.org/newscred/resource/topic/vaccines> .
+
+<https://w3id.org/newscred/resource/article/a11> a nc:Article,
+        nc:FactCheckedArticle,
+        nc:TrustedSourceArticle ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/economy>,
+        <https://w3id.org/newscred/resource/topic/energy> .
+
+<https://w3id.org/newscred/resource/article/a12> a nc:Article,
+        nc:FactCheckedArticle,
+        nc:FlaggedArticle,
+        nc:LowTrustArticle ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/checkpoint> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/elections>,
+        <https://w3id.org/newscred/resource/topic/politics> .
+
+<https://w3id.org/newscred/resource/article/a14> a nc:Article,
+        nc:FactCheckedArticle,
+        nc:TrustedSourceArticle ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/politics> .
+
+<https://w3id.org/newscred/resource/article/a19> a nc:Article,
+        nc:FactCheckedArticle,
+        nc:TrustedSourceArticle ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/cybersecurity>,
+        <https://w3id.org/newscred/resource/topic/politics>,
+        <https://w3id.org/newscred/resource/topic/technology> .
+
+<https://w3id.org/newscred/resource/location/europe> a nc:Entity .
+
+<https://w3id.org/newscred/resource/location/africa> a nc:Entity .
+

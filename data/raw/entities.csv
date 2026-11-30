@@ -1,0 +1,25 @@
+id,label,type,located_in,is_real_world
+egypt,Egypt,Location,africa,true
+cairo,Cairo,Location,egypt,true
+alexandria,Alexandria,Location,egypt,true
+giza,Giza,Location,egypt,true
+aswan,Aswan,Location,egypt,true
+africa,Africa,Location,,true
+ethiopia,Ethiopia,Location,africa,true
+addis-ababa,Addis Ababa,Location,ethiopia,true
+united-kingdom,United Kingdom,Location,europe,true
+london,London,Location,united-kingdom,true
+germany,Germany,Location,europe,true
+berlin,Berlin,Location,germany,true
+europe,Europe,Location,,true
+united-states,United States,Location,north-america,true
+new-york-city,New York City,Location,united-states,true
+north-america,North America,Location,,true
+who,World Health Organization,Organization,,true
+nasa,NASA,Organization,,true
+european-union,European Union,Organization,,true
+african-union,African Union,Organization,,true
+iea,International Energy Agency,Organization,,true
+central-bank-of-egypt,Central Bank of Egypt,Organization,,true
+laila-mansour,Dr. Laila Mansour,Person,,false
+karim-adel,Karim Adel,Person,,false

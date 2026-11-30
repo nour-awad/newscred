@@ -1,0 +1,53 @@
+{
+  "kind": "SELECT",
+  "variables": [
+    "sourceName",
+    "topicLabel",
+    "overallTrust",
+    "topicTrust",
+    "gap",
+    "claims"
+  ],
+  "rows": [
+    {
+      "sourceName": "Meridian Press Agency",
+      "topicLabel": "Politics",
+      "overallTrust": "0.75",
+      "topicTrust": "0.625",
+      "gap": "0.125",
+      "claims": "2"
+    },
+    {
+      "sourceName": "Global Brief Agency",
+      "topicLabel": "Economy",
+      "overallTrust": "0.583",
+      "topicTrust": "0.688",
+      "gap": "0.105",
+      "claims": "2"
+    },
+    {
+      "sourceName": "Nile Wire Agency",
+      "topicLabel": "Technology",
+      "overallTrust": "0.833",
+      "topicTrust": "0.75",
+      "gap": "0.083",
+      "claims": "2"
+    },
+    {
+      "sourceName": "Meridian Press Agency",
+      "topicLabel": "Economy",
+      "overallTrust": "0.75",
+      "topicTrust": "0.688",
+      "gap": "0.062",
+      "claims": "2"
+    },
+    {
+      "sourceName": "Meridian Press Agency",
+      "topicLabel": "Energy",
+      "overallTrust": "0.75",
+      "topicTrust": "0.688",
+      "gap": "0.062",
+      "claims": "2"
+    }
+  ]
+}

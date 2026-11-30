@@ -1,0 +1,25 @@
+{
+  "kind": "SELECT",
+  "variables": [
+    "topicLabel",
+    "articles",
+    "bestTrust"
+  ],
+  "rows": [
+    {
+      "topicLabel": "Elections",
+      "articles": "1",
+      "bestTrust": "0.167"
+    },
+    {
+      "topicLabel": "Nutrition",
+      "articles": "4",
+      "bestTrust": "0.583"
+    },
+    {
+      "topicLabel": "Space",
+      "articles": "1",
+      "bestTrust": "0.583"
+    }
+  ]
+}

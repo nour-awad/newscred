@@ -1,0 +1,15 @@
+# title: Claims with no fact-check report in the graph (CQ5)
+# type: SELECT
+# features: FILTER NOT EXISTS (closed-world query over an open-world ontology), OPTIONAL, ORDER BY
+# description: OWL cannot infer "has no fact-check" under the open-world assumption; SPARQL negation answers it for
+#              this graph only. The agent must present these as "no report found", never as false.
+SELECT ?claim ?claimText ?headline ?sourceName
+WHERE {
+  ?claim a nc:Claim ;
+         nc:claimText ?claimText .
+  ?article nc:makesClaim ?claim ;
+           nc:headline ?headline ;
+           nc:publishedBy/rdfs:label ?sourceName .
+  FILTER NOT EXISTS { ?claim nc:hasFactCheck ?anyReport }
+}
+ORDER BY ?sourceName

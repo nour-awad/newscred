@@ -1,0 +1,193 @@
+{
+  "kind": "CONSTRUCT",
+  "variables": [
+    "subject",
+    "predicate",
+    "object"
+  ],
+  "rows": [
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f11",
+      "predicate": "https://w3id.org/newscred/ontology#reviewURL",
+      "object": "https://vericheck.example.org/reviews/f11"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f11",
+      "predicate": "https://w3id.org/newscred/ontology#hasNormalizedVerdict",
+      "object": "https://w3id.org/newscred/ontology#Verdict_False"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factchecker/vericheck",
+      "predicate": "http://www.w3.org/2000/01/rdf-schema#label",
+      "object": "VeriCheck Desk"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--nutrition",
+      "predicate": "https://w3id.org/newscred/ontology#topicTrustScore",
+      "object": "0.333"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c10",
+      "predicate": "https://w3id.org/newscred/ontology#hasFactCheck",
+      "object": "https://w3id.org/newscred/resource/factcheck/f11"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/topic/nutrition",
+      "predicate": "http://www.w3.org/2000/01/rdf-schema#label",
+      "object": "Nutrition"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--nutrition",
+      "predicate": "https://w3id.org/newscred/ontology#assessesSource",
+      "object": "https://w3id.org/newscred/resource/source/global-brief"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/assessment/global-brief--nutrition",
+      "predicate": "https://w3id.org/newscred/ontology#assessesTopic",
+      "object": "https://w3id.org/newscred/resource/topic/nutrition"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a09",
+      "predicate": "https://w3id.org/newscred/ontology#makesClaim",
+      "object": "https://w3id.org/newscred/resource/claim/c10"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f11",
+      "predicate": "https://w3id.org/newscred/ontology#issuedBy",
+      "object": "https://w3id.org/newscred/resource/factchecker/vericheck"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a09",
+      "predicate": "https://w3id.org/newscred/ontology#reportsOn",
+      "object": "https://w3id.org/newscred/resource/topic/nutrition"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/global-brief",
+      "predicate": "http://www.w3.org/2000/01/rdf-schema#label",
+      "object": "Global Brief Agency"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/factcheck/f11",
+      "predicate": "https://w3id.org/newscred/ontology#reportedVerdict",
+      "object": "False"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a09",
+      "predicate": "https://w3id.org/newscred/ontology#publishedBy",
+      "object": "https://w3id.org/newscred/resource/source/global-brief"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a09",
+      "predicate": "https://w3id.org/newscred/ontology#headline",
+      "object": "Study says coffee prevents all cancers"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/global-brief",
+      "predicate": "https://w3id.org/newscred/ontology#hasBiasRating",
+      "object": "https://w3id.org/newscred/ontology#Bias_LeanRight"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/global-brief",
+      "predicate": "https://w3id.org/newscred/ontology#trustScore",
+      "object": "0.583"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/claim/c10",
+      "predicate": "https://w3id.org/newscred/ontology#claimText",
+      "object": "Drinking coffee prevents all types of cancer."
+    }
+  ],
+  "turtle": "@prefix nc: <https://w3id.org/newscred/ontology#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n<https://w3id.org/newscred/resource/article/a09> nc:headline \"Study says coffee prevents all cancers\" ;\n    nc:makesClaim <https://w3id.org/newscred/resource/claim/c10> ;\n    nc:publishedBy <https://w3id.org/newscred/resource/source/global-brief> ;\n    nc:reportsOn <https://w3id.org/newscred/resource/topic/nutrition> .\n\n<https://w3id.org/newscred/resource/assessment/global-brief--nutrition> nc:assessesSource <https://w3id.org/newscred/resource/source/global-brief> ;\n    nc:assessesTopic <https://w3id.org/newscred/resource/topic/nutrition> ;\n    nc:topicTrustScore \"0.333\"^^xsd:float .\n\n<https://w3id.org/newscred/resource/claim/c10> nc:claimText \"Drinking coffee prevents all types of cancer.\" ;\n    nc:hasFactCheck <https://w3id.org/newscred/resource/factcheck/f11> .\n\n<https://w3id.org/newscred/resource/factcheck/f11> nc:hasNormalizedVerdict nc:Verdict_False ;\n    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/vericheck> ;\n    nc:reportedVerdict \"False\" ;\n    nc:reviewURL \"https://vericheck.example.org/reviews/f11\"^^xsd:anyURI .\n\n<https://w3id.org/newscred/resource/factchecker/vericheck> rdfs:label \"VeriCheck Desk\"@en .\n\n<https://w3id.org/newscred/resource/source/global-brief> rdfs:label \"Global Brief Agency\"@en ;\n    nc:hasBiasRating nc:Bias_LeanRight ;\n    nc:trustScore \"0.583\"^^xsd:float .\n\n<https://w3id.org/newscred/resource/topic/nutrition> rdfs:label \"Nutrition\"@en .\n\n",
+  "triples": [
+    [
+      "https://w3id.org/newscred/resource/factcheck/f11",
+      "https://w3id.org/newscred/ontology#reviewURL",
+      "https://vericheck.example.org/reviews/f11"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f11",
+      "https://w3id.org/newscred/ontology#hasNormalizedVerdict",
+      "https://w3id.org/newscred/ontology#Verdict_False"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factchecker/vericheck",
+      "http://www.w3.org/2000/01/rdf-schema#label",
+      "VeriCheck Desk"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--nutrition",
+      "https://w3id.org/newscred/ontology#topicTrustScore",
+      "0.333"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c10",
+      "https://w3id.org/newscred/ontology#hasFactCheck",
+      "https://w3id.org/newscred/resource/factcheck/f11"
+    ],
+    [
+      "https://w3id.org/newscred/resource/topic/nutrition",
+      "http://www.w3.org/2000/01/rdf-schema#label",
+      "Nutrition"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--nutrition",
+      "https://w3id.org/newscred/ontology#assessesSource",
+      "https://w3id.org/newscred/resource/source/global-brief"
+    ],
+    [
+      "https://w3id.org/newscred/resource/assessment/global-brief--nutrition",
+      "https://w3id.org/newscred/ontology#assessesTopic",
+      "https://w3id.org/newscred/resource/topic/nutrition"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a09",
+      "https://w3id.org/newscred/ontology#makesClaim",
+      "https://w3id.org/newscred/resource/claim/c10"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f11",
+      "https://w3id.org/newscred/ontology#issuedBy",
+      "https://w3id.org/newscred/resource/factchecker/vericheck"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a09",
+      "https://w3id.org/newscred/ontology#reportsOn",
+      "https://w3id.org/newscred/resource/topic/nutrition"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/global-brief",
+      "http://www.w3.org/2000/01/rdf-schema#label",
+      "Global Brief Agency"
+    ],
+    [
+      "https://w3id.org/newscred/resource/factcheck/f11",
+      "https://w3id.org/newscred/ontology#reportedVerdict",
+      "False"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a09",
+      "https://w3id.org/newscred/ontology#publishedBy",
+      "https://w3id.org/newscred/resource/source/global-brief"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a09",
+      "https://w3id.org/newscred/ontology#headline",
+      "Study says coffee prevents all cancers"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/global-brief",
+      "https://w3id.org/newscred/ontology#hasBiasRating",
+      "https://w3id.org/newscred/ontology#Bias_LeanRight"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/global-brief",
+      "https://w3id.org/newscred/ontology#trustScore",
+      "0.583"
+    ],
+    [
+      "https://w3id.org/newscred/resource/claim/c10",
+      "https://w3id.org/newscred/ontology#claimText",
+      "Drinking coffee prevents all types of cancer."
+    ]
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "kind": "SELECT",
+  "variables": [
+    "headline",
+    "sourceName",
+    "published",
+    "connectedThrough",
+    "warning"
+  ],
+  "rows": [
+    {
+      "headline": "Egypt launches national AI skills programme",
+      "sourceName": "Nile Wire Agency",
+      "published": "2026-09-28T10:30:00+00:00",
+      "connectedThrough": "Egypt",
+      "warning": ""
+    },
+    {
+      "headline": "Parliament debates data protection amendment",
+      "sourceName": "Nile Wire Agency",
+      "published": "2026-09-23T11:20:00+00:00",
+      "connectedThrough": "Egypt",
+      "warning": ""
+    },
+    {
+      "headline": "City council approves new bike lanes in Alexandria",
+      "sourceName": "Truthline Social",
+      "published": "2026-09-18T10:05:00+00:00",
+      "connectedThrough": "Alexandria",
+      "warning": ""
+    },
+    {
+      "headline": "Central bank holds key interest rates steady",
+      "sourceName": "Global Brief Agency",
+      "published": "2026-09-14T16:10:00+00:00",
+      "connectedThrough": "Egypt",
+      "warning": ""
+    },
+    {
+      "headline": "Solar capacity in Aswan grows as new plants connect to the grid",
+      "sourceName": "Meridian Press Agency",
+      "published": "2026-09-07T07:15:00+00:00",
+      "connectedThrough": "Egypt, Aswan",
+      "warning": ""
+    },
+    {
+      "headline": "Seasonal influenza vaccine uptake rises in Egypt",
+      "sourceName": "Nile Wire Agency",
+      "published": "2026-09-05T10:00:00+00:00",
+      "connectedThrough": "Egypt",
+      "warning": ""
+    },
+    {
+      "headline": "Cairo metro expansion opens three new stations",
+      "sourceName": "Nile Wire Agency",
+      "published": "2026-09-02T08:30:00+00:00",
+      "connectedThrough": "Egypt, Cairo",
+      "warning": ""
+    }
+  ]
+}

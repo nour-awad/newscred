@@ -1,0 +1,56 @@
+{
+  "_comment": "Synthetic fact-check feed in schema.org ClaimReview JSON-LD shape, used to demonstrate conversion and cleaning of a second structured format. All URLs are example.org test URLs.",
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ClaimReview",
+      "identifier": "f26",
+      "url": "https://claimwatch.example.org/reviews/f26",
+      "datePublished": "2026-09-29",
+      "claimReviewed": "  Egypt launched a national programme to train people in AI skills. ",
+      "author": {"@type": "Organization", "name": "ClaimWatch Initiative"},
+      "reviewRating": {"@type": "Rating", "alternateName": "Accurate"},
+      "itemReviewed": {"@type": "Claim", "identifier": "c25"}
+    },
+    {
+      "@type": "ClaimReview",
+      "identifier": "f27",
+      "url": "https://factlens.example.org/reviews/f27",
+      "datePublished": "2026-09-24T09:00:00Z",
+      "claimReviewed": "Parliament debated an amendment to the data protection law.",
+      "author": {"@type": "Organization", "name": "FactLens Lab"},
+      "reviewRating": {"@type": "Rating", "alternateName": "correct"},
+      "itemReviewed": {"@type": "Claim", "identifier": "c20"}
+    },
+    {
+      "@type": "ClaimReview",
+      "identifier": "f27",
+      "url": "https://factlens.example.org/reviews/f27",
+      "datePublished": "2026-09-24T09:00:00Z",
+      "claimReviewed": "Parliament debated an amendment to the data protection law.",
+      "author": {"@type": "Organization", "name": "FactLens Lab"},
+      "reviewRating": {"@type": "Rating", "alternateName": "correct"},
+      "itemReviewed": {"@type": "Claim", "identifier": "c20"}
+    },
+    {
+      "@type": "ClaimReview",
+      "identifier": "f28",
+      "url": "not-a-url",
+      "datePublished": "31/02/2026",
+      "claimReviewed": "An open-source AI model achieved the top score on a reasoning benchmark.",
+      "author": {"@type": "Organization", "name": "Unknown Checker"},
+      "reviewRating": {"@type": "Rating", "alternateName": "True"},
+      "itemReviewed": {"@type": "Claim", "identifier": "c18"}
+    },
+    {
+      "@type": "ClaimReview",
+      "identifier": "f29",
+      "url": "https://vericheck.example.org/reviews/f29",
+      "datePublished": "2026-09-30T10:00:00Z",
+      "claimReviewed": "A claim that is not in our graph.",
+      "author": {"@type": "Organization", "name": "VeriCheck Desk"},
+      "reviewRating": {"@type": "Rating", "alternateName": "False"},
+      "itemReviewed": {"@type": "Claim", "identifier": "c99"}
+    }
+  ]
+}

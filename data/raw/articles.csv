@@ -1,0 +1,25 @@
+id,headline,type,source,author,published,topics,mentions,language
+a01,Cairo metro expansion opens three new stations,NewsReport,nile-wire,hana-farouk,2026-09-02T08:30:00Z,economy,cairo;egypt,en
+a02,Seasonal influenza vaccine uptake rises in Egypt,NewsReport,nile-wire,tarek-samir,2026-09-05T10:00:00Z,vaccines,egypt;who,en
+a03,Solar capacity in Aswan grows as new plants connect to the grid,NewsReport,meridian-press,eleanor-hughes,2026-09-07T07:15:00Z,energy;climate,aswan;egypt;iea,en
+a04,Opinion: AI regulation needs real public oversight,OpinionArticle,meridian-press,amara-okafor,2026-09-08T12:00:00Z,artificial-intelligence;politics,european-union,en
+a05,Hot water cure for influenza goes viral,NewsReport,daily-spark,rami-nabil,2026-09-09T18:20:00Z,health,who,en
+a06,Post claims new vaccine makes people magnetic,NewsReport,viral-feed,viralfeed-newsdrop,2026-09-10T21:05:00Z,vaccines,,en
+a07,Ransomware attack disrupts regional hospital systems,NewsReport,techpulse,lukas-weber,2026-09-11T09:40:00Z,cybersecurity;health,germany,en
+a08,Lunar south pole ice deposits mapped in new survey,NewsReport,global-brief,daniel-ruiz,2026-09-12T14:00:00Z,space,nasa,en
+a09,Study says coffee prevents all cancers,NewsReport,global-brief,grace-lin,2026-09-13T11:30:00Z,nutrition,,en
+a10,Central bank holds key interest rates steady,NewsReport,global-brief,daniel-ruiz,2026-09-14T16:10:00Z,economy,central-bank-of-egypt;egypt,en
+a11,Oil prices and the energy transition outlook,NewsReport,global-brief,grace-lin,2026-09-15T08:00:00Z,energy;economy,iea,en
+a12,Blog alleges election result was fixed before voting,OpinionArticle,daily-spark,rami-nabil,2026-09-16T19:45:00Z,elections,karim-adel,en
+a13,Post links 5G masts to headaches,NewsReport,truthline,truthline-healthwatch,2026-09-17T13:25:00Z,technology;health,,en
+a14,City council approves new bike lanes in Alexandria,NewsReport,truthline,truthline-healthwatch,2026-09-18T10:05:00Z,politics,alexandria;karim-adel,en
+a15,Mediterranean diet linked to lower heart risk,NewsReport,pharos-health,mona-adel,2026-09-19T09:00:00Z,nutrition,laila-mansour,en
+a16,Vitamin C megadoses said to cure the common cold,OpinionArticle,pharos-health,mona-adel,2026-09-20T15:30:00Z,nutrition,laila-mansour,en
+a17,Open-source AI model tops reasoning benchmark,NewsReport,techpulse,sophie-brandt,2026-09-21T12:45:00Z,artificial-intelligence,,en
+a18,Password managers and phishing: what the risks really are,NewsReport,techpulse,sophie-brandt,2026-09-22T08:50:00Z,cybersecurity,,en
+a19,Parliament debates data protection amendment,NewsReport,nile-wire,hana-farouk,2026-09-23T11:20:00Z,politics;cybersecurity,egypt,en
+a20,Heat records broken across southern Europe,NewsReport,meridian-press,eleanor-hughes,2026-09-24T06:30:00Z,climate,europe,en
+a21,Post calls climate change a hoax invented by scientists,OpinionArticle,viral-feed,viralfeed-newsdrop,2026-09-25T22:10:00Z,climate,,en
+a22,African Union summit puts energy access on the agenda,NewsReport,meridian-press,amara-okafor,2026-09-26T09:15:00Z,energy;politics,african-union;addis-ababa,en
+a23,Chocolate-only diet said to melt belly fat,NewsReport,daily-spark,rami-nabil,2026-09-27T17:00:00Z,nutrition,,en
+a24,Egypt launches national AI skills programme,NewsReport,nile-wire,tarek-samir,2026-09-28T10:30:00Z,artificial-intelligence,egypt,en

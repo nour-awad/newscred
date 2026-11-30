@@ -1,0 +1,86 @@
+{
+  "kind": "SELECT",
+  "variables": [
+    "article",
+    "headline",
+    "sourceName",
+    "biasLabel",
+    "published",
+    "matchedInterests",
+    "trustForTopic"
+  ],
+  "rows": [
+    {
+      "article": "https://w3id.org/newscred/resource/article/a24",
+      "headline": "Egypt launches national AI skills programme",
+      "sourceName": "Nile Wire Agency",
+      "biasLabel": "Center",
+      "published": "2026-09-28T10:30:00+00:00",
+      "matchedInterests": "Technology",
+      "trustForTopic": "0.75"
+    },
+    {
+      "article": "https://w3id.org/newscred/resource/article/a19",
+      "headline": "Parliament debates data protection amendment",
+      "sourceName": "Nile Wire Agency",
+      "biasLabel": "Center",
+      "published": "2026-09-23T11:20:00+00:00",
+      "matchedInterests": "Technology",
+      "trustForTopic": "0.75"
+    },
+    {
+      "article": "https://w3id.org/newscred/resource/article/a04",
+      "headline": "Opinion: AI regulation needs real public oversight",
+      "sourceName": "Meridian Press Agency",
+      "biasLabel": "Lean left",
+      "published": "2026-09-08T12:00:00+00:00",
+      "matchedInterests": "Technology",
+      "trustForTopic": "0.583"
+    },
+    {
+      "article": "https://w3id.org/newscred/resource/article/a18",
+      "headline": "Password managers and phishing: what the risks really are",
+      "sourceName": "TechPulse Blog",
+      "biasLabel": "Center",
+      "published": "2026-09-22T08:50:00+00:00",
+      "matchedInterests": "Technology",
+      "trustForTopic": "0.5"
+    },
+    {
+      "article": "https://w3id.org/newscred/resource/article/a17",
+      "headline": "Open-source AI model tops reasoning benchmark",
+      "sourceName": "TechPulse Blog",
+      "biasLabel": "Center",
+      "published": "2026-09-21T12:45:00+00:00",
+      "matchedInterests": "Technology",
+      "trustForTopic": "0.5"
+    },
+    {
+      "article": "https://w3id.org/newscred/resource/article/a07",
+      "headline": "Ransomware attack disrupts regional hospital systems",
+      "sourceName": "TechPulse Blog",
+      "biasLabel": "Center",
+      "published": "2026-09-11T09:40:00+00:00",
+      "matchedInterests": "Health, Technology",
+      "trustForTopic": "0.5"
+    },
+    {
+      "article": "https://w3id.org/newscred/resource/article/a16",
+      "headline": "Vitamin C megadoses said to cure the common cold",
+      "sourceName": "Pharos Health Blog",
+      "biasLabel": "unrated",
+      "published": "2026-09-20T15:30:00+00:00",
+      "matchedInterests": "Health",
+      "trustForTopic": "0.438"
+    },
+    {
+      "article": "https://w3id.org/newscred/resource/article/a15",
+      "headline": "Mediterranean diet linked to lower heart risk",
+      "sourceName": "Pharos Health Blog",
+      "biasLabel": "unrated",
+      "published": "2026-09-19T09:00:00+00:00",
+      "matchedInterests": "Health",
+      "trustForTopic": "0.438"
+    }
+  ]
+}

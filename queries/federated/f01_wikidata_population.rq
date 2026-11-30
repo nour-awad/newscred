@@ -1,0 +1,19 @@
+# title: Federated query: population of the places NewsCred mentions, fetched live from Wikidata
+# type: SELECT
+# features: SERVICE (federated SPARQL), VALUES-free join on a shared variable (?wd), OPTIONAL, ORDER BY
+# description: Joins the local graph (nc:wikidataMatch links written by `python -m newscred enrich`) with the public
+#              Wikidata endpoint. Kept out of the web UI and the main collection on purpose: the app's endpoint rejects
+#              SERVICE so a visitor cannot make the server call arbitrary URLs, and the demo must work offline.
+#              Run it from the command line:  python -m newscred federated
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+SELECT ?placeLabel ?wd ?population
+WHERE {
+  ?place a nc:Location ;
+         rdfs:label ?placeLabel ;
+         nc:wikidataMatch ?wd .
+  FILTER (lang(?placeLabel) = "en")
+  SERVICE <https://query.wikidata.org/sparql> {
+    OPTIONAL { ?wd wdt:P1082 ?population . }
+  }
+}
+ORDER BY DESC(?population)

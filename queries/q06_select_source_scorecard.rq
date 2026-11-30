@@ -1,0 +1,23 @@
+# title: Source credibility scorecard
+# type: SELECT
+# features: COUNT(DISTINCT), SUM(IF(BOUND(...))), nested OPTIONAL, HAVING, ORDER BY
+# description: Per source: articles, checked claims, disputed claims and the governed trustScore. HAVING keeps only
+#              sources with at least one published article.
+SELECT ?source ?sourceName ?trustScore
+       (COUNT(DISTINCT ?article) AS ?articles)
+       (COUNT(DISTINCT ?checkedClaim) AS ?checkedClaims)
+       (SUM(IF(BOUND(?negativeReport), 1, 0)) AS ?negativeReports)
+WHERE {
+  ?source a nc:Source ;
+          rdfs:label ?sourceName ;
+          nc:trustScore ?trustScore .
+  ?article nc:publishedBy ?source .
+  OPTIONAL {
+    ?article nc:makesClaim ?checkedClaim .
+    ?checkedClaim nc:hasFactCheck ?report .
+    OPTIONAL { ?report nc:hasNormalizedVerdict/a nc:NegativeVerdict . BIND (?report AS ?negativeReport) }
+  }
+}
+GROUP BY ?source ?sourceName ?trustScore
+HAVING (COUNT(DISTINCT ?article) > 0)
+ORDER BY ?trustScore

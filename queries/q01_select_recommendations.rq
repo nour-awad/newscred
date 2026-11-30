@@ -1,0 +1,33 @@
+# title: Personalised recommendations with credibility signals (CQ1)
+# type: SELECT
+# features: property path (reportsOn/subTopicOf*), OPTIONAL, FILTER NOT EXISTS, COALESCE, BIND, GROUP BY, MIN, GROUP_CONCAT, HAVING, ORDER BY
+# param: user | UserProfile | res:user/amira
+# description: Articles that cover a user's interests (including sub-topics) and are not yet read. For each matched
+#              interest the topic-specific trust of the source is used when it exists, otherwise its overall trust.
+#              HAVING drops an article if its source is low-trust (< 0.4) for ANY matched interest.
+SELECT ?article ?headline ?sourceName ?biasLabel ?published
+       (GROUP_CONCAT(DISTINCT ?interestLabel; separator=", ") AS ?matchedInterests)
+       (MIN(?effectiveTrust) AS ?trustForTopic)
+WHERE {
+  #PARAMS
+  ?user nc:userInterest ?interest .
+  ?interest rdfs:label ?interestLabel . FILTER (lang(?interestLabel) = "en")
+  ?article nc:reportsOn/nc:subTopicOf* ?interest ;
+           nc:headline ?headline ;
+           nc:publishedBy ?source ;
+           nc:publicationDate ?published .
+  ?source rdfs:label ?sourceName ;
+          nc:trustScore ?overallTrust .
+  FILTER NOT EXISTS { ?user nc:hasRead ?article }
+  OPTIONAL {
+    ?assessment nc:assessesSource ?source ;
+                nc:assessesTopic ?interest ;
+                nc:topicTrustScore ?topicTrust .
+  }
+  OPTIONAL { ?source nc:hasBiasRating/rdfs:label ?bias . FILTER (lang(?bias) = "en") }
+  BIND (COALESCE(?topicTrust, ?overallTrust) AS ?effectiveTrust)
+  BIND (COALESCE(?bias, "unrated") AS ?biasLabel)
+}
+GROUP BY ?article ?headline ?sourceName ?biasLabel ?published
+HAVING (MIN(?effectiveTrust) >= 0.4)
+ORDER BY DESC(?trustForTopic) DESC(?published)

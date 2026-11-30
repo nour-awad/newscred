@@ -1,0 +1,53 @@
+{
+  "kind": "SELECT",
+  "variables": [
+    "claimText",
+    "headline",
+    "topicsWithAncestors",
+    "verdict"
+  ],
+  "rows": [
+    {
+      "claimText": "A Mediterranean diet is associated with lower risk of heart disease.",
+      "headline": "Mediterranean diet linked to lower heart risk",
+      "topicsWithAncestors": "Nutrition, Health",
+      "verdict": "Mostly true"
+    },
+    {
+      "claimText": "Influenza vaccine uptake in Egypt rose compared with the previous season.",
+      "headline": "Seasonal influenza vaccine uptake rises in Egypt",
+      "topicsWithAncestors": "Vaccines, Health",
+      "verdict": "True"
+    },
+    {
+      "claimText": "Living near 5G masts causes chronic headaches.",
+      "headline": "Post links 5G masts to headaches",
+      "topicsWithAncestors": "Health, Technology",
+      "verdict": "False"
+    },
+    {
+      "claimText": "Taking megadoses of vitamin C cures the common cold.",
+      "headline": "Vitamin C megadoses said to cure the common cold",
+      "topicsWithAncestors": "Nutrition, Health",
+      "verdict": "False"
+    },
+    {
+      "claimText": "The World Health Organization recommends hot water as an influenza cure.",
+      "headline": "Hot water cure for influenza goes viral",
+      "topicsWithAncestors": "Health",
+      "verdict": "False"
+    },
+    {
+      "claimText": "The new vaccine makes people's skin magnetic.",
+      "headline": "Post claims new vaccine makes people magnetic",
+      "topicsWithAncestors": "Vaccines, Health",
+      "verdict": "False"
+    },
+    {
+      "claimText": "Vaccine ingredients include tracking microchips.",
+      "headline": "Post claims new vaccine makes people magnetic",
+      "topicsWithAncestors": "Vaccines, Health",
+      "verdict": "False"
+    }
+  ]
+}

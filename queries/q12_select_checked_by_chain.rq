@@ -1,0 +1,17 @@
+# title: Which fact-checkers checked which articles (three-step property chain checkedBy)
+# type: SELECT
+# features: inferred property, property path, COUNT DISTINCT, GROUP BY, ORDER BY, LIMIT
+# description: nc:checkedBy is never asserted. It is inferred from makesClaim, hasFactCheck and issuedBy. The path in the
+#              second pattern recomputes the same link by hand and counts the claims behind it, so the inferred link
+#              can be audited against the asserted data.
+SELECT ?headline ?checkerName (COUNT(DISTINCT ?claim) AS ?checkedClaims)
+WHERE {
+  ?article nc:checkedBy ?checker ;
+           nc:headline ?headline ;
+           nc:makesClaim ?claim .
+  ?claim nc:hasFactCheck/nc:issuedBy ?checker .
+  ?checker rdfs:label ?checkerName .
+}
+GROUP BY ?headline ?checkerName
+ORDER BY DESC(?checkedClaims) ?headline ?checkerName
+LIMIT 25

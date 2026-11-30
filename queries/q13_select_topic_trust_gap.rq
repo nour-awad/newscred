@@ -1,0 +1,21 @@
+# title: Sources whose topic-specific trust differs most from their overall trust (CQ2)
+# type: SELECT
+# features: n-ary TrustAssessment pattern, BIND with ABS, numeric FILTER, ORDER BY, LIMIT
+# description: Shows why a topic-specific score matters. A source can be reliable overall and weak on one topic, or the
+#              reverse. Only assessments backed by at least two fact-checked claims are listed, and the number of
+#              claims is shown so the reader can judge how much evidence stands behind each gap.
+SELECT ?sourceName ?topicLabel ?overallTrust ?topicTrust ?gap ?claims
+WHERE {
+  ?assessment a nc:TrustAssessment ;
+              nc:assessesSource ?source ;
+              nc:assessesTopic ?topic ;
+              nc:topicTrustScore ?topicTrust ;
+              nc:assessmentBasis ?claims .
+  ?source rdfs:label ?sourceName ;
+          nc:trustScore ?overallTrust .
+  ?topic rdfs:label ?topicLabel . FILTER (lang(?topicLabel) = "en")
+  BIND (ROUND(ABS(?topicTrust - ?overallTrust) * 1000) / 1000 AS ?gap)
+  FILTER (?claims >= 2 && ?gap > 0.05)
+}
+ORDER BY DESC(?gap) ?sourceName ?topicLabel
+LIMIT 20

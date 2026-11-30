@@ -1,0 +1,23 @@
+# title: Keyword search over claims, with the verdict and every broader topic (CQ3, CQ4)
+# type: SELECT
+# features: REGEX (case-insensitive), one-or-more path (+), zero-or-one path (?), OPTIONAL, COALESCE, GROUP_CONCAT, GROUP BY, ORDER BY, LIMIT/OFFSET
+# description: Finds claims whose text matches a health-scare vocabulary (cure, vaccine, 5G, magnet, diet) with a
+#              case-insensitive regular expression. For each claim it lists the article's own topic plus all broader
+#              topics, walked with subTopicOf? (the topic itself or its parent) and subTopicOf+ (every ancestor), and
+#              the normalised verdict if a fact-check exists. LIMIT and OFFSET page through the matches.
+SELECT ?claimText ?headline
+       (GROUP_CONCAT(DISTINCT ?topicLabel; separator=", ") AS ?topicsWithAncestors)
+       (COALESCE(SAMPLE(?verdictLabel), "no fact-check in graph") AS ?verdict)
+WHERE {
+  ?claim nc:claimText ?claimText ;
+         nc:claimMadeIn ?article .
+  FILTER REGEX(?claimText, "cure|vaccin|5G|magnet|diet", "i")
+  ?article nc:headline ?headline ;
+           nc:reportsOn ?ownTopic .
+  { ?ownTopic nc:subTopicOf? ?topic } UNION { ?ownTopic nc:subTopicOf+ ?topic }
+  ?topic rdfs:label ?topicLabel . FILTER (lang(?topicLabel) = "en")
+  OPTIONAL { ?claim nc:hasFactCheck/nc:hasNormalizedVerdict/rdfs:label ?verdictLabel . FILTER (lang(?verdictLabel) = "en") }
+}
+GROUP BY ?claimText ?headline
+ORDER BY ?claimText
+LIMIT 10 OFFSET 0

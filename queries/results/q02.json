@@ -1,0 +1,21 @@
+{
+  "kind": "SELECT",
+  "variables": [
+    "article",
+    "headline",
+    "sourceName",
+    "authorName",
+    "topics",
+    "entities"
+  ],
+  "rows": [
+    {
+      "article": "https://w3id.org/newscred/resource/article/a05",
+      "headline": "Hot water cure for influenza goes viral",
+      "sourceName": "Daily Spark Blog",
+      "authorName": "Rami Nabil",
+      "topics": "Health",
+      "entities": "World Health Organization, منظمة الصحة العالمية"
+    }
+  ]
+}

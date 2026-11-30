@@ -1,0 +1,29 @@
+# title: Fact-check evidence for claims, with supporting and disputing reports (CQ3, CQ6)
+# type: SELECT
+# features: UNION, nested property paths, FILTER on IRIs, OPTIONAL, ORDER BY
+# param: source | Source | res:source/global-brief
+# description: For every claim made by a source's articles, list each fact-check report, its normalised verdict
+#              direction (supports / disputes / inconclusive), the fact-checker and the review URL, so a warning can be
+#              traced to a report, a publisher and a URL.
+SELECT ?claimText ?direction ?reportedVerdict ?checkerName ?reviewURL ?reviewDate ?headline
+WHERE {
+  #PARAMS
+  ?article nc:publishedBy ?source ;
+           nc:headline ?headline ;
+           nc:makesClaim ?claim .
+  ?claim nc:claimText ?claimText ;
+         nc:hasFactCheck ?report .
+  ?report nc:reportedVerdict ?reportedVerdict ;
+          nc:reviewURL ?reviewURL ;
+          nc:reviewDate ?reviewDate ;
+          nc:issuedBy/rdfs:label ?checkerName ;
+          nc:hasNormalizedVerdict ?verdict .
+  {
+    ?verdict a nc:PositiveVerdict . BIND ("supports" AS ?direction)
+  } UNION {
+    ?verdict a nc:NegativeVerdict . BIND ("disputes" AS ?direction)
+  } UNION {
+    ?verdict a nc:NeutralVerdict . BIND ("inconclusive" AS ?direction)
+  }
+}
+ORDER BY ?claimText ?reviewDate
