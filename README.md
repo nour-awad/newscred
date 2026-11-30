@@ -27,6 +27,7 @@ use evidence retrieved from the OWL/RDF knowledge graph. Every answer cites the 
 | `eval/questions.json` | 20 evaluation questions with gold answers re-checked against the graph |
 | `tests/` | pytest tests for the coursework minimums, query behaviour and inference |
 | `docs/LECTURE_ALIGNMENT.md` | Every OWL construct and SPARQL feature mapped to the ISM 601 lecture that taught it (ORM → OWL, DL notation, open vs closed world) |
+| `docs/PRESENTATION_SCRIPT.md` | Speaker script for all 16 slides plus answers on linking ontologies, DBpedia, exploring RDFS and inference |
 | `docs/VIVA_GUIDE.md` | Viva preparation: every design choice, the alternatives rejected, likely questions |
 | `docs/deliverables/` | Technical report (.docx, course template) and final presentation (.pptx with the embedded demo video) |
 | `docs/demo/newscred-demo.mp4` | 1:47 screen recording of the running web app (`docs/demo/record_demo.py` re-records it) |
