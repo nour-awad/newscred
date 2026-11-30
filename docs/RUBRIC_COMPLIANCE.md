@@ -19,7 +19,7 @@ not a prediction of the mark.
 | 10 | SPARQL design and execution | complex, efficient, functions/filters/joins | q01 (path + NOT EXISTS + COALESCE + HAVING MIN), q15 (subquery), q16 (`\|`, `^`, `*`, MINUS), q17 (REGEX, `+`, `?`), f01 (SERVICE). | A | — |
 | 11 | Use of reasoning | class inference, property chains to enrich knowledge | 410 inferred triples (238 property assertions over 10 properties); 12 defined classes populated by the reasoner (q11); three property chains; owlrl + HermiT compared; TrustedSourceArticle shows closure by functional properties. | A | — |
 | 12 | Integration and application (ontology browsing) | web-based ontology browser | Ontology tab: class tree, defined-class badges, individuals, asserted vs inferred statements, neighbourhood graph. | A | — |
-| 13 | Application (integration) | ontology + SPARQL solve a real problem | Recommend tab runs q01 + agent: credibility score, bias indicator, warnings and an evidence path per article; low-trust-for-topic sources held back. Ask tab grounds an LLM in the graph with checked citations. | A | Real LLM numbers still to be produced (see 15). |
+| 13 | Application (integration) | ontology + SPARQL solve a real problem | Recommend tab runs q01 + agent: credibility score, bias indicator, warnings and an evidence path per article; low-trust-for-topic sources held back. Ask tab grounds an LLM in the graph with checked citations. | A | Grounded vs baseline run done (llama3.2:3b): accuracy 78.3% vs 15.0%, hallucination 11.7% vs 40.0%, traceability 100%; manual review of the sheet still to do. |
 | 14 | Application (demonstration) | clear demonstration of applicability and innovation | `docs/demo/newscred-demo.mp4` (1:47, recorded from the running app), embedded in the final deck; four usage scenarios in the Guide tab. | A | Live demo in the viva: rehearse the 5-minute path in the viva guide. |
 | 15 | Application (visualisation) | visualisation of query results | Bar chart for numeric results (q06), graph view for CONSTRUCT (q08), credibility rings, evidence-path steps. | A | — |
 | 16 | Clarity of documentation | comprehensive, structured, with examples | README (install, every command with expected output, Windows and macOS), this file, `docs/LECTURE_ALIGNMENT.md`, query headers (title, features, description), docstrings, technical report. | A | — |
@@ -27,8 +27,8 @@ not a prediction of the mark.
 
 ## Open items that only the team can close
 
-1. **LLM evaluation numbers.** `python -m newscred evaluate --runs 3` needs a model. Until it has run, slide 15 and the
-   report's evaluation table say "not yet run" rather than showing numbers. Never fill them in by hand.
+1. **LLM evaluation, manual check.** The run on 30 Nov 2026 (llama3.2:3b, `docs/evaluation/`) is scored automatically.
+   Go through `*_manual_review.csv`, fill `human_outcome`, and adjust the report only if a human judgement differs.
 2. **Protégé screenshot** with HermiT's inferred hierarchy, for the report's figures.
 3. **Names and IDs** on the report cover page.
 4. **AI-use statement.** Parts of the code and documents were drafted with an AI assistant. Follow the module's AI-use

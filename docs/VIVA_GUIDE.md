@@ -297,9 +297,14 @@ then abstain.
 - *Why not let the LLM build the knowledge graph?* (Bian, 2025 surveys LLM-based KG construction.) Extracted triples
   would need the same verification the system exists to provide.
 - *Limitation of the citation check?* It confirms that cited lines exist, not that they support the sentence.
-- *Where are the evaluation numbers?* Be honest: the harness exists (20 questions, 3 runs, accuracy, hallucination,
-  consistency, traceability, manual-review sheet), but the run needs a model. Do not quote numbers that were not
-  produced.
+- *Did grounding help?* Same model (llama3.2:3b via Ollama), 20 questions × 3 runs: accuracy 78.3% vs 15.0%,
+  hallucination 11.7% vs 40.0%, traceability 100% vs 0%. The baseline only got the unanswerable questions right (by
+  refusing) and invented answers for every reasoning question, because those facts exist only after inference.
+- *Why is the baseline more "consistent" (90% vs 55%)?* It refuses or invents the same way every time. On the answer
+  text the grounded system is more stable (Jaccard 0.52 vs 0.33).
+- *Grounded failures?* A 3B model sometimes cited a valid line but answered the wrong thing (Q04 quoted a review date),
+  got lost in a 90-line context (Q11), or confused excluded sources (Q08). This is the citation-check limit in practice.
+  Scores are automatic; the manual-review sheet is in docs/evaluation/.
 
 **Five-minute live demo path** (rehearse it; the recording `docs/demo/newscred-demo.mp4` is the fallback):
 1. `python -m newscred serve`, open http://127.0.0.1:8000.
@@ -331,7 +336,7 @@ pattern, solution modifiers, property paths, federated query.* The mapping is in
 
 Synthetic, small data; a simple smoothed trust score with little evidence per topic; uneven fact-check coverage; a
 simplified left/right bias scale from one synthetic panel; lexical concept linking; citation existence ≠ support; the
-LLM comparison not yet run.
+LLM comparison used one small local model with automatic scoring.
 
 ## 16. About AI assistance
 

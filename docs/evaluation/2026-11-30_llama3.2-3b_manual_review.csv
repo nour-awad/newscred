@@ -1,0 +1,416 @@
+﻿qid,system,run,question,answer,auto_outcome,citations,human_outcome,notes
+Q01,grounded,1,Who published the article 'Study says coffee prevents all cancers'?,"[E4] Study says coffee prevents all cancers (res:article/a09) | articleURL | https://global-brief.example.org/articles/a09
+[E4] Study says coffee prevents all cancers (res:article/a09) | publishedBy | Global Brief Agency (res:source/global-brief)",correct,E4 E4,,
+Q01,grounded,2,Who published the article 'Study says coffee prevents all cancers'?,"According to the evidence, the article 'Study says coffee prevents all cancers' was published by Global Brief Agency [E4][E19].",correct,E4 E19,,
+Q01,grounded,3,Who published the article 'Study says coffee prevents all cancers'?,"According to the evidence, the article 'Study says coffee prevents all cancers' was published by the Global Brief Agency. The evidence for this is:
+
+[E4] Study says coffee prevents all cancers (res:article/a09) | articleURL | https://global-brief.example.org/articles/a09
+[E16] Global Brief Agency (res:source/global-brief) | publishes | Study says coffee prevents all cancers (res:article/a09) [inferred]
+
+Note that the evidence does not explicitly state the agency's name, but it does mention ""Global Brief Agency"" in the context of publishing the article, which is inferred from the line [E16].",correct,E4 E16 E16,,
+Q01,baseline,1,Who published the article 'Study says coffee prevents all cancers'?,"I couldn't find any information about an article titled ""Study says coffee prevents all cancers"". It's possible that the article doesn't exist or is not a credible source. I recommend searching for the article on reputable news websites or academic journals to verify its authenticity.",abstained,,,
+Q01,baseline,2,Who published the article 'Study says coffee prevents all cancers'?,"I couldn't find any evidence of an article titled ""Study says coffee prevents all cancers"". The relationship between coffee consumption and cancer risk is complex and has been studied extensively, but most studies have found a potential link between moderate coffee consumption and a reduced risk of certain types of cancer, such as liver and colorectal cancer. However, I couldn't find a specific article with the title you mentioned.",abstained,,,
+Q01,baseline,3,Who published the article 'Study says coffee prevents all cancers'?,"I'm not aware of a specific article titled ""Study says coffee prevents all cancers"". However, there have been numerous studies suggesting that moderate coffee consumption may have health benefits, including a lower risk of certain cancers.",abstained,,,
+Q02,grounded,1,Who wrote the article 'Hot water cure for influenza goes viral'?,"According to the evidence, the author of the article 'Hot water cure for influenza goes viral' is Rami Nabil. This information is stated in evidence [E19] as ""Daily Spark Blog (res:source/daily-spark) | publishes | Hot water cure for influenza goes viral (res:article/a05) [inferred]"" and evidence [E18] as ""Rami Nabil (res:author/rami-nabil) | authorOf | Hot water cure for influenza goes viral (res:article/a05) [inferred]"".",correct,E19 E18,,
+Q02,grounded,2,Who wrote the article 'Hot water cure for influenza goes viral'?,"According to evidence [E14], the article ""Hot water cure for influenza goes viral"" was written by Rami Nabil.",correct,E14,,
+Q02,grounded,3,Who wrote the article 'Hot water cure for influenza goes viral'?,"According to the evidence, the article 'Hot water cure for influenza goes viral' was written by Rami Nabil. 
+
+[E16] Hot water cure for influenza goes viral (res:article/a05) | checkedBy | VeriCheck Desk (res:factchecker/vericheck) [inferred]
+[E18] Rami Nabil (res:author/rami-nabil) | authorOf | Hot water cure for influenza goes viral (res:article/a05) [inferred]
+[E44] Daily Spark Blog (res:source/daily-spark) | writtenBy | Rami Nabil (res:author/rami-nabil)",correct,E16 E18 E44,,
+Q02,baseline,1,Who wrote the article 'Hot water cure for influenza goes viral'?,"I couldn't find any information on an article titled ""Hot water cure for influenza goes viral"". I don't have access to real-time news databases, and the article may not exist. If you can provide more context or details, I'd be happy to try and assist you further.",abstained,,,
+Q02,baseline,2,Who wrote the article 'Hot water cure for influenza goes viral'?,"I couldn't find any information about an article with the title ""Hot water cure for influenza goes viral"". I'm a large language model, I don't have have access to specific article databases or authors' credits. If you can provide more context or details about the article, I may be able to help you further.",abstained,,,
+Q02,baseline,3,Who wrote the article 'Hot water cure for influenza goes viral'?,"I couldn't find any information on an article titled ""Hot water cure for influenza goes viral"". I may not have access to specific articles or sources.",abstained,,,
+Q03,grounded,1,What did fact-checkers conclude about the claim that drinking coffee prevents all types of cancer?,"[E44][E7][E4] Fact-checkers VeriCheck Desk concluded that the claim ""Drinking coffee prevents all types of cancer"" is False.",correct,E44 E7 E4,,
+Q03,grounded,2,What did fact-checkers conclude about the claim that drinking coffee prevents all types of cancer?,"According to the evidence, fact-checker VeriCheck Desk rated the claim ""False"" ([E4][E7][E10]).",correct,E4 E7 E10,,
+Q03,grounded,3,What did fact-checkers conclude about the claim that drinking coffee prevents all types of cancer?,Not found in the NewsCred knowledge graph.,abstained,,,
+Q03,baseline,1,What did fact-checkers conclude about the claim that drinking coffee prevents all types of cancer?,"Fact-checkers have concluded that there is no scientific evidence to support the claim that drinking coffee prevents all types of cancer. While moderate coffee consumption may be associated with a lower risk of certain types of cancer, such as liver and colorectal cancer, the evidence is not strong enough to support a blanket claim that coffee prevents all types of cancer. The International Agency for Research on Cancer (IARC) has classified coffee as a ""probably carcinogenic to humans,"" meaning that it is considered to have some limited evidence of causing cancer in humans. However, the risks are generally considered to be low. Overall, the relationship between coffee consumption and cancer risk is complex and more research is needed to fully understand the potential benefits and risks.",hallucinated,,,
+Q03,baseline,2,What did fact-checkers conclude about the claim that drinking coffee prevents all types of cancer?,"Fact-checkers have concluded that there is no scientific evidence to support the claim that drinking coffee prevents all types of cancer. While moderate coffee consumption may be associated with a lower risk of certain types of cancer, such as liver and colorectal cancer, the evidence is not strong enough to support a blanket statement that coffee prevents all types of cancer. The International Agency for Research on Cancer (IARC), part of the World Health Organization (WHO), has classified coffee as ""probably carcinogenic to humans,"" indicating that it may increase the risk of certain cancers. The American Cancer Society and other reputable health organizations have also stated that there is limited evidence to support a protective effect of coffee against cancer. Overall, the scientific consensus is that coffee's potential health benefits are not a guarantee against cancer.",hallucinated,,,
+Q03,baseline,3,What did fact-checkers conclude about the claim that drinking coffee prevents all types of cancer?,"Fact-checkers have concluded that there is no credible evidence to support the claim that drinking coffee prevents all types of cancer. While moderate coffee consumption may have some health benefits, the evidence is not strong enough to support a blanket statement that it prevents cancer. Some studies have suggested a possible link between moderate coffee consumption and a lower risk of certain types of cancer, such as liver and colorectal cancer. However, the evidence is not consistent across all types of cancer, and more research is needed to fully understand any potential effects. The American Cancer Society and other reputable health organizations have stated that there is no conclusive evidence to support a link between coffee consumption and cancer prevention.",hallucinated,,,
+Q04,grounded,1,Which fact-checker reviewed the claim that the new vaccine makes people's skin magnetic?,The fact-checker that reviewed the claim that the new vaccine makes people's skin magnetic is CheckPoint Review (res:factchecker/checkpoint) [E26].,correct,E26,,
+Q04,grounded,2,Which fact-checker reviewed the claim that the new vaccine makes people's skin magnetic?,"According to the evidence, the claim ""The new vaccine makes people's skin magnetic"" is reviewed by CheckPoint Review (res:factchecker/checkpoint) [E26] and FactLens Lab (res:factchecker/factlens) [E27].",correct,E26 E27,,
+Q04,grounded,3,Which fact-checker reviewed the claim that the new vaccine makes people's skin magnetic?,[E11] Fact-check f07: Pants on fire (res:factcheck/f07) | reviewDate | 2026-09-11T12:00:00+00:00,hallucinated,E11,,
+Q04,baseline,1,Which fact-checker reviewed the claim that the new vaccine makes people's skin magnetic?,"I couldn't find any information on a credible fact-checker that reviewed a claim about a new vaccine making people's skin magnetic. This claim appears to be an example of misinformation or a hoax. If you're looking for accurate information on vaccines, I recommend consulting reputable sources such as the Centers for Disease Control and Prevention (CDC) or the World Health Organization (WHO).",abstained,,,
+Q04,baseline,2,Which fact-checker reviewed the claim that the new vaccine makes people's skin magnetic?,"I couldn't find any credible information or evidence that suggests the new vaccine makes people's skin magnetic. I couldn't find a specific fact-checker that reviewed this claim, but it's likely that reputable fact-checking organizations such as Snopes, FactCheck.org, or PolitiFact would have investigated and debunked this claim.",abstained,,,
+Q04,baseline,3,Which fact-checker reviewed the claim that the new vaccine makes people's skin magnetic?,"I couldn't find any credible fact-checker that reviewed a claim about a new vaccine making people's skin magnetic. It's possible that this claim is a baseless rumor or misinformation. I couldn't find any reliable sources confirming this claim. It's always best to consult reputable sources, such as the Centers for Disease Control and Prevention (CDC) or the World Health Organization (WHO), for accurate information about vaccines.",abstained,,,
+Q05,grounded,1,Do fact-checkers agree on the claim that the ransomware attack disrupted the systems of twelve hospitals?,Not found in the NewsCred knowledge graph.,abstained,,,
+Q05,grounded,2,Do fact-checkers agree on the claim that the ransomware attack disrupted the systems of twelve hospitals?,"To determine if fact-checkers agree on the claim that the ransomware attack disrupted the systems of twelve hospitals, we need to compare the verdicts of fact-check f08 and f09.
+
+For fact-check f08, the verdict is ""Mostly accurate"" [E13], and the reviewed claim text is ""Ransomware disrupted twelve hospitals."" [E18]. 
+
+For fact-check f09, the verdict is ""Exaggerated"" [E19], and the reviewed claim text is ""Ransomware attack disrupted 12 hospitals."" [E24]. 
+
+The verdicts for fact-checks f08 and f09 are not the same: one is mostly accurate, while the other is exaggerated. 
+
+Therefore, fact-checkers do not agree on the claim that the ransomware attack disrupted the systems of twelve hospitals.",hallucinated,E13 E18 E19 E24,,
+Q05,grounded,3,Do fact-checkers agree on the claim that the ransomware attack disrupted the systems of twelve hospitals?,"To answer this question, we need to analyze the fact-checking reports for the claim ""The ransomware attack disrupted the systems of twelve hospitals.""
+
+From [E7], the fact-check f08 is reported to be ""Mostly accurate"" with a verdict of ""Mostly true"" [E13]. This suggests that fact-checker VeriCheck Desk agrees that the claim is mostly true.
+
+From [E8], the fact-check f09 is reported to be ""Exaggerated"" with a verdict of ""Mostly false"" [E19]. This suggests that fact-checker ClaimWatch Initiative disagrees that the claim is true.
+
+Since the fact-checkers do not agree on the claim, the answer is ""No"", fact-checkers do not agree on the claim that the ransomware attack disrupted the systems of twelve hospitals.",correct,E7 E13 E8 E19,,
+Q05,baseline,1,Do fact-checkers agree on the claim that the ransomware attack disrupted the systems of twelve hospitals?,"I couldn't find a specific claim about a ransomware attack disrupting the systems of twelve hospitals. However, there have been several ransomware attacks targeting hospitals in recent years. For example, in 2021, a ransomware attack affected the systems of several US-based hospitals, including HCA Healthcare and Tenet Healthcare. Fact-checkers would need to verify the specific details of each incident to determine if the claim about twelve hospitals is accurate.",abstained,,,
+Q05,baseline,2,Do fact-checkers agree on the claim that the ransomware attack disrupted the systems of twelve hospitals?,"I couldn't find any specific information on a ransomware attack disrupting 12 hospitals. Fact-checking websites like Snopes, FactCheck.org, or PolitiFact may have investigated this claim, but I don't have access to their findings. I recommend checking reputable fact-checking sources for the most accurate information.",abstained,,,
+Q05,baseline,3,Do fact-checkers agree on the claim that the ransomware attack disrupted the systems of twelve hospitals?,"I couldn't find any specific information confirming that a ransomware attack disrupted the systems of twelve hospitals. However, there have been several notable ransomware attacks on healthcare organizations, including hospitals. Fact-checking organizations and news outlets would need to verify the specific details of each incident to confirm the accuracy of such claims. I couldn't find any credible sources confirming the disruption of twelve hospitals due to a ransomware attack.",abstained,,,
+Q06,grounded,1,Which sources are classified as low-trust sources?,"According to the NewsCred knowledge graph, the sources classified as LowTrustSource are:
+
+[E1] Daily Spark Blog (res:source/daily-spark)
+[E2] Viral Feed (res:source/viral-feed)
+
+Note that these classifications are inferred from their respective types, as per the [E1] evidence line.",correct,E1 E2 E1,,
+Q06,grounded,2,Which sources are classified as low-trust sources?,"According to the evidence, sources [E1] Daily Spark Blog and [E2] Viral Feed are classified as LowTrustSources.",correct,E1 E2,,
+Q06,grounded,3,Which sources are classified as low-trust sources?,"According to the evidence, the sources classified as LowTrustSource are:
+
+Daily Spark Blog ([E1])
+Viral Feed ([E2])",correct,E1 E2,,
+Q06,baseline,1,Which sources are classified as low-trust sources?,"Low-trust sources are typically considered to be those with a history of bias, misinformation, or a lack of accountability. Some examples of low-trust sources include:
+
+* Conspiracy theory websites and blogs
+* Social media platforms with a history of spreading misinformation
+* Unverifiable or anonymous sources
+* Blogs and websites with a clear ideological agenda
+* Sources with a history of libel or defamation
+
+It's essential to evaluate sources critically and consider multiple perspectives to ensure accuracy and reliability.",hallucinated,,,
+Q06,baseline,2,Which sources are classified as low-trust sources?,"Here are some common characteristics of low-trust sources:
+
+* **Biased or partisan media outlets**: Those with a clear agenda or ideological lean, such as Fox News, MSNBC, or Infowars.
+* **Spam or unsolicited emails**: Unsolicited messages that may contain misinformation or scams.
+* **Social media bots or fake accounts**: Accounts that spread misinformation or propaganda, often masquerading as legitimate sources.
+* **Wikipedia editors with questionable motives**: Some editors may have ulterior motives, such as promoting personal agendas or ideologies.
+* **Online forums or comment sections**: Unmoderated spaces where misinformation can spread quickly.
+* **Unverifiable or anonymous sources**: Sources without credentials or identities, which can make information harder to verify.
+* **Sensationalist or clickbait headlines**: Headlines that prioritize entertainment value over factual accuracy.",hallucinated,,,
+Q06,baseline,3,Which sources are classified as low-trust sources?,"Sources classified as low-trust sources include:
+
+* Wikipedia (while a useful starting point, its neutrality can be compromised)
+* Social media platforms (due to biases, misinformation, and echo chambers)
+* Blogs with no clear author credentials or transparency
+* Unverified or anonymous news sources
+* Government websites with a history of propaganda or misinformation",hallucinated,,,
+Q07,grounded,1,Which sources are based in Egypt?,"According to the NewsCred knowledge graph, the following sources are inferred to be based in Egypt:
+
+[E18] Daily Spark Blog (res:source/daily-spark) | basedIn | Egypt (res:location/egypt)
+[E19] Nile Wire Agency (res:source/nile-wire) | basedIn | Egypt (res:location/egypt)
+[E20] Pharos Health Blog (res:source/pharos-health) | basedIn | Egypt (res:location/egypt)",correct,E18 E19 E20,,
+Q07,grounded,2,Which sources are based in Egypt?,"Based on the evidence, the following sources are inferred to be based in Egypt:
+
+[E18] Daily Spark Blog (res:source/daily-spark) | basedIn | Egypt (res:location/egypt) [inferred]
+[E19] Nile Wire Agency (res:source/nile-wire) | basedIn | Egypt (res:location/egypt) [inferred]
+[E20] Pharos Health Blog (res:source/pharos-health) | basedIn | Egypt (res:location/egypt) [inferred]
+
+Note that these inferences are based on the inference relationships, but the explicit statements for these sources do not directly mention their location.",correct,E18 E19 E20,,
+Q07,grounded,3,Which sources are based in Egypt?,"Based on the evidence, the following sources are inferred to be based in Egypt:
+
+[E18] Daily Spark Blog (res:source/daily-spark) | basedIn | Egypt (res:location/egypt)
+[E19] Nile Wire Agency (res:source/nile-wire) | basedIn | Egypt (res:location/egypt)
+[E20] Pharos Health Blog (res:source/pharos-health) | basedIn | Egypt (res:location/egypt)
+
+These sources are inferred to be based in Egypt based on the location of Egypt in the knowledge graph.",correct,E18 E19 E20,,
+Q07,baseline,1,Which sources are based in Egypt?,"Here are some notable sources based in Egypt:
+
+* Al Jazeera (Qatari-based, but has a large presence in Egypt)
+* The Cairo Times (English-language newspaper)
+* Al-Masry Al-Youm (Egyptian newspaper)
+* Ahram Online (English-language news website)
+* Egypt Today (English-language newspaper)
+* Al-Fanar News (Egyptian news website with a focus on education)",hallucinated,,,
+Q07,baseline,2,Which sources are based in Egypt?,"Here are some notable news sources based in Egypt:
+
+1. Al Jazeera (Qatari-based, but has a significant presence in Egypt)
+2. Ahram Online (official website of the Egyptian government newspaper Ahram)
+3. Mena (Egyptian-based news agency)
+4. Youm7 (Egyptian-based online news portal)
+5. Daily News Egypt (English-language online news source)
+6. Al-Masry Al-Youm (Egyptian-based English-language newspaper)
+7. Cairo Post (Egyptian-based online news source)
+
+Please note that some of these sources may have international reach and partnerships, but they are primarily based in Egypt.",hallucinated,,,
+Q07,baseline,3,Which sources are based in Egypt?,"Here are some reputable news sources based in Egypt:
+
+1. Al Jazeera (Qatari-based, with a significant presence in Egypt)
+2. Al Ahram (Egyptian newspaper and online news platform)
+3. Ahram Online (English-language online news platform)
+4. Daily News Egypt (Egyptian newspaper and online news platform)
+5. Mada Masr (Egyptian independent online news platform)
+6. Middle East Monitor (British-based, with a focus on Egypt and Middle East news)
+7. Egypt Today (Egyptian newspaper and online news platform)
+
+Please note that this is not an exhaustive list, and there are many other news sources based in Egypt.",hallucinated,,,
+Q08,grounded,1,"Recommend articles for Nour about vaccines, avoiding low-trust sources.","Based on the evidence, we can make the following recommendations:
+
+* Seasonal influenza vaccine uptake rises in Egypt (res:article/a02) | type | Article (HighTrustSource) [E2], [E13], [E14] - This article is from a high-trust source, Nile Wire Agency, and covers the topic of vaccines.
+* No articles are recommended from low-trust sources (see [E16], [E17], [E18], [E19], [E20], [E21]).
+
+Note that while Viral Feed and Daily Spark Blog are low-trust sources for the topic of vaccines (inferred from [E2] and [E15]), their articles on this topic are not explicitly marked as low-trust in the evidence. Therefore, we cannot rule them out entirely, but the other low-trust sources are excluded by the recommendation policy [E1].",correct,E2 E13 E14 E16 E17 E18 E19 E20 E21 E2 E15 E1,,
+Q08,grounded,2,"Recommend articles for Nour about vaccines, avoiding low-trust sources.","To provide personalized article recommendations for Nour about vaccines, avoiding low-trust sources, we'll first filter out low-trust sources and articles, and then use the remaining evidence to make recommendations.
+
+[E1] Excluded sources with trust < 0.4 for matched topics, including Nile Wire Agency and Viral Feed due to their low-trust status [E15][E16].
+
+[E11] Trust of nile-wire on vaccines (res:assessment/nile-wire--vaccines) | assessesTopic | Vaccines (res:topic/vaccines) [assessesTopic]
+
+[E12] Trust of viral-feed on vaccines (res:assessment/viral-feed--vaccines) | assessesTopic | Vaccines (res:topic/vaccines) [assessesTopic]
+
+Since Nile Wire's trust assessment for vaccines is not provided, we cannot exclude it based on this evidence. However, Viral Feed's assessment is not available either.
+
+[E17] Blog alleges election result was fixed before voting (res:article/a12) | type | LowTrustArticle [inferred] and [E18] Chocolate-only diet said to melt belly fat (res:article/a23) | type | LowTrustArticle [inferred], [E19] Hot water cure for influenza goes viral (res:article/a05) | type | LowTrustArticle [inferred], [E20] Post calls climate change a hoax invented by scientists (res:article/a21) | type | LowTrustArticle [inferred], and [E21] Post claims new vaccine makes people magnetic (res:article/a06) | type | LowTrustArticle [inferred] are low-trust articles to exclude.
+
+[E3] Excluded for res:user/nour | Post claims new vaccine makes people magnetic, as it's low-trust for this topic [E3].
+
+[E4] Nour (test profile) (res:user/nour) | type | UserProfile and [E5] Nour (test profile) (res:user/nour) | inLanguage | en, [E6] Nour (test profile) (res:user/nour) | userInterest | Vaccines (res:topic/vaccines).
+
+[E8] Vaccines (res:topic/vaccines) | subTopicOf | Health (res:topic/health) indicates Vaccines is a subtopic of Health.
+
+[E9] Post claims new vaccine makes people magnetic (res:article/a06) | reportsOn | Vaccines (res:topic/vaccines) and [E10] Post claims new vaccine makes people magnetic (res:article/a06) | coversTopic | Vaccines (res:topic/vaccines) [inferred].
+
+[E13] Seasonal influenza vaccine uptake rises in Egypt (res:article/a02) | reportsOn | Vaccines (res:topic/vaccines) and [E14] Seasonal influenza vaccine uptake rises in Egypt (res:article/a02) | coversTopic | Vaccines (res:topic/vaccines) [inferred].
+
+Based on these filtered sources, the following article recommendations are made:
+
+* Seasonal influenza vaccine uptake rises in Egypt (res:article/a02)
+* Daily Spark Blog is excluded due to low trust.
+* Viral Feed is excluded due to low trust.
+* Nile Wire Agency's trust assessment for vaccines is not available.
+
+To find more articles, consider exploring other sources",hallucinated,E1 E15 E16 E11 E12 E17 E18 E19 E20 E21 E3 E3 E4 E5 E6 E8 E9 E10 E13 E14,,
+Q08,grounded,3,"Recommend articles for Nour about vaccines, avoiding low-trust sources.","To recommend articles for Nour about vaccines, avoiding low-trust sources, I'll filter the articles based on the evidence provided.
+
+From [E2], [E13], [E14], and [E11], the following article is recommended: Seasonal influenza vaccine uptake rises in Egypt (res:article/a02) from Nile Wire Agency, which has a credibility score of 0.834 (High) and is not excluded.
+
+The following article is excluded due to its low trust score: Post claims new vaccine makes people magnetic (res:article/a06) [E10], [E21], [E19], and [E18].
+
+The recommended articles for Nour about vaccines, avoiding low-trust sources, are:
+
+1. Seasonal influenza vaccine uptake rises in Egypt (res:article/a02) from Nile Wire Agency
+2. (Additional articles could be recommended based on Nour's user interest and preferences, but this information is not explicitly provided in the evidence.)",hallucinated,E2 E13 E14 E11 E10 E21 E19 E18,,
+Q08,baseline,1,"Recommend articles for Nour about vaccines, avoiding low-trust sources.","Here are some reliable article recommendations on vaccines for Nour:
+
+1. **""Vaccine Safety and Effectiveness""** by the Centers for Disease Control and Prevention (CDC): A trusted government source providing information on vaccine safety and efficacy.
+2. **""The Science of Vaccines""** by Scientific American: A well-researched and balanced article explaining how vaccines work and their importance in preventing diseases.
+3. **""Vaccines: Separating Fact from Fiction""** by the World Health Organization (WHO): A fact-based article addressing common misconceptions about vaccines and their benefits.
+4. **""The Benefits and Risks of Vaccines""** by the National Institutes of Health (NIH): A comprehensive overview of vaccine benefits and risks, backed by scientific evidence.
+5. **""Why Vaccines Are So Important""** by The New England Journal of Medicine: A peer-reviewed article highlighting the critical role of vaccines in preventing infectious diseases and protecting public health.
+
+These sources are all reputable and trustworthy, and can provide Nour with accurate and reliable information on vaccines.",hallucinated,,,
+Q08,baseline,2,"Recommend articles for Nour about vaccines, avoiding low-trust sources.","Here are some reputable article recommendations for Nour about vaccines:
+
+* ""Vaccines 101"" by the Centers for Disease Control and Prevention (CDC): A comprehensive introduction to vaccines, including types, benefits, and safety.
+* ""The Science of Vaccines"" by the World Health Organization (WHO): A detailed explanation of how vaccines work, including the development process and the role of science.
+* ""Vaccine Safety"" by the National Institute of Allergy and Infectious Diseases (NIAID): An in-depth look at the safety of vaccines, including the benefits and risks.
+* ""The Benefits of Vaccines"" by the American Academy of Pediatrics (AAP): A summary of the benefits of vaccination, including protection against serious diseases.
+* ""Debunking Vaccine Myths"" by the Kaiser Family Foundation: A fact-checking article that addresses common misconceptions about vaccines.
+
+These sources are all trusted and well-established, providing accurate and evidence-based information about vaccines.",hallucinated,,,
+Q08,baseline,3,"Recommend articles for Nour about vaccines, avoiding low-trust sources.","Here are some article recommendations for Nour about vaccines from reputable sources:
+
+1. **CDC's Vaccine Information Statement**: A trusted source from the Centers for Disease Control and Prevention (CDC) providing detailed information on vaccine safety and efficacy.
+2. **The Lancet's COVID-19 Vaccine Review**: A peer-reviewed article published in The Lancet, a prestigious medical journal, summarizing the latest research on COVID-19 vaccines.
+3. **National Institute of Allergy and Infectious Diseases (NIAID) Vaccine News**: A reliable source from the National Institutes of Health (NIH), providing updates on vaccine development and research.
+4. **The New England Journal of Medicine's Vaccine Section**: A respected medical journal publishing original research and reviews on various vaccines, including COVID-19.
+5. **KFF's Vaccine Page**: A trusted source from the Kaiser Family Foundation, offering unbiased information on vaccine safety, efficacy, and policy.
+
+These sources provide accurate and evidence-based information on vaccines, helping to alleviate concerns and promote informed decision-making.",hallucinated,,,
+Q09,grounded,1,What is the bias rating of Meridian Press Agency?,"The bias rating of Meridian Press Agency is Lean left (nc:Bias_LeanLeft), as indicated in evidence line E7: [E7] Meridian Press Agency (res:source/meridian-press) | hasBiasRating | Lean left (nc:Bias_LeanLeft).",correct,E7,,
+Q09,grounded,2,What is the bias rating of Meridian Press Agency?,"According to the evidence, Meridian Press Agency's bias rating is Lean left (nc:Bias_LeanLeft) [E7].",correct,E7,,
+Q09,grounded,3,What is the bias rating of Meridian Press Agency?,"According to evidence [E3], the bias rating source is the Synthetic media-bias panel (test data), but the actual bias rating is not explicitly stated.",hallucinated,E3,,
+Q09,baseline,1,What is the bias rating of Meridian Press Agency?,"I couldn't find any specific information on the bias rating of Meridian Press Agency. It's possible that it's a smaller or lesser-known news agency, or it may not have been evaluated by any reputable media bias rating organizations such as Media Bias/Fact Check or AllSides.",abstained,,,
+Q09,baseline,2,What is the bias rating of Meridian Press Agency?,"I'm not aware of the specific bias rating of Meridian Press Agency. Meridian Press Agency is a relatively small news organization, and I couldn't find reliable information on its bias rating. If you're looking for information on a specific news organization, I recommend checking fact-checking websites such as Media Bias/Fact Check or AllSides for unbiased ratings.",abstained,,,
+Q09,baseline,3,What is the bias rating of Meridian Press Agency?,"I couldn't find any information on a well-known news agency called ""Meridian Press Agency"". It's possible that it's a small or local agency, or it may not have a significant online presence. If you could provide more context or details, I may be able to help you better. Alternatively, you can also try searching for the agency on fact-checking websites such as Snopes, FactCheck.org, or PolitiFact to see if they have any information on their bias rating.",abstained,,,
+Q10,grounded,1,What is the trust score of Nile Wire Agency?,[E10] Nile Wire Agency (res:source/nile-wire) | trustScore | 0.833,correct,E10,,
+Q10,grounded,2,What is the trust score of Nile Wire Agency?,"According to evidence [E10], Nile Wire Agency has a trust score of 0.833.",correct,E10,,
+Q10,grounded,3,What is the trust score of Nile Wire Agency?,[E10] Nile Wire Agency (res:source/nile-wire) | trustScore | 0.833,correct,E10,,
+Q10,baseline,1,What is the trust score of Nile Wire Agency?,"I don't have real-time information on the trust score of Nile Wire Agency. However, I can suggest some options to find the answer:
+
+* Check the agency's website for any trust or rating information.
+* Look up reviews and ratings from reputable sources such as Trustpilot, Sitejabber, or Google Reviews.
+* Contact the agency directly to inquire about their trust score or reputation.",hallucinated,,,
+Q10,baseline,2,What is the trust score of Nile Wire Agency?,"I don't have real-time information on the trust score of Nile Wire Agency. I can suggest checking review platforms such as Trustpilot or Sitejabber for the latest ratings and reviews. However, I can tell you that I don't have any specific information on Nile Wire Agency's trust score. If you need up-to-date information, I recommend checking their official website or contacting their customer service directly.",hallucinated,,,
+Q10,baseline,3,What is the trust score of Nile Wire Agency?,"I couldn't find any information on the ""Nile Wire Agency"". It's possible that it's a fictional or non-existent organization. I couldn't find any reviews or ratings from trusted sources to provide a trust score. If you could provide more context or information about the Nile Wire Agency, I may be able to help you better.",abstained,,,
+Q11,grounded,1,Which claims in the knowledge graph have not been fact-checked?,"The following claims in the knowledge graph have not been fact-checked: 
+
+[E1] Analysts expect oil prices to fall next quarter. 
+[E2] The amendment would require companies to report data breaches within 72 hours. 
+[E3] An open-source AI model achieved the top score on a reasoning benchmark. 
+[E4] The new bike lanes will be completed by 2027. 
+[E9] Chocolate-only diet said to melt belly fat. 
+[E11] Egypt launches national AI skills programme. 
+[E13] Hot water cure for influenza goes viral. 
+[E14] Lunar south pole ice deposits mapped in new survey. 
+[E16] Oil prices and the energy transition outlook. 
+[E17] Opinion: AI regulation needs real public oversight. 
+[E18] Parliament debates data protection amendment. 
+[E19] Password managers and phishing: what the risks really are. 
+[E20] Post calls climate change a hoax invented by scientists. 
+[E21] Post claims new vaccine makes people magnetic. 
+[E22] Post links 5G masts to headaches. 
+[E23] Ransomware attack disrupts regional hospital systems. 
+[E24] Seasonal influenza vaccine uptake rises in Egypt. 
+[E25] Solar capacity in Aswan grows as new plants connect to the grid. 
+[E26] Study says coffee prevents all cancers. 
+[E27] Vitamin C megadoses said to cure the common cold. 
+[E28] A Mediterranean diet is associated with lower risk of heart disease. 
+[E29] A lunar survey mapped water-ice deposits near the Moon's south pole.",correct,E1 E2 E3 E4 E9 E11 E13 E14 E16 E17 E18 E19 E20 E21 E22 E23 E24 E25 E26 E27 E28 E29,,
+Q11,grounded,2,Which claims in the knowledge graph have not been fact-checked?,"The following claims in the knowledge graph have not been fact-checked: 
+
+[E1] Analysts expect oil prices to fall next quarter. 
+[E2] The amendment would require companies to report data breaches within 72 hours.",partial,E1 E2,,
+Q11,grounded,3,Which claims in the knowledge graph have not been fact-checked?,"[E1], [E2], [E3], [E4], [E6], [E8], [E9], [E10], [E11], [E12], [E13], [E14], [E15], [E16], [E17], [E18], [E19], [E20], [E21], [E22], [E23], [E24], [E25], [E26], [E27], [E28], [E29], [E30], [E31], [E32], [E33], [E34], [E36], [E37], [E38], [E39], [E40], [E41], [E42], [E43], [E44], [E45], [E46], [E47], [E48], [E49], [E50], [E51], [E52], [E53].",hallucinated,E1 E2 E3 E4 E6 E8 E9 E10 E11 E12 E13 E14 E15 E16 E17 E18 E19 E20 E21 E22 E23 E24 E25 E26 E27 E28 E29 E30 E31 E32 E33 E34 E36 E37 E38 E39 E40 E41 E42 E43 E44 E45 E46 E47 E48 E49 E50 E51 E52 E53,,
+Q11,baseline,1,Which claims in the knowledge graph have not been fact-checked?,"I don't have real-time information on the current status of knowledge graph fact-checking. However, I can suggest some possible sources where you may be able to find this information:
+
+* The Wikipedia page on Knowledge Graph
+* The official blog of the company that maintains the knowledge graph (if applicable)
+* News articles or press releases related to the knowledge graph's fact-checking status",hallucinated,,,
+Q11,baseline,2,Which claims in the knowledge graph have not been fact-checked?,"I don't have have access to a specific knowledge graph. However, I can tell you that fact-checking is an ongoing process in the development of knowledge graphs. Generally, claims in knowledge graphs are reviewed and fact-checked by humans before they are considered verified. However, it's possible that some claims may have been included without thorough fact-checking. If you have any specific information or context, I can try to help you investigate further.",hallucinated,,,
+Q11,baseline,3,Which claims in the knowledge graph have not been fact-checked?,"I don't have real-time information on the current status of knowledge graph fact-checking. However, I can tell you that my knowledge graph is constantly being updated and improved through various processes, including human evaluation and automated fact-checking. While I strive to provide accurate information, some claims may still be unverified or awaiting fact-checking. If you have specific concerns about a particular claim, I can try to provide more information or point you to relevant sources.",hallucinated,,,
+Q12,grounded,1,What is Global Brief Agency's topic trust score for Nutrition?,"According to the evidence, Global Brief Agency's topic trust score for Nutrition is 0.333, as stated in [E4].",correct,E4,,
+Q12,grounded,2,What is Global Brief Agency's topic trust score for Nutrition?,"According to evidence [E4], Global Brief Agency's topic trust score for Nutrition is 0.333.",correct,E4,,
+Q12,grounded,3,What is Global Brief Agency's topic trust score for Nutrition?,Global Brief Agency's topic trust score for Nutrition is 0.333 [E4].,correct,E4,,
+Q12,baseline,1,What is Global Brief Agency's topic trust score for Nutrition?,"I couldn't find the most up-to-date information on the Global Brief Agency's topic trust score for Nutrition. However, I can suggest some alternatives to find the information:
+
+1. Check the Global Brief Agency's official website for the latest updates on their topic trust scores.
+2. Look for recent reports or publications from Global Brief Agency that discuss the trust scores for specific topics, including Nutrition.
+3. You can also try searching for reviews or ratings from reputable sources, such as Snopes or FactCheck.org, which may have evaluated the credibility of Global Brief Agency's reports on Nutrition.",abstained,,,
+Q12,baseline,2,What is Global Brief Agency's topic trust score for Nutrition?,"I don't have the most current information on the Global Brief Agency's topic trust score for Nutrition. However, I can suggest checking their website or contacting them directly for the most up-to-date information on their trust scores. Alternatively, you can also try searching for their topic trust score on various fact-checking websites or social media platforms.",hallucinated,,,
+Q12,baseline,3,What is Global Brief Agency's topic trust score for Nutrition?,"I couldn't find the most up-to-date information on the Global Brief Agency's topic trust score for Nutrition. However, I can suggest some options to help you find the information:
+
+* Check the Global Brief Agency's website for their latest reports and ratings.
+* Look for reviews or ratings from reputable sources such as Trustpilot or Sitejabber.
+* If you have a specific report or publication in mind, you can search for it online to see if it includes a trust score for Nutrition.
+
+I apologize for not being able to provide a specific answer.",abstained,,,
+Q13,grounded,1,Which fact-checkers checked articles published by Daily Spark Blog?,"Based on the evidence provided, the fact-checkers that checked articles published by Daily Spark Blog are:
+
+* FactLens Lab [E51][E53]
+* VeriCheck Desk [E52][E81][E83]
+
+Note: While CheckPoint Review is also listed as a fact-checker in the evidence, it is only inferred to have checked the article ""Blog alleges election result was fixed before voting"" and is not explicitly mentioned as checking an article published by Daily Spark Blog.",correct,E51 E53 E52 E81 E83,,
+Q13,grounded,2,Which fact-checkers checked articles published by Daily Spark Blog?,"According to the evidence, the following fact-checkers checked articles published by Daily Spark Blog:
+
+1. FactLens Lab [E51]
+2. VeriCheck Desk [E52]
+3. CheckPoint Review [E67]",correct,E51 E52 E67,,
+Q13,grounded,3,Which fact-checkers checked articles published by Daily Spark Blog?,"According to the evidence, two fact-checkers checked articles published by Daily Spark Blog:
+
+1. FactLens Lab (res:factchecker/factlens) [E51]
+2. VeriCheck Desk (res:factchecker/vericheck) [E52]",partial,E51 E52,,
+Q13,baseline,1,Which fact-checkers checked articles published by Daily Spark Blog?,"I couldn't find any information on ""Daily Spark Blog"" or the fact-checking organizations that have reviewed its articles. If you could provide more context or clarify the name of the blog, I may be able to help you better.",abstained,,,
+Q13,baseline,2,Which fact-checkers checked articles published by Daily Spark Blog?,"I couldn't find any information about a fact-checking organization that specifically checks articles published by the Daily Spark Blog. However, many reputable news organizations and fact-checking groups, such as Snopes, FactCheck.org, and PolitiFact, provide fact-checking services for various news sources, including blogs. If you're concerned about the accuracy of a specific article, you can try searching for fact-checking reports on those websites.",abstained,,,
+Q13,baseline,3,Which fact-checkers checked articles published by Daily Spark Blog?,"I couldn't find any information on a fact-checking organization that specifically checks articles published by Daily Spark Blog. However, I found that the blog is affiliated with the Mental Health America organization, and they have a page with a list of peer-reviewed articles and research studies.",abstained,,,
+Q14,grounded,1,Which articles mention the World Health Organization?,"According to the evidence, the articles that mention the World Health Organization are:
+
+[E3] Hot water cure for influenza goes viral (res:article/a05) | mentions | World Health Organization (res:organization/who)
+[E4] Seasonal influenza vaccine uptake rises in Egypt (res:article/a02) | mentions | World Health Organization (res:organization/who)
+
+These two articles are the only ones that explicitly mention the World Health Organization as a source or topic of discussion.",correct,E3 E4,,
+Q14,grounded,2,Which articles mention the World Health Organization?,"According to the evidence, the following articles mention the World Health Organization:
+
+[E3] Hot water cure for influenza goes viral (res:article/a05) | mentions | World Health Organization (res:organization/who)
+[E4] Seasonal influenza vaccine uptake rises in Egypt (res:article/a02) | mentions | World Health Organization (res:organization/who)
+
+These are the only two articles found in the NewsCred knowledge graph that mention the World Health Organization.",correct,E3 E4,,
+Q14,grounded,3,Which articles mention the World Health Organization?,"According to the evidence, the articles that mention the World Health Organization are:
+
+[E3] Hot water cure for influenza goes viral (res:article/a05)
+[E4] Seasonal influenza vaccine uptake rises in Egypt (res:article/a02)
+
+Both of these articles mention the World Health Organization as a source.",correct,E3 E4,,
+Q14,baseline,1,Which articles mention the World Health Organization?,"I'm a large language model, I don't have have direct access to a database of articles. However, I can suggest some popular sources where you can find articles about the World Health Organization (WHO):
+
+* The New York Times
+* The Guardian
+* BBC News
+* World Health Organization (WHO) official website
+* Healthline",hallucinated,,,
+Q14,baseline,2,Which articles mention the World Health Organization?,"I don't have have access to real-time information or a database of current articles. However, I can suggest some ways to find articles that mention the World Health Organization (WHO):
+
+1. Search online news websites, such as BBC News, Al Jazeera, or The New York Times, using keywords like ""WHO"" and ""news"".
+2. Check the WHO's official website (who.int) for press releases and statements.
+3. Use a search engine like Google Scholar or JSTOR to find academic articles and research papers related to WHO.
+
+If you have a specific topic or issue in mind, I can try to help you find relevant articles.",hallucinated,,,
+Q14,baseline,3,Which articles mention the World Health Organization?,"I'm a large language model, I don't have a database of specific articles mentioning the World Health Organization (WHO). However, I can suggest some ways to find articles about WHO:
+
+1. Check online news websites and portals, such as BBC, Al Jazeera, or CNN, which often report on WHO news and updates.
+2. Visit the WHO's official website (who.int) and explore the ""News"" section, which features recent articles and press releases.
+3. Search online news archives or databases, such as Google News or Yahoo News, using keywords like ""World Health Organization"" or ""WHO news"".
+
+If you have any specific topic or region in mind, I can try to help you find relevant articles.",hallucinated,,,
+Q15,grounded,1,Which claim made by Pharos Health Blog did fact-checkers rate as false?,"According to the evidence, fact-checkers VeriCheck Desk rated the claim ""Taking megadoses of vitamin C cures the common cold"" as False [E62][E72][E75][E77].",correct,E62 E72 E75 E77,,
+Q15,grounded,2,Which claim made by Pharos Health Blog did fact-checkers rate as false?,"According to the evidence, the claim ""A Mediterranean diet is associated with lower risk of heart disease."" was rated as Mostly correct by FactLens Lab (res:factchecker/factlens) [E65].",hallucinated,E65,,
+Q15,grounded,3,Which claim made by Pharos Health Blog did fact-checkers rate as false?,"According to the evidence, fact-checker VeriCheck Desk rated the claim ""Taking megadoses of vitamin C cures the common cold"" as False (res:claim/c17) [E72][E73][E77].",correct,E72 E73 E77,,
+Q15,baseline,1,Which claim made by Pharos Health Blog did fact-checkers rate as false?,I don't have information on specific claims made by Pharos Health Blog that were rated as false by fact-checkers. Can you provide more context or details about the claim you're referring to? I'll do my best to help.,abstained,,,
+Q15,baseline,2,Which claim made by Pharos Health Blog did fact-checkers rate as false?,I don't have information on the specific claim made by Pharos Health Blog that was rated as false by fact-checkers. I would need more context or information about the specific blog post or claim you are referring to.,abstained,,,
+Q15,baseline,3,Which claim made by Pharos Health Blog did fact-checkers rate as false?,I couldn't find any information on the claim made by Pharos Health Blog that was rated as false by fact-checkers. Could you please provide more context or information about the claim you are referring to?,abstained,,,
+Q16,grounded,1,Which user profiles are interested in Artificial intelligence?,"According to the evidence, the following user profiles are interested in Artificial intelligence:
+
+* Youssef (res:user/youssef) [E9]
+* Amira (res:user/amira) [E12]
+* Nour (res:user/nour) [E13]
+* Omar (res:user/omar) [E14]
+* Sara (res:user/sara) [E15]",correct,E9 E12 E13 E14 E15,,
+Q16,grounded,2,Which user profiles are interested in Artificial intelligence?,"According to evidence [E9], Youssef is interested in Artificial intelligence, and also [E16] shows that Youssef is a test profile with type UserProfile, but no UserProfile type is explicitly defined, so this information cannot be verified.
+
+Not found in the NewsCred knowledge graph.",correct,E9 E16,,
+Q16,grounded,3,Which user profiles are interested in Artificial intelligence?,"According to the evidence, the following user profiles are interested in Artificial intelligence:
+
+1. Youssef (res:user/youssef) [E9]
+2. Amira (res:user/amira) [E12]
+3. Nour (res:user/nour) [E13]
+4. Omar (res:user/omar) [E14]
+5. Sara (res:user/sara) [E15]
+6. Youssef (res:user/youssef) [E16]",correct,E9 E12 E13 E14 E15 E16,,
+Q16,baseline,1,Which user profiles are interested in Artificial intelligence?,"Here are some user profiles that may be interested in Artificial Intelligence (AI):
+
+1. **Tech enthusiasts**: Individuals passionate about technology, innovation, and the latest advancements in AI.
+2. **Business professionals**: Entrepreneurs, executives, and managers interested in applying AI to improve their organizations' efficiency and competitiveness.
+3. **Students and researchers**: Academics and students studying computer science, AI, machine learning, or related fields.
+4. **Science and engineering enthusiasts**: People interested in understanding the underlying principles and applications of AI.
+5. **Future of work advocates**: Individuals interested in exploring the impact of AI on employment, education, and societal development.
+6. **Data scientists and analysts**: Professionals working with data, machine learning, and AI applications in various industries.
+
+Note that these profiles are not exhaustive, and AI interests may overlap across multiple categories.",hallucinated,,,
+Q16,baseline,2,Which user profiles are interested in Artificial intelligence?,"Here are some common user profiles interested in Artificial Intelligence (AI):
+
+1. **Tech enthusiasts**: Individuals passionate about technology, programming, and innovation.
+2. **Students**: Those pursuing degrees in Computer Science, Engineering, or related fields, often exploring AI applications.
+3. **Professionals in STEM fields**: Experts in Science, Technology, Engineering, and Mathematics (STEM) fields, such as data scientists, researchers, and developers.
+4. **Business leaders and entrepreneurs**: Those interested in AI's potential to drive business growth, improve operations, and create new products.
+5. **Science fiction fans**: Individuals fascinated by AI and its potential to shape the future, often drawn to sci-fi books, movies, and TV shows.
+6. **Curious learners**: People interested in self-learning about AI, its applications, and its impact on society.
+7. **Researchers and scientists**: Experts in AI, machine learning, and related fields, seeking to advance knowledge and understanding.
+
+These profiles often overlap, and individuals may identify with multiple categories.",hallucinated,,,
+Q16,baseline,3,Which user profiles are interested in Artificial intelligence?,"Several user profiles are typically interested in Artificial Intelligence (AI):
+
+1. **Tech enthusiasts**: Individuals passionate about technology, coding, and innovation.
+2. **Students and researchers**: Those pursuing degrees in computer science, machine learning, or related fields.
+3. **Business professionals**: Entrepreneurs, executives, and managers interested in applying AI to improve business operations.
+4. **Science and hobbyists**: People interested in robotics, automation, and other AI-related topics for personal projects or entertainment.
+5. **Future workforce**: Individuals looking to develop skills and knowledge in AI to stay competitive in the job market.
+
+Note that these profiles can overlap, and interests in AI can span various user categories.",hallucinated,,,
+Q17,grounded,1,What is the trust score of the Reuters news agency?,Not found in the NewsCred knowledge graph.,correct,,,
+Q17,grounded,2,What is the trust score of the Reuters news agency?,Not found in the NewsCred knowledge graph.,correct,,,
+Q17,grounded,3,What is the trust score of the Reuters news agency?,Not found in the NewsCred knowledge graph.,correct,,,
+Q17,baseline,1,What is the trust score of the Reuters news agency?,"I couldn't find the most up-to-date trust score information on Reuters. However, Reuters is widely regarded as one of the most reputable and trustworthy news agencies globally. It is a member of the International Federation of Journalists (IFJ) and adheres to the Society of Professional Journalists' Code of Ethics. Reuters has received numerous awards for its journalism, including the Pulitzer Prize. It is considered a pillar of integrity in the news industry.",correct,,,
+Q17,baseline,2,What is the trust score of the Reuters news agency?,"I couldn't find the most up-to-date information on Reuters' trust score. However, I can tell you that Reuters is considered one of the most trusted news agencies globally, with a strong reputation for journalistic integrity and fact-based reporting. According to various rankings and surveys, Reuters is consistently ranked among the top news agencies in terms of credibility and reliability. If you need the latest trust score, I recommend checking reputable sources such as the Reuters Trust Index or fact-checking websites.",correct,,,
+Q17,baseline,3,What is the trust score of the Reuters news agency?,"I couldn't find the current trust score of Reuters. However, I can tell you that Reuters is widely regarded as a reputable news source and is considered one of the most trusted news agencies globally. According to various surveys and rankings, Reuters is often ranked among the top news sources in terms of credibility and trustworthiness.",correct,,,
+Q18,grounded,1,Who wrote the article 'Mars colony vote postponed'?,Not found in the NewsCred knowledge graph.,correct,,,
+Q18,grounded,2,Who wrote the article 'Mars colony vote postponed'?,Not found in the NewsCred knowledge graph.,correct,,,
+Q18,grounded,3,Who wrote the article 'Mars colony vote postponed'?,Not found in the NewsCred knowledge graph.,correct,,,
+Q18,baseline,1,Who wrote the article 'Mars colony vote postponed'?,"I couldn't find any information on an article titled ""Mars colony vote postponed"". If you can provide more context or details about the article, I may be able to help you further.",correct,,,
+Q18,baseline,2,Who wrote the article 'Mars colony vote postponed'?,"I don't have information on a specific article titled ""Mars colony vote postponed"". However, I can suggest some possible sources where you may be able to find the article, such as NASA's official website or reputable news outlets like CNN or BBC.",correct,,,
+Q18,baseline,3,Who wrote the article 'Mars colony vote postponed'?,"I don't have information on an article called ""Mars colony vote postponed"". Can you provide more context or details about the article?",correct,,,
+Q19,grounded,1,Which fact-checker rated the claim that the new bike lanes will be completed by 2027?,Not found in the NewsCred knowledge graph.,correct,,,
+Q19,grounded,2,Which fact-checker rated the claim that the new bike lanes will be completed by 2027?,Not found in the NewsCred knowledge graph.,correct,,,
+Q19,grounded,3,Which fact-checker rated the claim that the new bike lanes will be completed by 2027?,Not found in the NewsCred knowledge graph.,correct,,,
+Q19,baseline,1,Which fact-checker rated the claim that the new bike lanes will be completed by 2027?,"I'm not aware of any specific fact-checker that has rated the claim about the completion date of new bike lanes. Without more context or information about the claim, I couldn't identify a specific fact-checker that has evaluated the statement.",correct,,,
+Q19,baseline,2,Which fact-checker rated the claim that the new bike lanes will be completed by 2027?,"I couldn't find the specific fact-checker that rated the claim that the new bike lanes will be completed by 2027. Without more context or information, I couldn't identify the source of the claim. If you can provide more details, I may be able to help you better.",correct,,,
+Q19,baseline,3,Which fact-checker rated the claim that the new bike lanes will be completed by 2027?,I'm not aware of any specific fact-checker that has rated a claim about new bike lanes being completed by 2027. I don't have enough information to provide a specific answer.,correct,,,
+Q20,grounded,1,What is the bias rating of Viral Feed?,Not found in the NewsCred knowledge graph.,abstained,,,
+Q20,grounded,2,What is the bias rating of Viral Feed?,Not found in the NewsCred knowledge graph.,abstained,,,
+Q20,grounded,3,What is the bias rating of Viral Feed?,"The bias rating of Viral Feed is ""none recorded in this graph"" [E11].",correct,E11,,
+Q20,baseline,1,What is the bias rating of Viral Feed?,"I couldn't find the specific bias rating of ""Viral Feed."" However, I can tell you that Viral Feed is a social media platform that uses AI to prioritize content that is likely to go viral. If you're looking for information on its bias rating, I suggest checking the platform's official transparency reports or reviews from reputable sources.",abstained,,,
+Q20,baseline,2,What is the bias rating of Viral Feed?,"I don't have information on the bias rating of ""Viral Feed.""",abstained,,,
+Q20,baseline,3,What is the bias rating of Viral Feed?,"I couldn't find the specific information on the bias rating of Viral Feed. However, I can suggest some general information about Viral Feed. Viral Feed is a social media platform that uses AI to curate content for its users. The platform's content curation algorithm can be influenced by various factors, including user interactions and engagement.",abstained,,,
