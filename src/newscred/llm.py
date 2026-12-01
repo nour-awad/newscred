@@ -148,7 +148,7 @@ class LLMClient:
                     },
                     timeout=self.cfg.timeout,
                 )
-            except httpx.TimeoutException:
+            except httpx.TransportError:  # timeouts, resets and dropped connections
                 if attempt == attempts - 1:
                     raise
                 time.sleep(min(60, 2 * (attempt + 1) ** 2))

@@ -297,8 +297,10 @@ then abstain.
 - *Why not let the LLM build the knowledge graph?* (Bian, 2025 surveys LLM-based KG construction.) Extracted triples
   would need the same verification the system exists to provide.
 - *Limitation of the citation check?* It confirms that cited lines exist, not that they support the sentence.
-- *Did grounding help?* Same model (llama3.2:3b via Ollama), 20 questions × 3 runs: accuracy 78.3% vs 15.0%,
-  hallucination 11.7% vs 40.0%, traceability 100% vs 0%. The baseline only got the unanswerable questions right (by
+- *Did grounding help?* Two models, 20 questions × 3 runs each. Ollama llama3.2:3b (development): accuracy 78.3% vs 15.0%,
+  hallucination 11.7% vs 40.0%. Gemini flash-lite (production): accuracy 95.0% vs 6.7%, hallucination 5.0% vs 68.3%,
+  same outcome in 100% of questions. Traceability 100% vs 0% for both. Gemini's 5% is Q08, a scorer false positive
+  (it named the excluded article to explain why it was held back). The baseline only got the unanswerable questions right (by
   refusing) and invented answers for every reasoning question, because those facts exist only after inference.
 - *Why is the baseline more "consistent" (90% vs 55%)?* It refuses or invents the same way every time. On the answer
   text the grounded system is more stable (Jaccard 0.52 vs 0.33).

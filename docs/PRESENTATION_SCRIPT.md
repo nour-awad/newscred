@@ -154,9 +154,12 @@ sentence; the viva guide (`docs/VIVA_GUIDE.md`) has the reasons behind each choi
 > questions in eight categories, each with a gold answer that is re-checked against the graph before every run.
 
 ### Slide 16 · Results, lessons and limitations (1 min 15 s) [U]
-> Same small model, llama 3.2 with 3 billion parameters, 20 questions, three runs each. With the graph, accuracy went from
-> 15% to 78%, hallucination fell from 40% to 12%, and every answered response had valid citations. The baseline looks
-> more consistent, but only because it refuses or invents in the same way every time.
+> We ran the same 20 questions, three times each, on two models, with and without the graph. In development we used a
+> small local model, llama 3.2 with 3 billion parameters: accuracy rose from 15% to 78% and hallucination fell from 40%
+> to 12%. In production, on the website, we use Google's Gemini flash-lite: with the graph it was right 95% of the time,
+> gave the same outcome on every run, and every answer cited valid evidence; without the graph the same model invented an
+> answer 68% of the time, for example a confident reliability verdict on Reuters, which isn't in our data. Gemini's
+> remaining 5% is one question where it correctly named an excluded article and our scorer counted that as an error.
 >
 > Lessons: the open world shaped everything, so we used SHACL and SPARQL negation where OWL can't help; non-disjoint
 > verdict classes turn disagreement into knowledge; datatype facets need HermiT. Limitations: small synthetic data, a
