@@ -1,10 +1,13 @@
 """Minimal LLM client with interchangeable providers (no vendor SDK required).
 
 Configure with environment variables:
-  LLM_PROVIDER   ollama | openai | anthropic | mock        (default: ollama)
-  LLM_MODEL      model name, e.g. llama3.1:8b for Ollama    (required for openai / anthropic)
+  LLM_PROVIDER   ollama | groq | gemini | openai | anthropic | mock   (default: ollama)
+  LLM_MODEL      model name, e.g. llama3.1:8b for Ollama    (required for openai / anthropic; groq and gemini have defaults)
   LLM_BASE_URL   override the endpoint (OpenAI-compatible servers such as LM Studio, Groq, vLLM, Azure gateways)
-  LLM_API_KEY    API key for openai / anthropic (or OPENAI_API_KEY / ANTHROPIC_API_KEY)
+  LLM_API_KEY    API key for hosted providers (or GROQ_API_KEY / GEMINI_API_KEY / OPENAI_API_KEY / ANTHROPIC_API_KEY)
+
+'groq' and 'gemini' are presets for those services' OpenAI-compatible endpoints (both have free tiers). They are
+meant for the public deployment; keep the key in the host's environment variables, never in the repository.
   LLM_TEMPERATURE sampling temperature (default 0.7, so repeated runs can reveal inconsistency)
 
 The 'mock' provider is deterministic and offline. It only exists to test the pipeline; its output must never be
@@ -34,15 +37,18 @@ class LLMConfig:
         provider = os.environ.get("LLM_PROVIDER", "ollama").strip().lower()
         defaults = {
             "ollama": ("llama3.1:8b", "http://localhost:11434"),
+            "groq": ("llama-3.3-70b-versatile", "https://api.groq.com/openai/v1"),
+            "gemini": ("gemini-2.5-flash", "https://generativelanguage.googleapis.com/v1beta/openai"),
             "openai": ("", "https://api.openai.com/v1"),
             "anthropic": ("", "https://api.anthropic.com"),
             "mock": ("mock", ""),
         }
         if provider not in defaults:
-            raise ValueError(f"Unknown LLM_PROVIDER '{provider}'. Use ollama, openai, anthropic or mock.")
+            raise ValueError(f"Unknown LLM_PROVIDER '{provider}'. Use ollama, groq, gemini, openai, anthropic or mock.")
         model, base_url = defaults[provider]
         api_key = os.environ.get("LLM_API_KEY") or os.environ.get(
-            {"openai": "OPENAI_API_KEY", "anthropic": "ANTHROPIC_API_KEY"}.get(provider, ""), "")
+            {"groq": "GROQ_API_KEY", "gemini": "GEMINI_API_KEY", "openai": "OPENAI_API_KEY",
+             "anthropic": "ANTHROPIC_API_KEY"}.get(provider, ""), "")
         cfg = cls(
             provider=provider,
             model=os.environ.get("LLM_MODEL", model).strip(),
@@ -52,6 +58,8 @@ class LLMConfig:
         )
         if provider in {"openai", "anthropic"} and not cfg.model:
             raise ValueError(f"Set LLM_MODEL for provider '{provider}'.")
+        if provider in {"groq", "gemini"} and not cfg.api_key:
+            raise ValueError(f"Set LLM_API_KEY for provider '{provider}'.")
         if provider in {"openai", "anthropic"} and not cfg.api_key and "api." in cfg.base_url:
             raise ValueError(f"Set LLM_API_KEY for provider '{provider}'.")
         return cfg
@@ -70,7 +78,7 @@ class LLMClient:
             return mock_answer(system, user)
         if provider == "ollama":
             return self._ollama(system, user, max_tokens)
-        if provider == "openai":
+        if provider in {"openai", "groq", "gemini"}:
             return self._openai(system, user, max_tokens)
         return self._anthropic(system, user, max_tokens)
 

@@ -5,9 +5,12 @@ Run:  python -m newscred serve   →  http://127.0.0.1:8000
 
 from __future__ import annotations
 
+import os
+import time
+from collections import defaultdict, deque
 from dataclasses import asdict
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
@@ -36,6 +39,28 @@ class AskIn(BaseModel):
     baseline: bool = False
 
 
+# A public deployment shares one hosted-LLM key, so Ask is rate limited per visitor (0 disables the limit).
+ASK_LIMIT_PER_MINUTE = int(os.environ.get("ASK_RATE_LIMIT", "8"))
+MAX_QUESTION_CHARS = 500
+_ask_log: dict[str, deque] = defaultdict(deque)
+
+
+def client_ip(request: Request) -> str:
+    forwarded = request.headers.get("x-forwarded-for", "")
+    return forwarded.split(",")[0].strip() or (request.client.host if request.client else "unknown")
+
+
+def check_ask_rate(request: Request) -> None:
+    if ASK_LIMIT_PER_MINUTE <= 0:
+        return
+    now, window = time.monotonic(), _ask_log[client_ip(request)]
+    while window and now - window[0] > 60:
+        window.popleft()
+    if len(window) >= ASK_LIMIT_PER_MINUTE:
+        raise HTTPException(429, "Too many questions in the last minute. Please wait a moment and try again.")
+    window.append(now)
+
+
 def labels(iri: str) -> dict[str, str]:
     g = store.local_graph()
     out = {}
@@ -51,6 +76,11 @@ def is_local(term) -> bool:
 @app.get("/")
 def index() -> FileResponse:
     return FileResponse(config.WEB_DIR / "index.html")
+
+
+@app.get("/healthz")
+def healthz() -> dict:
+    return {"ok": True}
 
 
 @app.get("/api/stats")
@@ -205,10 +235,13 @@ def assess(article: str) -> dict:
 
 
 @app.post("/api/ask")
-def ask(body: AskIn) -> dict:
+def ask(body: AskIn, request: Request) -> dict:
     from .llm import LLMClient
     from .qa import QA
 
+    if len(body.question) > MAX_QUESTION_CHARS:
+        raise HTTPException(400, f"Please keep questions under {MAX_QUESTION_CHARS} characters.")
+    check_ask_rate(request)
     try:
         qa = QA(LLMClient())
         result = {"model": qa.client.cfg.label(), "grounded": qa.grounded(body.question)}

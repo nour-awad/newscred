@@ -71,7 +71,11 @@ def main() -> None:
         evaluate_main()
     elif command == "serve":
         import uvicorn
-        uvicorn.run("newscred.app:app", host="127.0.0.1", port=8000)
+        import os
+
+        # Hosting platforms (Render, Hugging Face Spaces) set PORT and need HOST=0.0.0.0.
+        uvicorn.run("newscred.app:app", host=os.environ.get("HOST", "127.0.0.1"),
+                    port=int(os.environ.get("PORT", "8000")), proxy_headers=True, forwarded_allow_ips="*")
     else:
         print(f"Unknown command '{command}'.\n{__doc__}")
         sys.exit(2)

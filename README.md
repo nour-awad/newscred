@@ -31,6 +31,7 @@ use evidence retrieved from the OWL/RDF knowledge graph. Every answer cites the 
 | `docs/VIVA_GUIDE.md` | Viva preparation: every design choice, the alternatives rejected, likely questions |
 | `docs/deliverables/` | Technical report (.docx, course template) and final presentation (.pptx with the embedded demo video) |
 | `docs/demo/newscred-demo.mp4` | 1:47 screen recording of the running web app (`docs/demo/record_demo.py` re-records it) |
+| `docs/DEPLOY.md`, `render.yaml`, `Dockerfile` | Public deployment (Render or Hugging Face Spaces) with a hosted LLM for Ask |
 | `docs/RUBRIC_COMPLIANCE.md` | Each marking criterion mapped to the file that evidences it |
 | `docs/figures/` | Ontology and architecture diagrams (Graphviz; `make_ontology_diagram.py` redraws the ontology from the TBox) and UI screenshots |
 
@@ -124,8 +125,15 @@ Hosted alternatives:
 ```powershell
 $env:LLM_PROVIDER = "openai";    $env:LLM_MODEL = "<model name>"; $env:LLM_API_KEY = "<key>"
 $env:LLM_PROVIDER = "anthropic"; $env:LLM_MODEL = "<model name>"; $env:LLM_API_KEY = "<key>"
-# any OpenAI-compatible server (LM Studio, Groq, vLLM): LLM_PROVIDER=openai and LLM_BASE_URL=<…/v1>
+$env:LLM_PROVIDER = "groq";      $env:LLM_API_KEY = "<key>"   # free tier, default model llama-3.3-70b-versatile
+$env:LLM_PROVIDER = "gemini";    $env:LLM_API_KEY = "<key>"   # Google AI Studio free tier, default gemini-2.5-flash
+# any other OpenAI-compatible server (LM Studio, vLLM): LLM_PROVIDER=openai and LLM_BASE_URL=<…/v1>
 ```
+
+## Public deployment
+
+`render.yaml` (Render) and `Dockerfile` (Hugging Face Spaces / Docker) deploy the web app with Ask running on a hosted
+free-tier LLM. The API key is set only in the host's environment variables. Step-by-step guide: [`docs/DEPLOY.md`](docs/DEPLOY.md).
 
 Then:
 
