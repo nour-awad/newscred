@@ -7,26 +7,26 @@ needs a language model. Locally that stays Ollama; online it uses a hosted, Open
 | Piece | Choice | Cost |
 |---|---|---|
 | Host | **Render** free web service (`render.yaml`), or Hugging Face Spaces (`Dockerfile`) | free |
-| LLM for Ask | **Groq** (`LLM_PROVIDER=groq`, default model `llama-3.3-70b-versatile`), or Google AI Studio Gemini (`LLM_PROVIDER=gemini`) | free tier |
+| LLM for Ask | **Google AI Studio Gemini** (`LLM_PROVIDER=gemini`, default model `gemini-2.5-flash`), or Groq (`LLM_PROVIDER=groq`) | free tier |
 
 The API key lives **only** in the host's environment variables. It is never written to a file in this repository
 (`.gitignore` already excludes `.env`, `*.key` and `secrets*`).
 
-## 1. Get a free LLM API key (Groq)
+## 1. Get a free LLM API key (Gemini)
 
-1. Go to <https://console.groq.com> and sign in (Google or GitHub account works; no card needed).
-2. Open **API Keys** → **Create API Key**, name it `newscred`, copy the key (starts with `gsk_`). It is shown once.
-3. Do not paste it into any file, chat or commit. You only paste it into Render in step 2.
+1. Go to Google AI Studio, <https://aistudio.google.com/apikey>, and sign in with a Google account (no card needed).
+2. Click **Create API key** and copy it.
+3. Do not paste it into any file or commit. You only paste it into Render in step 2.
 
-Alternative: Google AI Studio (<https://aistudio.google.com/apikey>) → **Create API key**. Then use
-`LLM_PROVIDER=gemini` instead of `groq` below (default model `gemini-2.5-flash`).
+Alternative: Groq (<https://console.groq.com/keys>) → **Create API Key** (starts with `gsk_`). Then set
+`LLM_PROVIDER=groq` instead of `gemini` (default model `llama-3.3-70b-versatile`).
 
 ## 2. Deploy on Render (recommended)
 
 1. Sign in at <https://dashboard.render.com> with GitHub.
 2. **New** → **Blueprint** → choose the `nour-awad/newscred` repository (if it is not listed, grant Render access to it,
    or paste the public URL `https://github.com/nour-awad/newscred`). Render reads `render.yaml`.
-3. Render asks for `LLM_API_KEY`: paste the Groq key. Click **Apply**.
+3. Render asks for `LLM_API_KEY`: paste the Gemini key (or a Groq key after setting `LLM_PROVIDER=groq`). Click **Apply**.
 4. Wait for the first build (about 3–5 minutes). The site is then live at `https://newscred-XXXX.onrender.com`.
 5. Every push to `main` redeploys automatically.
 
@@ -34,12 +34,12 @@ Free-tier notes: the service sleeps after 15 minutes without visitors, and the f
 minute to wake it. Ask is limited to 8 questions per visitor per minute (`ASK_RATE_LIMIT`) so one visitor cannot use up
 the shared free quota.
 
-To switch to Gemini later: Render → service → **Environment** → set `LLM_PROVIDER=gemini` and replace `LLM_API_KEY`.
+To switch to Groq later: Render → service → **Environment** → set `LLM_PROVIDER=groq` and replace `LLM_API_KEY`.
 
 ## Alternative: Hugging Face Spaces
 
 1. <https://huggingface.co/new-space> → SDK **Docker** → blank template → create.
-2. Space **Settings** → **Variables and secrets** → **New secret** `LLM_API_KEY` = the Groq key.
+2. Space **Settings** → **Variables and secrets** → **New secret** `LLM_API_KEY` = the Gemini key.
 3. Push this repository to the Space's git remote (`git push https://huggingface.co/spaces/<user>/newscred main`).
    The Space's README needs the front-matter line `app_port: 7860` (the `Dockerfile` already listens on 7860).
 
@@ -49,7 +49,7 @@ Spaces do not sleep as quickly as Render, but each update must be pushed to the 
 
 | Variable | Online value | Meaning |
 |---|---|---|
-| `LLM_PROVIDER` | `groq` | `ollama` (local default), `groq`, `gemini`, `openai`, `anthropic`, `mock` |
+| `LLM_PROVIDER` | `gemini` | `ollama` (local default), `groq`, `gemini`, `openai`, `anthropic`, `mock` |
 | `LLM_API_KEY` | secret | key for the hosted provider (also read from `GROQ_API_KEY` / `GEMINI_API_KEY`) |
 | `LLM_MODEL` | optional | overrides the provider's default model |
 | `LLM_TEMPERATURE` | `0.2` | lower than the evaluation default (0.7) for steadier public answers |
