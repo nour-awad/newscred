@@ -6,7 +6,7 @@ needs a language model. Locally that stays Ollama; online it uses a hosted, Open
 
 | Piece | Choice | Cost |
 |---|---|---|
-| Host | **Render** free web service (`render.yaml`), or Hugging Face Spaces (`Dockerfile`) | free |
+| Host | **Vercel** Hobby (`index.py`, no credit card), or Hugging Face Spaces (`Dockerfile`), or Render (`render.yaml`) | free |
 | LLM for Ask | **Google AI Studio Gemini** (`LLM_PROVIDER=gemini`, default model `gemini-flash-latest`, Google's alias for its current Flash model), or Groq (`LLM_PROVIDER=groq`) | free tier |
 
 The API key lives **only** in the host's environment variables. It is never written to a file in this repository
@@ -21,7 +21,37 @@ The API key lives **only** in the host's environment variables. It is never writ
 Alternative: Groq (<https://console.groq.com/keys>) → **Create API Key** (starts with `gsk_`). Then set
 `LLM_PROVIDER=groq` instead of `gemini` (default model `llama-3.3-70b-versatile`).
 
-## 2. Deploy on Render (recommended)
+## 2. Deploy on Vercel (recommended, no credit card)
+
+Vercel runs the FastAPI app as a Python function: it finds `app` in the root `index.py` (also named in
+`pyproject.toml` under `[tool.vercel]`), installs the dependencies, and bundles `web/`, `ontology/`, `data/`,
+`queries/` and `shapes/`. `.vercelignore` leaves out `docs/` (videos, reports) and the local `.venv`.
+
+1. Sign up at <https://vercel.com/signup> with **Continue with GitHub** (Hobby plan, free).
+2. **Add New… → Project** → **Import Third-Party Git Repository** (or pick `nour-awad/newscred` if listed) →
+   paste `https://github.com/nour-awad/newscred`. Framework preset: leave as detected (FastAPI / Other).
+   Leave Build and Output settings empty.
+3. Open **Environment Variables** before clicking Deploy and add:
+   - `LLM_PROVIDER` = `gemini`
+   - `LLM_API_KEY` = your Gemini key
+   - `LLM_TEMPERATURE` = `0.2`
+4. **Deploy**. After a minute or two the site is live at `https://newscred-<something>.vercel.app`.
+5. Every push to `main` redeploys automatically. Changing a variable later needs **Deployments → Redeploy**.
+
+Notes: the first request after a quiet period takes a few seconds while the function starts and loads the graph.
+The Ask rate limit is kept in memory per function instance, so on Vercel it is approximate.
+
+Command-line alternative (no GitHub import needed):
+
+```bash
+npx vercel login
+npx vercel link
+npx vercel env add LLM_PROVIDER production     # type: gemini
+npx vercel env add LLM_API_KEY production      # paste the key when asked
+npx vercel --prod
+```
+
+## Alternative: Render (asks for a credit card)
 
 1. Sign in at <https://dashboard.render.com> with GitHub.
 2. **New** → **Blueprint** → choose the `nour-awad/newscred` repository (if it is not listed, grant Render access to it,

@@ -132,7 +132,7 @@ $env:LLM_PROVIDER = "gemini";    $env:LLM_API_KEY = "<key>"   # Google AI Studio
 
 ## Public deployment
 
-`render.yaml` (Render) and `Dockerfile` (Hugging Face Spaces / Docker) deploy the web app with Ask running on a hosted
+`index.py` (Vercel), `Dockerfile` (Hugging Face Spaces / Docker) and `render.yaml` (Render) deploy the web app with Ask running on a hosted
 free-tier LLM. The API key is set only in the host's environment variables. Step-by-step guide: [`docs/DEPLOY.md`](docs/DEPLOY.md).
 
 Then:

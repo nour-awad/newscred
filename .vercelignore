@@ -1,0 +1,13 @@
+.venv
+venv
+.git
+.pytest_cache
+**/__pycache__
+.env
+.env.*
+docs
+tests
+eval/results
+queries/results
+Dockerfile
+render.yaml
