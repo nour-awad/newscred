@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import os
 import re
+import time
 from dataclasses import dataclass
 
 import httpx
@@ -38,7 +39,7 @@ class LLMConfig:
         defaults = {
             "ollama": ("llama3.1:8b", "http://localhost:11434"),
             "groq": ("llama-3.3-70b-versatile", "https://api.groq.com/openai/v1"),
-            "gemini": ("gemini-2.5-flash", "https://generativelanguage.googleapis.com/v1beta/openai"),
+            "gemini": ("gemini-flash-latest", "https://generativelanguage.googleapis.com/v1beta/openai"),
             "openai": ("", "https://api.openai.com/v1"),
             "anthropic": ("", "https://api.anthropic.com"),
             "mock": ("mock", ""),
@@ -98,17 +99,21 @@ class LLMClient:
 
     def _openai(self, system: str, user: str, max_tokens: int) -> str:
         headers = {"Authorization": f"Bearer {self.cfg.api_key}"} if self.cfg.api_key else {}
-        response = httpx.post(
-            f"{self.cfg.base_url}/chat/completions",
-            headers=headers,
-            json={
-                "model": self.cfg.model,
-                "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
-                "temperature": self.cfg.temperature,
-                "max_tokens": max_tokens,
-            },
-            timeout=self.cfg.timeout,
-        )
+        for attempt in range(3):  # hosted free tiers return 503/429 briefly under load: retry with a short pause
+            response = httpx.post(
+                f"{self.cfg.base_url}/chat/completions",
+                headers=headers,
+                json={
+                    "model": self.cfg.model,
+                    "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
+                    "temperature": self.cfg.temperature,
+                    "max_tokens": max_tokens,
+                },
+                timeout=self.cfg.timeout,
+            )
+            if response.status_code not in {429, 500, 502, 503} or attempt == 2:
+                break
+            time.sleep(2 * (attempt + 1))
         response.raise_for_status()
         return response.json()["choices"][0]["message"]["content"].strip()
 

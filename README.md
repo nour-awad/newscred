@@ -126,7 +126,7 @@ Hosted alternatives:
 $env:LLM_PROVIDER = "openai";    $env:LLM_MODEL = "<model name>"; $env:LLM_API_KEY = "<key>"
 $env:LLM_PROVIDER = "anthropic"; $env:LLM_MODEL = "<model name>"; $env:LLM_API_KEY = "<key>"
 $env:LLM_PROVIDER = "groq";      $env:LLM_API_KEY = "<key>"   # free tier, default model llama-3.3-70b-versatile
-$env:LLM_PROVIDER = "gemini";    $env:LLM_API_KEY = "<key>"   # Google AI Studio free tier, default gemini-2.5-flash
+$env:LLM_PROVIDER = "gemini";    $env:LLM_API_KEY = "<key>"   # Google AI Studio free tier, default gemini-flash-latest
 # any other OpenAI-compatible server (LM Studio, vLLM): LLM_PROVIDER=openai and LLM_BASE_URL=<…/v1>
 ```
 

@@ -7,7 +7,7 @@ needs a language model. Locally that stays Ollama; online it uses a hosted, Open
 | Piece | Choice | Cost |
 |---|---|---|
 | Host | **Render** free web service (`render.yaml`), or Hugging Face Spaces (`Dockerfile`) | free |
-| LLM for Ask | **Google AI Studio Gemini** (`LLM_PROVIDER=gemini`, default model `gemini-2.5-flash`), or Groq (`LLM_PROVIDER=groq`) | free tier |
+| LLM for Ask | **Google AI Studio Gemini** (`LLM_PROVIDER=gemini`, default model `gemini-flash-latest`, Google's alias for its current Flash model), or Groq (`LLM_PROVIDER=groq`) | free tier |
 
 The API key lives **only** in the host's environment variables. It is never written to a file in this repository
 (`.gitignore` already excludes `.env`, `*.key` and `secrets*`).
