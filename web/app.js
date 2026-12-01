@@ -71,6 +71,7 @@ async function api(path, options = {}) {
   if (!res.ok) {
     const err = new Error(body.detail || `HTTP ${res.status}`);
     err.status = res.status;
+    err.hosted = res.headers.get("X-LLM-Hosted") === "1";
     throw err;
   }
   return body;
@@ -656,6 +657,11 @@ function answerHtml(result, title, kind, evidence) {
 }
 
 function llmNotice(err) {
+  if (err.hosted) {
+    return `<div class="notice-card" role="alert">${icon("alert")}<div>
+      <h3>${esc(t("ask.busyTitle"))}</h3><p>${esc(t("ask.busyBody"))}</p>
+      <details><summary>${esc(t("ask.llmDetails"))}</summary><p dir="ltr">${esc(err.message)}</p></details></div></div>`;
+  }
   return `<div class="notice-card" role="alert">${icon("alert")}<div>
       <h3>${esc(t("ask.llmTitle"))}</h3><p>${esc(t("ask.llmBody"))}</p>
       <pre dir="ltr"><code>$env:LLM_PROVIDER = "ollama"; $env:LLM_MODEL = "llama3.1:8b"

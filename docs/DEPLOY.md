@@ -7,7 +7,7 @@ needs a language model. Locally that stays Ollama; online it uses a hosted, Open
 | Piece | Choice | Cost |
 |---|---|---|
 | Host | **Vercel** Hobby (`index.py`, no credit card), or Hugging Face Spaces (`Dockerfile`), or Render (`render.yaml`) | free |
-| LLM for Ask | **Google AI Studio Gemini** (`LLM_PROVIDER=gemini`, default model `gemini-flash-latest`, Google's alias for its current Flash model), or Groq (`LLM_PROVIDER=groq`) | free tier |
+| LLM for Ask | **Google AI Studio Gemini** (`LLM_PROVIDER=gemini`, on the website `gemini-flash-lite-latest` with automatic fallback to other Gemini models when one is overloaded), or Groq (`LLM_PROVIDER=groq`) | free tier |
 
 The API key lives **only** in the host's environment variables. It is never written to a file in this repository
 (`.gitignore` already excludes `.env`, `*.key` and `secrets*`).
@@ -82,6 +82,8 @@ Spaces do not sleep as quickly as Render, but each update must be pushed to the 
 | `LLM_PROVIDER` | `gemini` | `ollama` (local default), `groq`, `gemini`, `openai`, `anthropic`, `mock` |
 | `LLM_API_KEY` | secret | key for the hosted provider (also read from `GROQ_API_KEY` / `GEMINI_API_KEY`) |
 | `LLM_MODEL` | optional | overrides the provider's default model |
+| `LLM_FALLBACK_MODELS` | optional | comma-separated models tried when the main one returns 429/5xx or times out (website default for Gemini: `gemini-3.5-flash-lite, gemini-flash-latest, gemini-3.1-flash-lite`; command line: none, so evaluations never mix models) |
+| `LLM_TIMEOUT` | optional | seconds per model call (website default 20 for hosted models, otherwise 120) |
 | `LLM_TEMPERATURE` | `0.2` | lower than the evaluation default (0.7) for steadier public answers |
 | `ASK_RATE_LIMIT` | `8` | Ask requests per visitor per minute; `0` turns the limit off |
 | `HOST` / `PORT` | `0.0.0.0` / set by host | where `python -m newscred serve` listens (local default `127.0.0.1:8000`) |

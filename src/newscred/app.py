@@ -234,19 +234,37 @@ def assess(article: str) -> dict:
     return asdict(agent.assess_article(article))
 
 
+def web_llm_client():
+    """LLM client for the web app: hosted providers get a fast default model and overload fallbacks."""
+    from dataclasses import replace
+
+    from .llm import WEB_DEFAULTS, LLMClient, LLMConfig
+
+    cfg = LLMConfig.from_env()
+    if cfg.provider in WEB_DEFAULTS:
+        primary, fallbacks = WEB_DEFAULTS[cfg.provider]
+        cfg = replace(cfg,
+                      model=cfg.model if os.environ.get("LLM_MODEL") else primary,
+                      fallback_models=cfg.fallback_models or fallbacks,
+                      timeout=cfg.timeout if os.environ.get("LLM_TIMEOUT") else 20.0)
+    return LLMClient(cfg)
+
+
 @app.post("/api/ask")
 def ask(body: AskIn, request: Request) -> dict:
-    from .llm import LLMClient
     from .qa import QA
 
     if len(body.question) > MAX_QUESTION_CHARS:
         raise HTTPException(400, f"Please keep questions under {MAX_QUESTION_CHARS} characters.")
     check_ask_rate(request)
+    hosted = os.environ.get("LLM_PROVIDER", "ollama").strip().lower() not in {"ollama", "mock"}
     try:
-        qa = QA(LLMClient())
-        result = {"model": qa.client.cfg.label(), "grounded": qa.grounded(body.question)}
+        qa = QA(web_llm_client())
+        result = {"grounded": qa.grounded(body.question)}
         if body.baseline:
             result["baseline"] = qa.baseline(body.question)
-        return result
+        return {"model": qa.client.label(), **result}
     except Exception as exc:
-        raise HTTPException(503, f"LLM unavailable: {exc}. Check LLM_PROVIDER / LLM_MODEL (see README).") from None
+        # X-LLM-Hosted tells the page to show "busy, try again" instead of local Ollama set-up instructions.
+        raise HTTPException(503, f"LLM unavailable: {exc}. Check LLM_PROVIDER / LLM_MODEL (see README).",
+                            headers={"X-LLM-Hosted": "1" if hosted else "0"}) from None
