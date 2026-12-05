@@ -1,0 +1,11 @@
+﻿dbpedia,class,property,value,reason
+http://dbpedia.org/resource/Africa,Location,http://dbpedia.org/ontology/populationTotal,2,implausible population (< 1000)
+http://dbpedia.org/resource/African_Union,Organization,http://www.w3.org/1999/02/22-rdf-syntax-ns#type,http://dbpedia.org/ontology/Country,DBpedia type contradicts nc:Organization
+http://dbpedia.org/resource/African_Union,Organization,http://www.w3.org/1999/02/22-rdf-syntax-ns#type,http://dbpedia.org/ontology/Location,DBpedia type contradicts nc:Organization
+http://dbpedia.org/resource/African_Union,Organization,http://www.w3.org/1999/02/22-rdf-syntax-ns#type,http://dbpedia.org/ontology/Place,DBpedia type contradicts nc:Organization
+http://dbpedia.org/resource/African_Union,Organization,http://www.w3.org/1999/02/22-rdf-syntax-ns#type,http://dbpedia.org/ontology/PopulatedPlace,DBpedia type contradicts nc:Organization
+http://dbpedia.org/resource/Europe,Location,http://dbpedia.org/ontology/populationTotal,3,implausible population (< 1000)
+http://dbpedia.org/resource/European_Union,Organization,http://www.w3.org/1999/02/22-rdf-syntax-ns#type,http://dbpedia.org/ontology/Country,DBpedia type contradicts nc:Organization
+http://dbpedia.org/resource/European_Union,Organization,http://www.w3.org/1999/02/22-rdf-syntax-ns#type,http://dbpedia.org/ontology/Location,DBpedia type contradicts nc:Organization
+http://dbpedia.org/resource/European_Union,Organization,http://www.w3.org/1999/02/22-rdf-syntax-ns#type,http://dbpedia.org/ontology/Place,DBpedia type contradicts nc:Organization
+http://dbpedia.org/resource/European_Union,Organization,http://www.w3.org/1999/02/22-rdf-syntax-ns#type,http://dbpedia.org/ontology/PopulatedPlace,DBpedia type contradicts nc:Organization

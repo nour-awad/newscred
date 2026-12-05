@@ -41,7 +41,7 @@ to the place that can actually enforce or use it:
 ### Object property axioms
 | Lecture name | Where |
 |---|---|
-| Object subproperties | 9 `rdfs:subPropertyOf` axioms, including mappings to schema.org and PROV-O |
+| Object subproperties | 23 `rdfs:subPropertyOf` axioms, 18 of them mappings to schema.org and 4 to PROV-O (v1.1.0) |
 | Inverse object properties | `publishedBy`/`publishes`, `writtenBy`/`authorOf`, `makesClaim`/`claimMadeIn`, `hasFactCheck`/`reviewsClaim`, `assessesSource`/`hasTrustAssessment` |
 | Domain and range | every object and datatype property |
 | Functional object properties | 14 (object and datatype) |
@@ -84,7 +84,7 @@ EgyptianSource      ≡ Source ⊓ ∃basedIn.{egypt}
 | Lecture name | Where |
 |---|---|
 | Individual inequality (`owl:differentFrom` / `owl:AllDifferent`) | the six verdicts and five bias categories |
-| Individual equality (`owl:sameAs`) | deliberately not used for Wikidata links: `nc:wikidataMatch` is an annotation, so an unreviewed external match cannot change reasoning (Lecture 6 shows `owl:sameAs` for linking datasets; Lecture 9 discusses the risk of wrong links) |
+| Individual equality (`owl:sameAs`) | used for the 20 DBpedia links (v1.1.0), and only when two independent graphs agree: the DBpedia resource must itself declare `owl:sameAs` the Wikidata item we matched, and be named exactly like our label. A Wikidata match alone stays the annotation `nc:wikidataMatch`, so a single unreviewed external match cannot change reasoning (Lecture 6 shows `owl:sameAs` for linking datasets; Lecture 9 discusses the risk of wrong links, and DBpedia's own links show it: it equates Alexandria, Egypt with Alexandria, Virginia). SHACL rejects a DBpedia link that contradicts the Wikidata match. |
 
 ### Constructs we chose not to use, and why
 | Construct | Reason |
@@ -126,7 +126,7 @@ available: "OWL does not assume that missing information means none". NewsCred s
 
 | Lecture 8 topic | Queries |
 |---|---|
-| Four query forms: SELECT, CONSTRUCT, ASK, DESCRIBE | 13 SELECT (q01–q06, q11–q17), 2 CONSTRUCT (q07, q08), ASK (q09), DESCRIBE (q10) |
+| Four query forms: SELECT, CONSTRUCT, ASK, DESCRIBE | 15 SELECT (q01–q06, q11–q19), 3 CONSTRUCT (q07, q08, q20), ASK (q09), DESCRIBE (q10) |
 | Basic graph patterns and joins | all |
 | FILTER (comparison, logical, `lang`, `REGEX`) | q01, q09, q13, q15, q16, q17 |
 | OPTIONAL (left outer join) | q01, q02, q06, q07, q08, q11, q14, q17 |
@@ -146,7 +146,9 @@ server call arbitrary URLs; the federated query runs from the command line only.
 ## 6. Linked data and ontology engineering (Lectures 1, 9, 10)
 
 - Linked Data principles (Lecture 1, 9): HTTP IRIs under `https://w3id.org/newscred/`, readable slugs, reuse of
-  schema.org, PROV-O, SKOS and Dublin Core, links to Wikidata, and q07 republishes fact-checks as schema.org ClaimReview.
+  schema.org, PROV-O, SKOS and Dublin Core, links to Wikidata and DBpedia (`owl:sameAs`, q18), and q07 / q20
+  republish fact-checks and articles as schema.org ClaimReview / NewsArticle. q20 is written only in schema.org terms
+  and q19 only in PROV-O terms for its provenance chain; both are answered through the alignment axioms by reasoning.
 - Ontology Development 101 (Noy and McGuinness; Lecture 10): scope and competency questions first (CQ1–CQ6, attached
   to terms with `nc:competencyQuestion`), reuse of existing vocabularies, class hierarchy, properties, facets
   (restrictions), then individuals.

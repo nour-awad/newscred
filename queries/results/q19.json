@@ -1,0 +1,25 @@
+{
+  "kind": "SELECT",
+  "variables": [
+    "sourceLabel",
+    "topicLabel",
+    "topicTrust",
+    "activityLabel",
+    "agentLabel",
+    "report",
+    "checkerLabel",
+    "verdictLabel"
+  ],
+  "rows": [
+    {
+      "sourceLabel": "Global Brief Agency",
+      "topicLabel": "Nutrition",
+      "topicTrust": "0.333",
+      "activityLabel": "Trust metric computation v1",
+      "agentLabel": "NewsCred pipeline (python -m newscred)",
+      "report": "https://w3id.org/newscred/resource/factcheck/f11",
+      "checkerLabel": "VeriCheck Desk",
+      "verdictLabel": "False"
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 @prefix nc: <https://w3id.org/newscred/ontology#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wd: <http://www.wikidata.org/entity/> .
@@ -10,6 +11,11 @@ schema:description a owl:AnnotationProperty .
 schema:latitude a owl:AnnotationProperty .
 
 schema:longitude a owl:AnnotationProperty .
+
+<https://w3id.org/newscred/resource/linkset/wikidata> a prov:Entity ;
+    rdfs:label "NewsCred → Wikidata matches (20)"@en ;
+    prov:wasDerivedFrom <https://www.wikidata.org/w/api.php> ;
+    prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/wikidata-enrichment> .
 
 <https://w3id.org/newscred/resource/location/addis-ababa> rdfs:label "أديس أبابا"@ar ;
     schema:description "capital city of Ethiopia"@en ;
@@ -126,4 +132,12 @@ schema:longitude a owl:AnnotationProperty .
     schema:latitude 46.23353503055556 ;
     schema:longitude 6.134199261111111 ;
     nc:wikidataMatch wd:Q7817 .
+
+<https://w3id.org/newscred/resource/activity/wikidata-enrichment> a prov:Activity ;
+    rdfs:label "Wikidata enrichment: exact label + expected type + parent check"@en ;
+    prov:used <https://www.wikidata.org/w/api.php> ;
+    prov:wasAssociatedWith <https://w3id.org/newscred/resource/agent/newscred-pipeline> .
+
+<https://www.wikidata.org/w/api.php> a prov:Entity ;
+    rdfs:label "Wikidata API (wbsearchentities, wbgetentities)"@en .
 

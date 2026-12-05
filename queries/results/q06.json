@@ -34,18 +34,18 @@
       "negativeReports": "1"
     },
     {
-      "source": "https://w3id.org/newscred/resource/source/techpulse",
-      "sourceName": "TechPulse Blog",
-      "trustScore": "0.5",
-      "articles": "3",
-      "checkedClaims": "2",
-      "negativeReports": "1"
-    },
-    {
       "source": "https://w3id.org/newscred/resource/source/truthline",
       "sourceName": "Truthline Social",
       "trustScore": "0.5",
       "articles": "2",
+      "checkedClaims": "2",
+      "negativeReports": "1"
+    },
+    {
+      "source": "https://w3id.org/newscred/resource/source/techpulse",
+      "sourceName": "TechPulse Blog",
+      "trustScore": "0.5",
+      "articles": "3",
       "checkedClaims": "2",
       "negativeReports": "1"
     },

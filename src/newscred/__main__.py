@@ -6,6 +6,7 @@
   queries    run the SPARQL collection (add ids, e.g. q01 q09; --param user=res:user/omar)
   all        build → reason → validate → queries --save
   enrich     link real-world entities to Wikidata (needs internet)
+  enrich-dbpedia  link Wikidata-matched entities to DBpedia with owl:sameAs (needs internet; cached copy included)
   federated  run the federated SERVICE query against Wikidata (needs internet and `enrich`; about 2 minutes)
   recommend  agent recommendations, e.g. recommend res:user/amira
   assess     agent credibility assessment, e.g. assess res:article/a09
@@ -46,8 +47,9 @@ def main() -> None:
         print(f"build: {report['abox_triples']} ABox triples, {report['individuals']} individuals, "
               f"{len(report['cleaning']['rejected'])} rejected records (see data/build-report.json)")
         r = reason.materialize("auto")
-        print(f"reason ({r['engine']}): {r['inferred_abox_triples']} inferred triples, "
-              f"{r['inferred_property_assertions']} inferred property assertions")
+        print(f"reason ({r['engine']}): {r['inferred_newscred_triples']} inferred triples, "
+              f"{r['inferred_property_assertions']} inferred property assertions, "
+              f"+{r['inferred_aligned_vocabulary_triples']} in Schema.org / PROV-O / DBpedia terms")
         conforms, _ = validate.shacl()
         print(f"SHACL conforms: {conforms}")
         print(json.dumps(validate.coverage()["requirement_check"], indent=2))
@@ -59,6 +61,9 @@ def main() -> None:
     elif command == "enrich":
         from .enrich_wikidata import main as enrich_main
         enrich_main()
+    elif command == "enrich-dbpedia":
+        from .enrich_dbpedia import main as dbpedia_main
+        dbpedia_main()
     elif command in {"recommend", "assess"}:
         from .agent import main as agent_main
         sys.argv = ["newscred agent", command, *rest]

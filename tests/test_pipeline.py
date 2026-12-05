@@ -199,3 +199,62 @@ def test_scorecard_and_unverified_queries_match_an_independent_python_count():
                (len(articles[source]), len(checked[source]), negative[source]), g.value(source, RDFS.label)
     unverified = {str(c) for c in g.subjects(RDF.type, NC.Claim) if g.value(c, NC.hasFactCheck) is None}
     assert {r["claim"] for r in _rows("q04")} == unverified
+
+
+# ---------------------------------------------------------------- v1.1.0: Schema.org, PROV-O and DBpedia alignment
+
+def test_ontology_is_aligned_to_three_external_vocabularies():
+    from rdflib import Graph
+    from rdflib.namespace import RDFS
+
+    tbox = Graph().parse(config.ONTOLOGY_FILE, format="turtle")
+    targets = [str(o) for p in (RDFS.subClassOf, RDFS.subPropertyOf) for o in tbox.objects(None, p)]
+    for namespace, minimum in ((str(config.SCHEMA), 15), (str(config.PROV), 8), (str(config.DBO), 3)):
+        assert sum(t.startswith(namespace) for t in targets) >= minimum, namespace
+
+
+def test_schema_org_view_is_derived_by_reasoning():
+    """q20 is written only in schema.org terms; every article must still come back as a schema:NewsArticle."""
+    from rdflib import URIRef
+    from rdflib.namespace import RDF
+
+    graph = store.run(queries.get("q20").render()).graph
+    articles = set(store.local_graph().subjects(RDF.type, config.NC.Article))
+    exported = set(graph.subjects(RDF.type, config.SCHEMA.NewsArticle))
+    assert articles and articles <= exported
+    assert (URIRef(str(config.RES) + "article/a09"), config.SCHEMA.publisher,
+            URIRef(str(config.RES) + "source/global-brief")) in graph
+
+
+def test_prov_trace_links_score_to_reports_and_agent():
+    rows = _rows("q19")
+    assert rows, "q19 should trace a09's source trust back to fact-check reports"
+    assert all(r["agentLabel"] and r["checkerLabel"] and r["report"] for r in rows)
+
+
+def test_dbpedia_links_agree_with_wikidata_and_geography():
+    import pytest
+
+    if not config.DBPEDIA_FILE.exists():
+        pytest.skip("no data/external/dbpedia-links.ttl (run python -m newscred enrich-dbpedia)")
+    rows = _rows("q18")
+    assert len(rows) >= 10
+    assert all(r["agrees"] in {"yes", "n/a"} for r in rows), [r for r in rows if r["agrees"] == "no"]
+    assert any(r["agrees"] == "yes" for r in rows)
+
+
+def test_shacl_rejects_dbpedia_link_that_contradicts_wikidata():
+    from pyshacl import validate as shacl_validate
+    from rdflib import Graph, URIRef
+    from rdflib.namespace import OWL
+
+
+    cairo = URIRef(str(config.RES) + "location/cairo")
+    data = Graph().parse(config.KG_FILE, format="turtle")
+    data.add((cairo, config.NC.wikidataMatch, config.WD.Q85))
+    data.add((cairo, OWL.sameAs, config.DBR.Cairo))
+    data.add((config.DBR.Cairo, OWL.sameAs, config.WD.Q90))   # Q90 is Paris: DBpedia and Wikidata now disagree
+    conforms, _, text = shacl_validate(
+        data, shacl_graph=Graph().parse(config.SHAPES_FILE, format="turtle"),
+        ont_graph=Graph().parse(config.ONTOLOGY_FILE, format="turtle"), inference="rdfs", advanced=True)
+    assert not conforms and "different Wikidata item" in text

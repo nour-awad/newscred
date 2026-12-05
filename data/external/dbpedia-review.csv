@@ -1,0 +1,3 @@
+﻿entity,label,class,wikidata,dbpedia,reason,accept
+https://w3id.org/newscred/resource/location/new-york-city,New York City,Location,,http://dbpedia.org/resource/New_York_City,"no Wikidata match: exact-label candidate, check by hand",
+https://w3id.org/newscred/resource/organization/nasa,NASA,Organization,,,no exact-label DBpedia resource of the expected class,

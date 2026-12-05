@@ -1,148 +1,1464 @@
+@prefix dbo: <http://dbpedia.org/ontology/> .
 @prefix nc: <https://w3id.org/newscred/ontology#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://w3id.org/newscred/resource/author/amara-okafor> nc:authorOf <https://w3id.org/newscred/resource/article/a04>,
+<https://w3id.org/newscred/resource/agent/newscred-pipeline> a prov:Agent .
+
+<https://w3id.org/newscred/resource/claim/c18> a prov:Entity,
+        schema:Claim ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:appearance <https://w3id.org/newscred/resource/article/a17> ;
+    schema:text "An open-source AI model achieved the top score on a reasoning benchmark." ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a17> .
+
+<https://w3id.org/newscred/resource/claim/c28> a prov:Entity,
+        schema:Claim ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:appearance <https://w3id.org/newscred/resource/article/a19> ;
+    schema:text "The amendment would require companies to report data breaches within 72 hours." ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a19> .
+
+<https://w3id.org/newscred/resource/claim/c29> a prov:Entity,
+        schema:Claim ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:appearance <https://w3id.org/newscred/resource/article/a11> ;
+    schema:text "Analysts expect oil prices to fall next quarter." ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a11> .
+
+<https://w3id.org/newscred/resource/claim/c30> a prov:Entity,
+        schema:Claim ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:appearance <https://w3id.org/newscred/resource/article/a14> ;
+    schema:text "The new bike lanes will be completed by 2027." ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a14> .
+
+<https://w3id.org/newscred/resource/factcheck/f01> a prov:Entity,
+        schema:ClaimReview ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:author <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    schema:claimReviewed "Cairo metro expansion added three stations." ;
+    schema:datePublished "2026-09-03T12:00:00+00:00"^^xsd:dateTime ;
+    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c01> ;
+    schema:url "https://factlens.example.org/reviews/f01"^^xsd:anyURI ;
+    nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c01> .
+
+<https://w3id.org/newscred/resource/factcheck/f02> a prov:Entity,
+        schema:ClaimReview ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/factchecker/vericheck> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:author <https://w3id.org/newscred/resource/factchecker/vericheck> ;
+    schema:claimReviewed "Flu vaccine uptake in Egypt increased this season." ;
+    schema:datePublished "2026-09-06T12:00:00+00:00"^^xsd:dateTime ;
+    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c02> ;
+    schema:url "https://vericheck.example.org/reviews/f02"^^xsd:anyURI ;
+    nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c02> .
+
+<https://w3id.org/newscred/resource/factcheck/f03> a prov:Entity,
+        schema:ClaimReview ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:author <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    schema:claimReviewed "Aswan solar plants connected to grid." ;
+    schema:datePublished "2026-09-08T12:00:00+00:00"^^xsd:dateTime ;
+    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c03> ;
+    schema:url "https://factlens.example.org/reviews/f03"^^xsd:anyURI ;
+    nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c03> .
+
+<https://w3id.org/newscred/resource/factcheck/f04> a prov:Entity,
+        schema:ClaimReview ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:author <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
+    schema:claimReviewed "EU AI rules classify systems by risk." ;
+    schema:datePublished "2026-09-09T12:00:00+00:00"^^xsd:dateTime ;
+    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c04> ;
+    schema:url "https://claimwatch.example.org/reviews/f04"^^xsd:anyURI ;
+    nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c04> .
+
+<https://w3id.org/newscred/resource/factcheck/f05> a prov:Entity,
+        schema:ClaimReview ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/factchecker/vericheck> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:author <https://w3id.org/newscred/resource/factchecker/vericheck> ;
+    schema:claimReviewed "Hot water every 15 minutes kills flu virus." ;
+    schema:datePublished "2026-09-10T12:00:00+00:00"^^xsd:dateTime ;
+    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c05> ;
+    schema:url "https://vericheck.example.org/reviews/f05"^^xsd:anyURI ;
+    nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c05> .
+
+<https://w3id.org/newscred/resource/factcheck/f06> a prov:Entity,
+        schema:ClaimReview ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:author <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    schema:claimReviewed "WHO recommends hot water as flu cure." ;
+    schema:datePublished "2026-09-10T15:00:00+00:00"^^xsd:dateTime ;
+    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c06> ;
+    schema:url "https://factlens.example.org/reviews/f06"^^xsd:anyURI ;
+    nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c06> .
+
+<https://w3id.org/newscred/resource/factcheck/f07> a prov:Entity,
+        schema:ClaimReview ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/factchecker/checkpoint> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:author <https://w3id.org/newscred/resource/factchecker/checkpoint> ;
+    schema:claimReviewed "Vaccine makes skin magnetic." ;
+    schema:datePublished "2026-09-11T12:00:00+00:00"^^xsd:dateTime ;
+    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c07> ;
+    schema:url "https://checkpoint-review.example.org/reviews/f07"^^xsd:anyURI ;
+    nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c07> .
+
+<https://w3id.org/newscred/resource/factcheck/f08> a prov:Entity,
+        schema:ClaimReview ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/factchecker/vericheck> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:author <https://w3id.org/newscred/resource/factchecker/vericheck> ;
+    schema:claimReviewed "Ransomware disrupted twelve hospitals." ;
+    schema:datePublished "2026-09-12T12:00:00+00:00"^^xsd:dateTime ;
+    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c08> ;
+    schema:url "https://vericheck.example.org/reviews/f08"^^xsd:anyURI ;
+    nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c08> .
+
+<https://w3id.org/newscred/resource/factcheck/f09> a prov:Entity,
+        schema:ClaimReview ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:author <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
+    schema:claimReviewed "Ransomware attack disrupted 12 hospitals." ;
+    schema:datePublished "2026-09-13T12:00:00+00:00"^^xsd:dateTime ;
+    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c08> ;
+    schema:url "https://claimwatch.example.org/reviews/f09"^^xsd:anyURI ;
+    nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c08> .
+
+<https://w3id.org/newscred/resource/factcheck/f10> a prov:Entity,
+        schema:ClaimReview ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:author <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    schema:claimReviewed "Lunar survey mapped ice near south pole." ;
+    schema:datePublished "2026-09-13T12:00:00+00:00"^^xsd:dateTime ;
+    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c09> ;
+    schema:url "https://factlens.example.org/reviews/f10"^^xsd:anyURI ;
+    nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c09> .
+
+<https://w3id.org/newscred/resource/factcheck/f11> a prov:Entity,
+        schema:ClaimReview ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/factchecker/vericheck> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:author <https://w3id.org/newscred/resource/factchecker/vericheck> ;
+    schema:claimReviewed "Coffee prevents all cancers." ;
+    schema:datePublished "2026-09-14T12:00:00+00:00"^^xsd:dateTime ;
+    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c10> ;
+    schema:url "https://vericheck.example.org/reviews/f11"^^xsd:anyURI ;
+    nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c10> .
+
+<https://w3id.org/newscred/resource/factcheck/f12> a prov:Entity,
+        schema:ClaimReview ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:author <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    schema:claimReviewed "Central bank held rates steady." ;
+    schema:datePublished "2026-09-15T12:00:00+00:00"^^xsd:dateTime ;
+    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c11> ;
+    schema:url "https://factlens.example.org/reviews/f12"^^xsd:anyURI ;
+    nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c11> .
+
+<https://w3id.org/newscred/resource/factcheck/f13> a prov:Entity,
+        schema:ClaimReview ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:author <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
+    schema:claimReviewed "Oil demand growth slowing as EV sales rise." ;
+    schema:datePublished "2026-09-16T12:00:00+00:00"^^xsd:dateTime ;
+    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c12> ;
+    schema:url "https://claimwatch.example.org/reviews/f13"^^xsd:anyURI ;
+    nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c12> .
+
+<https://w3id.org/newscred/resource/factcheck/f14> a prov:Entity,
+        schema:ClaimReview ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/factchecker/checkpoint> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:author <https://w3id.org/newscred/resource/factchecker/checkpoint> ;
+    schema:claimReviewed "Election decided before voting." ;
+    schema:datePublished "2026-09-17T12:00:00+00:00"^^xsd:dateTime ;
+    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c13> ;
+    schema:url "https://checkpoint-review.example.org/reviews/f14"^^xsd:anyURI ;
+    nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c13> .
+
+<https://w3id.org/newscred/resource/factcheck/f15> a prov:Entity,
+        schema:ClaimReview ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/factchecker/vericheck> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:author <https://w3id.org/newscred/resource/factchecker/vericheck> ;
+    schema:claimReviewed "5G masts cause headaches." ;
+    schema:datePublished "2026-09-18T12:00:00+00:00"^^xsd:dateTime ;
+    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c14> ;
+    schema:url "https://vericheck.example.org/reviews/f15"^^xsd:anyURI ;
+    nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c14> .
+
+<https://w3id.org/newscred/resource/factcheck/f16> a prov:Entity,
+        schema:ClaimReview ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:author <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
+    schema:claimReviewed "Alexandria council approved bike lanes." ;
+    schema:datePublished "2026-09-19T12:00:00+00:00"^^xsd:dateTime ;
+    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c15> ;
+    schema:url "https://claimwatch.example.org/reviews/f16"^^xsd:anyURI ;
+    nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c15> .
+
+<https://w3id.org/newscred/resource/factcheck/f17> a prov:Entity,
+        schema:ClaimReview ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:author <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    schema:claimReviewed "Mediterranean diet linked to lower heart risk." ;
+    schema:datePublished "2026-09-20T12:00:00+00:00"^^xsd:dateTime ;
+    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c16> ;
+    schema:url "https://factlens.example.org/reviews/f17"^^xsd:anyURI ;
+    nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c16> .
+
+<https://w3id.org/newscred/resource/factcheck/f18> a prov:Entity,
+        schema:ClaimReview ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/factchecker/vericheck> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:author <https://w3id.org/newscred/resource/factchecker/vericheck> ;
+    schema:claimReviewed "Vitamin C megadoses cure colds." ;
+    schema:datePublished "2026-09-21T12:00:00+00:00"^^xsd:dateTime ;
+    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c17> ;
+    schema:url "https://vericheck.example.org/reviews/f18"^^xsd:anyURI ;
+    nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c17> .
+
+<https://w3id.org/newscred/resource/factcheck/f19> a prov:Entity,
+        schema:ClaimReview ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/factchecker/checkpoint> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:author <https://w3id.org/newscred/resource/factchecker/checkpoint> ;
+    schema:claimReviewed "Phishing succeeds because of password reuse." ;
+    schema:datePublished "2026-09-23T12:00:00+00:00"^^xsd:dateTime ;
+    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c19> ;
+    schema:url "https://checkpoint-review.example.org/reviews/f19"^^xsd:anyURI ;
+    nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c19> .
+
+<https://w3id.org/newscred/resource/factcheck/f20> a prov:Entity,
+        schema:ClaimReview ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:author <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    schema:claimReviewed "Southern European cities set heat records." ;
+    schema:datePublished "2026-09-25T12:00:00+00:00"^^xsd:dateTime ;
+    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c21> ;
+    schema:url "https://factlens.example.org/reviews/f20"^^xsd:anyURI ;
+    nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c21> .
+
+<https://w3id.org/newscred/resource/factcheck/f21> a prov:Entity,
+        schema:ClaimReview ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/factchecker/checkpoint> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:author <https://w3id.org/newscred/resource/factchecker/checkpoint> ;
+    schema:claimReviewed "Climate change is a hoax." ;
+    schema:datePublished "2026-09-26T12:00:00+00:00"^^xsd:dateTime ;
+    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c22> ;
+    schema:url "https://checkpoint-review.example.org/reviews/f21"^^xsd:anyURI ;
+    nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c22> .
+
+<https://w3id.org/newscred/resource/factcheck/f22> a prov:Entity,
+        schema:ClaimReview ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:author <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
+    schema:claimReviewed "AU summit put energy access on agenda." ;
+    schema:datePublished "2026-09-27T12:00:00+00:00"^^xsd:dateTime ;
+    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c23> ;
+    schema:url "https://claimwatch.example.org/reviews/f22"^^xsd:anyURI ;
+    nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c23> .
+
+<https://w3id.org/newscred/resource/factcheck/f23> a prov:Entity,
+        schema:ClaimReview ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/factchecker/vericheck> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:author <https://w3id.org/newscred/resource/factchecker/vericheck> ;
+    schema:claimReviewed "Chocolate-only diet melts belly fat." ;
+    schema:datePublished "2026-09-28T12:00:00+00:00"^^xsd:dateTime ;
+    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c24> ;
+    schema:url "https://vericheck.example.org/reviews/f23"^^xsd:anyURI ;
+    nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c24> .
+
+<https://w3id.org/newscred/resource/factcheck/f24> a prov:Entity,
+        schema:ClaimReview ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/factchecker/checkpoint> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:author <https://w3id.org/newscred/resource/factchecker/checkpoint> ;
+    schema:claimReviewed "Ballot boxes filled before polls opened." ;
+    schema:datePublished "2026-09-18T12:00:00+00:00"^^xsd:dateTime ;
+    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c26> ;
+    schema:url "https://checkpoint-review.example.org/reviews/f24"^^xsd:anyURI ;
+    nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c26> .
+
+<https://w3id.org/newscred/resource/factcheck/f25> a prov:Entity,
+        schema:ClaimReview ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:author <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    schema:claimReviewed "Vaccines contain tracking microchips." ;
+    schema:datePublished "2026-09-12T12:00:00+00:00"^^xsd:dateTime ;
+    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c27> ;
+    schema:url "https://factlens.example.org/reviews/f25"^^xsd:anyURI ;
+    nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c27> .
+
+<https://w3id.org/newscred/resource/factcheck/f26> a prov:Entity,
+        schema:ClaimReview ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:author <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
+    schema:claimReviewed "Egypt launched a national programme to train people in AI skills." ;
+    schema:datePublished "2026-09-29T00:00:00+00:00"^^xsd:dateTime ;
+    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c25> ;
+    schema:url "https://claimwatch.example.org/reviews/f26"^^xsd:anyURI ;
+    nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c25> .
+
+<https://w3id.org/newscred/resource/factcheck/f27> a prov:Entity,
+        schema:ClaimReview ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:author <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    schema:claimReviewed "Parliament debated an amendment to the data protection law." ;
+    schema:datePublished "2026-09-24T09:00:00+00:00"^^xsd:dateTime ;
+    schema:itemReviewed <https://w3id.org/newscred/resource/claim/c20> ;
+    schema:url "https://factlens.example.org/reviews/f27"^^xsd:anyURI ;
+    nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c20> .
+
+<https://w3id.org/newscred/resource/user/amira> a prov:Entity ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:inLanguage "ar"^^xsd:language .
+
+<https://w3id.org/newscred/resource/user/nour> a prov:Entity ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:inLanguage "en"^^xsd:language .
+
+<https://w3id.org/newscred/resource/user/omar> a prov:Entity ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:inLanguage "en"^^xsd:language .
+
+<https://w3id.org/newscred/resource/user/sara> a prov:Entity ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:inLanguage "en"^^xsd:language .
+
+<https://w3id.org/newscred/resource/user/youssef> a prov:Entity ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:inLanguage "ar"^^xsd:language .
+
+<https://w3id.org/newscred/resource/assessment/daily-spark--elections> a prov:Entity .
+
+<https://w3id.org/newscred/resource/assessment/daily-spark--health> a prov:Entity .
+
+<https://w3id.org/newscred/resource/assessment/daily-spark--nutrition> a prov:Entity .
+
+<https://w3id.org/newscred/resource/assessment/daily-spark--politics> a prov:Entity .
+
+<https://w3id.org/newscred/resource/assessment/global-brief--economy> a prov:Entity .
+
+<https://w3id.org/newscred/resource/assessment/global-brief--energy> a prov:Entity .
+
+<https://w3id.org/newscred/resource/assessment/global-brief--health> a prov:Entity .
+
+<https://w3id.org/newscred/resource/assessment/global-brief--nutrition> a prov:Entity .
+
+<https://w3id.org/newscred/resource/assessment/global-brief--science> a prov:Entity .
+
+<https://w3id.org/newscred/resource/assessment/global-brief--space> a prov:Entity .
+
+<https://w3id.org/newscred/resource/assessment/meridian-press--artificial-intelligence> a prov:Entity .
+
+<https://w3id.org/newscred/resource/assessment/meridian-press--climate> a prov:Entity .
+
+<https://w3id.org/newscred/resource/assessment/meridian-press--economy> a prov:Entity .
+
+<https://w3id.org/newscred/resource/assessment/meridian-press--energy> a prov:Entity .
+
+<https://w3id.org/newscred/resource/assessment/meridian-press--politics> a prov:Entity .
+
+<https://w3id.org/newscred/resource/assessment/meridian-press--science> a prov:Entity .
+
+<https://w3id.org/newscred/resource/assessment/meridian-press--technology> a prov:Entity .
+
+<https://w3id.org/newscred/resource/assessment/nile-wire--artificial-intelligence> a prov:Entity .
+
+<https://w3id.org/newscred/resource/assessment/nile-wire--cybersecurity> a prov:Entity .
+
+<https://w3id.org/newscred/resource/assessment/nile-wire--economy> a prov:Entity .
+
+<https://w3id.org/newscred/resource/assessment/nile-wire--health> a prov:Entity .
+
+<https://w3id.org/newscred/resource/assessment/nile-wire--politics> a prov:Entity .
+
+<https://w3id.org/newscred/resource/assessment/nile-wire--technology> a prov:Entity .
+
+<https://w3id.org/newscred/resource/assessment/nile-wire--vaccines> a prov:Entity .
+
+<https://w3id.org/newscred/resource/assessment/pharos-health--health> a prov:Entity .
+
+<https://w3id.org/newscred/resource/assessment/pharos-health--nutrition> a prov:Entity .
+
+<https://w3id.org/newscred/resource/assessment/techpulse--cybersecurity> a prov:Entity .
+
+<https://w3id.org/newscred/resource/assessment/techpulse--health> a prov:Entity .
+
+<https://w3id.org/newscred/resource/assessment/techpulse--technology> a prov:Entity .
+
+<https://w3id.org/newscred/resource/assessment/truthline--health> a prov:Entity .
+
+<https://w3id.org/newscred/resource/assessment/truthline--politics> a prov:Entity .
+
+<https://w3id.org/newscred/resource/assessment/truthline--technology> a prov:Entity .
+
+<https://w3id.org/newscred/resource/assessment/viral-feed--climate> a prov:Entity .
+
+<https://w3id.org/newscred/resource/assessment/viral-feed--health> a prov:Entity .
+
+<https://w3id.org/newscred/resource/assessment/viral-feed--science> a prov:Entity .
+
+<https://w3id.org/newscred/resource/assessment/viral-feed--vaccines> a prov:Entity .
+
+<https://w3id.org/newscred/resource/location/addis-ababa> a dbo:City,
+        dbo:Location,
+        dbo:Place,
+        dbo:PopulatedPlace,
+        dbo:Settlement,
+        schema:Place,
+        nc:Entity ;
+    dbo:country <https://w3id.org/newscred/resource/location/ethiopia> ;
+    schema:containedInPlace <https://w3id.org/newscred/resource/location/africa>,
+        <https://w3id.org/newscred/resource/location/ethiopia> ;
+    nc:locatedIn <https://w3id.org/newscred/resource/location/africa> .
+
+<https://w3id.org/newscred/resource/location/aswan> a dbo:City,
+        dbo:Location,
+        dbo:Place,
+        dbo:PopulatedPlace,
+        dbo:Settlement,
+        schema:Place,
+        nc:Entity ;
+    dbo:country <https://w3id.org/newscred/resource/location/egypt> ;
+    dbo:populationTotal "401890"^^xsd:nonNegativeInteger ;
+    schema:containedInPlace <https://w3id.org/newscred/resource/location/africa>,
+        <https://w3id.org/newscred/resource/location/egypt> ;
+    nc:locatedIn <https://w3id.org/newscred/resource/location/africa> .
+
+<https://w3id.org/newscred/resource/location/berlin> a dbo:City,
+        dbo:Location,
+        dbo:Place,
+        dbo:PopulatedPlace,
+        dbo:Settlement,
+        schema:Place,
+        nc:Entity ;
+    dbo:country <https://w3id.org/newscred/resource/location/germany> ;
+    dbo:populationTotal "3596999"^^xsd:nonNegativeInteger ;
+    schema:containedInPlace <https://w3id.org/newscred/resource/location/europe>,
+        <https://w3id.org/newscred/resource/location/germany> ;
+    nc:locatedIn <https://w3id.org/newscred/resource/location/europe> .
+
+<https://w3id.org/newscred/resource/location/giza> a dbo:City,
+        dbo:Location,
+        dbo:Place,
+        dbo:PopulatedPlace,
+        dbo:Settlement,
+        schema:Place,
+        nc:Entity ;
+    dbo:country <https://w3id.org/newscred/resource/location/egypt> ;
+    dbo:populationTotal "4458135"^^xsd:nonNegativeInteger ;
+    schema:containedInPlace <https://w3id.org/newscred/resource/location/africa>,
+        <https://w3id.org/newscred/resource/location/egypt> ;
+    nc:locatedIn <https://w3id.org/newscred/resource/location/africa> .
+
+<https://w3id.org/newscred/resource/location/london> a dbo:City,
+        dbo:Location,
+        dbo:Place,
+        dbo:PopulatedPlace,
+        dbo:Settlement,
+        schema:Place,
+        nc:Entity ;
+    dbo:country <https://w3id.org/newscred/resource/location/united-kingdom> ;
+    dbo:populationTotal "9841000"^^xsd:nonNegativeInteger ;
+    schema:containedInPlace <https://w3id.org/newscred/resource/location/europe>,
+        <https://w3id.org/newscred/resource/location/united-kingdom> ;
+    nc:locatedIn <https://w3id.org/newscred/resource/location/europe> .
+
+<https://w3id.org/newscred/resource/location/new-york-city> a dbo:Place,
+        schema:Place,
+        nc:Entity ;
+    schema:containedInPlace <https://w3id.org/newscred/resource/location/north-america>,
+        <https://w3id.org/newscred/resource/location/united-states> ;
+    nc:locatedIn <https://w3id.org/newscred/resource/location/north-america> .
+
+<https://w3id.org/newscred/resource/organization/african-union> a dbo:Organisation,
+        schema:Organization,
+        nc:Entity ;
+    dbo:populationTotal "1549867579"^^xsd:nonNegativeInteger .
+
+<https://w3id.org/newscred/resource/organization/central-bank-of-egypt> a dbo:Organisation,
+        schema:Organization,
+        nc:Entity .
+
+<https://w3id.org/newscred/resource/organization/european-union> a dbo:Organisation,
+        schema:Organization,
+        nc:Entity ;
+    dbo:populationTotal "449206579"^^xsd:nonNegativeInteger .
+
+<https://w3id.org/newscred/resource/organization/nasa> a dbo:Organisation,
+        schema:Organization,
+        nc:Entity .
+
+<https://w3id.org/newscred/resource/author/lukas-weber> a prov:Agent,
+        prov:Entity ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    nc:authorOf <https://w3id.org/newscred/resource/article/a07> .
+
+<https://w3id.org/newscred/resource/claim/c01> a prov:Entity,
+        schema:Claim,
+        nc:CheckedClaim,
+        nc:SupportedClaim ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:appearance <https://w3id.org/newscred/resource/article/a01> ;
+    schema:text "The metro expansion added three new stations in Cairo." ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a01> .
+
+<https://w3id.org/newscred/resource/claim/c02> a prov:Entity,
+        schema:Claim,
+        nc:CheckedClaim,
+        nc:SupportedClaim ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:appearance <https://w3id.org/newscred/resource/article/a02> ;
+    schema:text "Influenza vaccine uptake in Egypt rose compared with the previous season." ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a02> .
+
+<https://w3id.org/newscred/resource/claim/c03> a prov:Entity,
+        schema:Claim,
+        nc:CheckedClaim,
+        nc:SupportedClaim ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:appearance <https://w3id.org/newscred/resource/article/a03> ;
+    schema:text "New solar plants near Aswan were connected to the national grid this month." ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a03> .
+
+<https://w3id.org/newscred/resource/claim/c04> a prov:Entity,
+        schema:Claim,
+        nc:CheckedClaim,
+        nc:SupportedClaim ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:appearance <https://w3id.org/newscred/resource/article/a04> ;
+    schema:text "The European Union has adopted rules that classify AI systems by risk level." ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a04> .
+
+<https://w3id.org/newscred/resource/claim/c05> a prov:Entity,
+        schema:Claim,
+        nc:CheckedClaim,
+        nc:DisputedClaim ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:appearance <https://w3id.org/newscred/resource/article/a05> ;
+    schema:text "Drinking hot water every 15 minutes kills the influenza virus." ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a05> .
+
+<https://w3id.org/newscred/resource/claim/c06> a prov:Entity,
+        schema:Claim,
+        nc:CheckedClaim,
+        nc:DisputedClaim ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:appearance <https://w3id.org/newscred/resource/article/a05> ;
+    schema:text "The World Health Organization recommends hot water as an influenza cure." ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a05> .
+
+<https://w3id.org/newscred/resource/claim/c07> a prov:Entity,
+        schema:Claim,
+        nc:CheckedClaim,
+        nc:DisputedClaim ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:appearance <https://w3id.org/newscred/resource/article/a06> ;
+    schema:text "The new vaccine makes people's skin magnetic." ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a06> .
+
+<https://w3id.org/newscred/resource/claim/c09> a prov:Entity,
+        schema:Claim,
+        nc:CheckedClaim,
+        nc:SupportedClaim ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:appearance <https://w3id.org/newscred/resource/article/a08> ;
+    schema:text "A lunar survey mapped water-ice deposits near the Moon's south pole." ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a08> .
+
+<https://w3id.org/newscred/resource/claim/c10> a prov:Entity,
+        schema:Claim,
+        nc:CheckedClaim,
+        nc:DisputedClaim ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:appearance <https://w3id.org/newscred/resource/article/a09> ;
+    schema:text "Drinking coffee prevents all types of cancer." ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a09> .
+
+<https://w3id.org/newscred/resource/claim/c11> a prov:Entity,
+        schema:Claim,
+        nc:CheckedClaim,
+        nc:SupportedClaim ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:appearance <https://w3id.org/newscred/resource/article/a10> ;
+    schema:text "The central bank kept its key interest rates unchanged." ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a10> .
+
+<https://w3id.org/newscred/resource/claim/c12> a prov:Entity,
+        schema:Claim,
+        nc:CheckedClaim,
+        nc:SupportedClaim ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:appearance <https://w3id.org/newscred/resource/article/a11> ;
+    schema:text "Global oil demand growth is slowing as electric vehicle sales rise." ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a11> .
+
+<https://w3id.org/newscred/resource/claim/c13> a prov:Entity,
+        schema:Claim,
+        nc:CheckedClaim,
+        nc:DisputedClaim ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:appearance <https://w3id.org/newscred/resource/article/a12> ;
+    schema:text "The election result was decided before any votes were cast." ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a12> .
+
+<https://w3id.org/newscred/resource/claim/c14> a prov:Entity,
+        schema:Claim,
+        nc:CheckedClaim,
+        nc:DisputedClaim ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:appearance <https://w3id.org/newscred/resource/article/a13> ;
+    schema:text "Living near 5G masts causes chronic headaches." ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a13> .
+
+<https://w3id.org/newscred/resource/claim/c15> a prov:Entity,
+        schema:Claim,
+        nc:CheckedClaim,
+        nc:SupportedClaim ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:appearance <https://w3id.org/newscred/resource/article/a14> ;
+    schema:text "The Alexandria city council approved new bike lanes." ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a14> .
+
+<https://w3id.org/newscred/resource/claim/c16> a prov:Entity,
+        schema:Claim,
+        nc:CheckedClaim,
+        nc:SupportedClaim ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:appearance <https://w3id.org/newscred/resource/article/a15> ;
+    schema:text "A Mediterranean diet is associated with lower risk of heart disease." ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a15> .
+
+<https://w3id.org/newscred/resource/claim/c17> a prov:Entity,
+        schema:Claim,
+        nc:CheckedClaim,
+        nc:DisputedClaim ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:appearance <https://w3id.org/newscred/resource/article/a16> ;
+    schema:text "Taking megadoses of vitamin C cures the common cold." ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a16> .
+
+<https://w3id.org/newscred/resource/claim/c19> a prov:Entity,
+        schema:Claim,
+        nc:CheckedClaim ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:appearance <https://w3id.org/newscred/resource/article/a18> ;
+    schema:text "Most phishing attacks succeed because users reuse passwords." ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a18> .
+
+<https://w3id.org/newscred/resource/claim/c20> a prov:Entity,
+        schema:Claim,
+        nc:CheckedClaim,
+        nc:SupportedClaim ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:appearance <https://w3id.org/newscred/resource/article/a19> ;
+    schema:text "Parliament debated an amendment to the data protection law." ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a19> .
+
+<https://w3id.org/newscred/resource/claim/c21> a prov:Entity,
+        schema:Claim,
+        nc:CheckedClaim,
+        nc:SupportedClaim ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:appearance <https://w3id.org/newscred/resource/article/a20> ;
+    schema:text "Several southern European cities recorded their highest temperatures on record." ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a20> .
+
+<https://w3id.org/newscred/resource/claim/c22> a prov:Entity,
+        schema:Claim,
+        nc:CheckedClaim,
+        nc:DisputedClaim ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:appearance <https://w3id.org/newscred/resource/article/a21> ;
+    schema:text "Climate change is a hoax invented by scientists." ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a21> .
+
+<https://w3id.org/newscred/resource/claim/c23> a prov:Entity,
+        schema:Claim,
+        nc:CheckedClaim,
+        nc:SupportedClaim ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:appearance <https://w3id.org/newscred/resource/article/a22> ;
+    schema:text "The African Union summit placed energy access on its agenda." ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a22> .
+
+<https://w3id.org/newscred/resource/claim/c24> a prov:Entity,
+        schema:Claim,
+        nc:CheckedClaim,
+        nc:DisputedClaim ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:appearance <https://w3id.org/newscred/resource/article/a23> ;
+    schema:text "Eating only chocolate makes belly fat disappear." ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a23> .
+
+<https://w3id.org/newscred/resource/claim/c25> a prov:Entity,
+        schema:Claim,
+        nc:CheckedClaim,
+        nc:SupportedClaim ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:appearance <https://w3id.org/newscred/resource/article/a24> ;
+    schema:text "Egypt launched a national programme to train people in AI skills." ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a24> .
+
+<https://w3id.org/newscred/resource/claim/c26> a prov:Entity,
+        schema:Claim,
+        nc:CheckedClaim ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:appearance <https://w3id.org/newscred/resource/article/a12> ;
+    schema:text "Ballot boxes were filled before polling stations opened." ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a12> .
+
+<https://w3id.org/newscred/resource/claim/c27> a prov:Entity,
+        schema:Claim,
+        nc:CheckedClaim,
+        nc:DisputedClaim ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:appearance <https://w3id.org/newscred/resource/article/a06> ;
+    schema:text "Vaccine ingredients include tracking microchips." ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a06> .
+
+<https://w3id.org/newscred/resource/location/alexandria> a dbo:City,
+        dbo:Location,
+        dbo:Place,
+        dbo:PopulatedPlace,
+        dbo:Settlement,
+        schema:Place,
+        nc:Entity ;
+    dbo:country <https://w3id.org/newscred/resource/location/egypt> ;
+    schema:containedInPlace <https://w3id.org/newscred/resource/location/africa>,
+        <https://w3id.org/newscred/resource/location/egypt> ;
+    nc:locatedIn <https://w3id.org/newscred/resource/location/africa> .
+
+<https://w3id.org/newscred/resource/location/cairo> a dbo:City,
+        dbo:Location,
+        dbo:Place,
+        dbo:PopulatedPlace,
+        dbo:Settlement,
+        schema:Place,
+        nc:Entity ;
+    dbo:country <https://w3id.org/newscred/resource/location/egypt> ;
+    dbo:populationTotal "9801536"^^xsd:nonNegativeInteger ;
+    schema:containedInPlace <https://w3id.org/newscred/resource/location/africa>,
+        <https://w3id.org/newscred/resource/location/egypt> ;
+    nc:locatedIn <https://w3id.org/newscred/resource/location/africa> .
+
+<https://w3id.org/newscred/resource/location/ethiopia> a dbo:Country,
+        dbo:Location,
+        dbo:Place,
+        dbo:PopulatedPlace,
+        schema:Place,
+        nc:Entity ;
+    dbo:populationTotal "109499000"^^xsd:nonNegativeInteger ;
+    schema:containedInPlace <https://w3id.org/newscred/resource/location/africa> .
+
+<https://w3id.org/newscred/resource/organization/iea> a dbo:Agent,
+        dbo:Organisation,
+        schema:Organization,
+        nc:Entity .
+
+<https://w3id.org/newscred/resource/organization/who> a dbo:Agent,
+        dbo:Organisation,
+        schema:Organization,
+        nc:Entity .
+
+<https://w3id.org/newscred/resource/person/karim-adel> a dbo:Person,
+        prov:Entity,
+        schema:Person,
+        nc:Entity ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
+
+<https://w3id.org/newscred/resource/person/laila-mansour> a dbo:Person,
+        prov:Entity,
+        schema:Person,
+        nc:Entity ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
+
+<https://w3id.org/newscred/resource/location/united-states> a dbo:Country,
+        dbo:Location,
+        dbo:Place,
+        dbo:PopulatedPlace,
+        schema:Place,
+        nc:Entity ;
+    dbo:populationTotal "340110988"^^xsd:nonNegativeInteger ;
+    schema:containedInPlace <https://w3id.org/newscred/resource/location/north-america> .
+
+<https://w3id.org/newscred/resource/article/a01> a prov:Entity,
+        schema:NewsArticle,
+        nc:Article,
+        nc:FactCheckedArticle,
+        nc:TrustedSourceArticle ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/author/hana-farouk>,
+        <https://w3id.org/newscred/resource/source/nile-wire> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:about <https://w3id.org/newscred/resource/topic/economy> ;
+    schema:author <https://w3id.org/newscred/resource/author/hana-farouk> ;
+    schema:datePublished "2026-09-02T08:30:00+00:00"^^xsd:dateTime ;
+    schema:headline "Cairo metro expansion opens three new stations" ;
+    schema:inLanguage "en"^^xsd:language ;
+    schema:mentions <https://w3id.org/newscred/resource/location/cairo>,
+        <https://w3id.org/newscred/resource/location/egypt> ;
+    schema:publisher <https://w3id.org/newscred/resource/source/nile-wire> ;
+    schema:url "https://nile-wire.example.org/articles/a01"^^xsd:anyURI ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/economy> .
+
+<https://w3id.org/newscred/resource/article/a02> a prov:Entity,
+        schema:NewsArticle,
+        nc:Article,
+        nc:FactCheckedArticle,
+        nc:TrustedSourceArticle ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/author/tarek-samir>,
+        <https://w3id.org/newscred/resource/source/nile-wire> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:about <https://w3id.org/newscred/resource/topic/vaccines> ;
+    schema:author <https://w3id.org/newscred/resource/author/tarek-samir> ;
+    schema:datePublished "2026-09-05T10:00:00+00:00"^^xsd:dateTime ;
+    schema:headline "Seasonal influenza vaccine uptake rises in Egypt" ;
+    schema:inLanguage "en"^^xsd:language ;
+    schema:mentions <https://w3id.org/newscred/resource/location/egypt>,
+        <https://w3id.org/newscred/resource/organization/who> ;
+    schema:publisher <https://w3id.org/newscred/resource/source/nile-wire> ;
+    schema:url "https://nile-wire.example.org/articles/a02"^^xsd:anyURI ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/vericheck> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/health>,
+        <https://w3id.org/newscred/resource/topic/vaccines> .
+
+<https://w3id.org/newscred/resource/article/a03> a prov:Entity,
+        schema:NewsArticle,
+        nc:Article,
+        nc:FactCheckedArticle,
+        nc:TrustedSourceArticle ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/author/eleanor-hughes>,
+        <https://w3id.org/newscred/resource/source/meridian-press> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:about <https://w3id.org/newscred/resource/topic/climate>,
+        <https://w3id.org/newscred/resource/topic/energy> ;
+    schema:author <https://w3id.org/newscred/resource/author/eleanor-hughes> ;
+    schema:datePublished "2026-09-07T07:15:00+00:00"^^xsd:dateTime ;
+    schema:headline "Solar capacity in Aswan grows as new plants connect to the grid" ;
+    schema:inLanguage "en"^^xsd:language ;
+    schema:mentions <https://w3id.org/newscred/resource/location/aswan>,
+        <https://w3id.org/newscred/resource/location/egypt>,
+        <https://w3id.org/newscred/resource/organization/iea> ;
+    schema:publisher <https://w3id.org/newscred/resource/source/meridian-press> ;
+    schema:url "https://meridian-press.example.org/articles/a03"^^xsd:anyURI ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/climate>,
+        <https://w3id.org/newscred/resource/topic/economy>,
+        <https://w3id.org/newscred/resource/topic/energy>,
+        <https://w3id.org/newscred/resource/topic/science> .
+
+<https://w3id.org/newscred/resource/article/a04> a prov:Entity,
+        schema:NewsArticle,
+        nc:Article,
+        nc:FactCheckedArticle,
+        nc:TrustedSourceArticle ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/author/amara-okafor>,
+        <https://w3id.org/newscred/resource/source/meridian-press> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:about <https://w3id.org/newscred/resource/topic/artificial-intelligence>,
+        <https://w3id.org/newscred/resource/topic/politics> ;
+    schema:author <https://w3id.org/newscred/resource/author/amara-okafor> ;
+    schema:datePublished "2026-09-08T12:00:00+00:00"^^xsd:dateTime ;
+    schema:headline "Opinion: AI regulation needs real public oversight" ;
+    schema:inLanguage "en"^^xsd:language ;
+    schema:mentions <https://w3id.org/newscred/resource/organization/european-union> ;
+    schema:publisher <https://w3id.org/newscred/resource/source/meridian-press> ;
+    schema:url "https://meridian-press.example.org/articles/a04"^^xsd:anyURI ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/artificial-intelligence>,
+        <https://w3id.org/newscred/resource/topic/politics>,
+        <https://w3id.org/newscred/resource/topic/technology> .
+
+<https://w3id.org/newscred/resource/article/a07> a prov:Entity,
+        schema:NewsArticle,
+        nc:Article,
+        nc:ContestedArticle,
+        nc:FactCheckedArticle,
+        nc:FlaggedArticle,
+        nc:TrustedSourceArticle ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/author/lukas-weber>,
+        <https://w3id.org/newscred/resource/source/techpulse> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:about <https://w3id.org/newscred/resource/topic/cybersecurity>,
+        <https://w3id.org/newscred/resource/topic/health> ;
+    schema:author <https://w3id.org/newscred/resource/author/lukas-weber> ;
+    schema:datePublished "2026-09-11T09:40:00+00:00"^^xsd:dateTime ;
+    schema:headline "Ransomware attack disrupts regional hospital systems" ;
+    schema:inLanguage "en"^^xsd:language ;
+    schema:mentions <https://w3id.org/newscred/resource/location/germany> ;
+    schema:publisher <https://w3id.org/newscred/resource/source/techpulse> ;
+    schema:url "https://techpulse.example.org/articles/a07"^^xsd:anyURI ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/claimwatch>,
+        <https://w3id.org/newscred/resource/factchecker/vericheck> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/cybersecurity>,
+        <https://w3id.org/newscred/resource/topic/health>,
+        <https://w3id.org/newscred/resource/topic/technology> .
+
+<https://w3id.org/newscred/resource/article/a08> a prov:Entity,
+        schema:NewsArticle,
+        nc:Article,
+        nc:FactCheckedArticle,
+        nc:TrustedSourceArticle ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/author/daniel-ruiz>,
+        <https://w3id.org/newscred/resource/source/global-brief> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:about <https://w3id.org/newscred/resource/topic/space> ;
+    schema:author <https://w3id.org/newscred/resource/author/daniel-ruiz> ;
+    schema:datePublished "2026-09-12T14:00:00+00:00"^^xsd:dateTime ;
+    schema:headline "Lunar south pole ice deposits mapped in new survey" ;
+    schema:inLanguage "en"^^xsd:language ;
+    schema:mentions <https://w3id.org/newscred/resource/organization/nasa> ;
+    schema:publisher <https://w3id.org/newscred/resource/source/global-brief> ;
+    schema:url "https://global-brief.example.org/articles/a08"^^xsd:anyURI ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/science>,
+        <https://w3id.org/newscred/resource/topic/space> .
+
+<https://w3id.org/newscred/resource/article/a09> a prov:Entity,
+        schema:NewsArticle,
+        nc:Article,
+        nc:FactCheckedArticle,
+        nc:FlaggedArticle,
+        nc:TrustedSourceArticle ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/author/grace-lin>,
+        <https://w3id.org/newscred/resource/source/global-brief> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:about <https://w3id.org/newscred/resource/topic/nutrition> ;
+    schema:author <https://w3id.org/newscred/resource/author/grace-lin> ;
+    schema:datePublished "2026-09-13T11:30:00+00:00"^^xsd:dateTime ;
+    schema:headline "Study says coffee prevents all cancers" ;
+    schema:inLanguage "en"^^xsd:language ;
+    schema:publisher <https://w3id.org/newscred/resource/source/global-brief> ;
+    schema:url "https://global-brief.example.org/articles/a09"^^xsd:anyURI ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/vericheck> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/health>,
+        <https://w3id.org/newscred/resource/topic/nutrition> .
+
+<https://w3id.org/newscred/resource/article/a10> a prov:Entity,
+        schema:NewsArticle,
+        nc:Article,
+        nc:FactCheckedArticle,
+        nc:TrustedSourceArticle ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/author/daniel-ruiz>,
+        <https://w3id.org/newscred/resource/source/global-brief> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:about <https://w3id.org/newscred/resource/topic/economy> ;
+    schema:author <https://w3id.org/newscred/resource/author/daniel-ruiz> ;
+    schema:datePublished "2026-09-14T16:10:00+00:00"^^xsd:dateTime ;
+    schema:headline "Central bank holds key interest rates steady" ;
+    schema:inLanguage "en"^^xsd:language ;
+    schema:mentions <https://w3id.org/newscred/resource/location/egypt>,
+        <https://w3id.org/newscred/resource/organization/central-bank-of-egypt> ;
+    schema:publisher <https://w3id.org/newscred/resource/source/global-brief> ;
+    schema:url "https://global-brief.example.org/articles/a10"^^xsd:anyURI ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/economy> .
+
+<https://w3id.org/newscred/resource/article/a13> a prov:Entity,
+        schema:NewsArticle,
+        nc:Article,
+        nc:FactCheckedArticle,
+        nc:FlaggedArticle,
+        nc:TrustedSourceArticle ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/author/truthline-healthwatch>,
+        <https://w3id.org/newscred/resource/source/truthline> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:about <https://w3id.org/newscred/resource/topic/health>,
+        <https://w3id.org/newscred/resource/topic/technology> ;
+    schema:author <https://w3id.org/newscred/resource/author/truthline-healthwatch> ;
+    schema:datePublished "2026-09-17T13:25:00+00:00"^^xsd:dateTime ;
+    schema:headline "Post links 5G masts to headaches" ;
+    schema:inLanguage "en"^^xsd:language ;
+    schema:publisher <https://w3id.org/newscred/resource/source/truthline> ;
+    schema:url "https://truthline.example.org/articles/a13"^^xsd:anyURI ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/vericheck> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/health>,
+        <https://w3id.org/newscred/resource/topic/technology> .
+
+<https://w3id.org/newscred/resource/article/a15> a prov:Entity,
+        schema:NewsArticle,
+        nc:Article,
+        nc:FactCheckedArticle,
+        nc:TrustedSourceArticle ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/author/mona-adel>,
+        <https://w3id.org/newscred/resource/source/pharos-health> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:about <https://w3id.org/newscred/resource/topic/nutrition> ;
+    schema:author <https://w3id.org/newscred/resource/author/mona-adel> ;
+    schema:datePublished "2026-09-19T09:00:00+00:00"^^xsd:dateTime ;
+    schema:headline "Mediterranean diet linked to lower heart risk" ;
+    schema:inLanguage "en"^^xsd:language ;
+    schema:mentions <https://w3id.org/newscred/resource/person/laila-mansour> ;
+    schema:publisher <https://w3id.org/newscred/resource/source/pharos-health> ;
+    schema:url "https://pharos-health.example.org/articles/a15"^^xsd:anyURI ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/health>,
+        <https://w3id.org/newscred/resource/topic/nutrition> .
+
+<https://w3id.org/newscred/resource/article/a16> a prov:Entity,
+        schema:NewsArticle,
+        nc:Article,
+        nc:FactCheckedArticle,
+        nc:FlaggedArticle,
+        nc:TrustedSourceArticle ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/author/mona-adel>,
+        <https://w3id.org/newscred/resource/source/pharos-health> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:about <https://w3id.org/newscred/resource/topic/nutrition> ;
+    schema:author <https://w3id.org/newscred/resource/author/mona-adel> ;
+    schema:datePublished "2026-09-20T15:30:00+00:00"^^xsd:dateTime ;
+    schema:headline "Vitamin C megadoses said to cure the common cold" ;
+    schema:inLanguage "en"^^xsd:language ;
+    schema:mentions <https://w3id.org/newscred/resource/person/laila-mansour> ;
+    schema:publisher <https://w3id.org/newscred/resource/source/pharos-health> ;
+    schema:url "https://pharos-health.example.org/articles/a16"^^xsd:anyURI ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/vericheck> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/health>,
+        <https://w3id.org/newscred/resource/topic/nutrition> .
+
+<https://w3id.org/newscred/resource/article/a17> a prov:Entity,
+        schema:NewsArticle,
+        nc:Article,
+        nc:TrustedSourceArticle ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/author/sophie-brandt>,
+        <https://w3id.org/newscred/resource/source/techpulse> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:about <https://w3id.org/newscred/resource/topic/artificial-intelligence> ;
+    schema:author <https://w3id.org/newscred/resource/author/sophie-brandt> ;
+    schema:datePublished "2026-09-21T12:45:00+00:00"^^xsd:dateTime ;
+    schema:headline "Open-source AI model tops reasoning benchmark" ;
+    schema:inLanguage "en"^^xsd:language ;
+    schema:publisher <https://w3id.org/newscred/resource/source/techpulse> ;
+    schema:url "https://techpulse.example.org/articles/a17"^^xsd:anyURI ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/artificial-intelligence>,
+        <https://w3id.org/newscred/resource/topic/technology> .
+
+<https://w3id.org/newscred/resource/article/a18> a prov:Entity,
+        schema:NewsArticle,
+        nc:Article,
+        nc:FactCheckedArticle,
+        nc:TrustedSourceArticle ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/author/sophie-brandt>,
+        <https://w3id.org/newscred/resource/source/techpulse> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:about <https://w3id.org/newscred/resource/topic/cybersecurity> ;
+    schema:author <https://w3id.org/newscred/resource/author/sophie-brandt> ;
+    schema:datePublished "2026-09-22T08:50:00+00:00"^^xsd:dateTime ;
+    schema:headline "Password managers and phishing: what the risks really are" ;
+    schema:inLanguage "en"^^xsd:language ;
+    schema:publisher <https://w3id.org/newscred/resource/source/techpulse> ;
+    schema:url "https://techpulse.example.org/articles/a18"^^xsd:anyURI ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/checkpoint> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/cybersecurity>,
+        <https://w3id.org/newscred/resource/topic/technology> .
+
+<https://w3id.org/newscred/resource/article/a20> a prov:Entity,
+        schema:NewsArticle,
+        nc:Article,
+        nc:FactCheckedArticle,
+        nc:TrustedSourceArticle ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/author/eleanor-hughes>,
+        <https://w3id.org/newscred/resource/source/meridian-press> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:about <https://w3id.org/newscred/resource/topic/climate> ;
+    schema:author <https://w3id.org/newscred/resource/author/eleanor-hughes> ;
+    schema:datePublished "2026-09-24T06:30:00+00:00"^^xsd:dateTime ;
+    schema:headline "Heat records broken across southern Europe" ;
+    schema:inLanguage "en"^^xsd:language ;
+    schema:mentions <https://w3id.org/newscred/resource/location/europe> ;
+    schema:publisher <https://w3id.org/newscred/resource/source/meridian-press> ;
+    schema:url "https://meridian-press.example.org/articles/a20"^^xsd:anyURI ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/climate>,
+        <https://w3id.org/newscred/resource/topic/science> .
+
+<https://w3id.org/newscred/resource/article/a21> a prov:Entity,
+        schema:NewsArticle,
+        nc:Article,
+        nc:FactCheckedArticle,
+        nc:FlaggedArticle,
+        nc:LowTrustArticle ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/author/viralfeed-newsdrop>,
+        <https://w3id.org/newscred/resource/source/viral-feed> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:about <https://w3id.org/newscred/resource/topic/climate> ;
+    schema:author <https://w3id.org/newscred/resource/author/viralfeed-newsdrop> ;
+    schema:datePublished "2026-09-25T22:10:00+00:00"^^xsd:dateTime ;
+    schema:headline "Post calls climate change a hoax invented by scientists" ;
+    schema:inLanguage "en"^^xsd:language ;
+    schema:publisher <https://w3id.org/newscred/resource/source/viral-feed> ;
+    schema:url "https://viral-feed.example.org/articles/a21"^^xsd:anyURI ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/checkpoint> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/climate>,
+        <https://w3id.org/newscred/resource/topic/science> .
+
+<https://w3id.org/newscred/resource/article/a22> a prov:Entity,
+        schema:NewsArticle,
+        nc:Article,
+        nc:FactCheckedArticle,
+        nc:TrustedSourceArticle ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/author/amara-okafor>,
+        <https://w3id.org/newscred/resource/source/meridian-press> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:about <https://w3id.org/newscred/resource/topic/energy>,
+        <https://w3id.org/newscred/resource/topic/politics> ;
+    schema:author <https://w3id.org/newscred/resource/author/amara-okafor> ;
+    schema:datePublished "2026-09-26T09:15:00+00:00"^^xsd:dateTime ;
+    schema:headline "African Union summit puts energy access on the agenda" ;
+    schema:inLanguage "en"^^xsd:language ;
+    schema:mentions <https://w3id.org/newscred/resource/location/addis-ababa>,
+        <https://w3id.org/newscred/resource/organization/african-union> ;
+    schema:publisher <https://w3id.org/newscred/resource/source/meridian-press> ;
+    schema:url "https://meridian-press.example.org/articles/a22"^^xsd:anyURI ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/economy>,
+        <https://w3id.org/newscred/resource/topic/energy>,
+        <https://w3id.org/newscred/resource/topic/politics> .
+
+<https://w3id.org/newscred/resource/article/a23> a prov:Entity,
+        schema:NewsArticle,
+        nc:Article,
+        nc:FactCheckedArticle,
+        nc:FlaggedArticle,
+        nc:LowTrustArticle ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/author/rami-nabil>,
+        <https://w3id.org/newscred/resource/source/daily-spark> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:about <https://w3id.org/newscred/resource/topic/nutrition> ;
+    schema:author <https://w3id.org/newscred/resource/author/rami-nabil> ;
+    schema:datePublished "2026-09-27T17:00:00+00:00"^^xsd:dateTime ;
+    schema:headline "Chocolate-only diet said to melt belly fat" ;
+    schema:inLanguage "en"^^xsd:language ;
+    schema:publisher <https://w3id.org/newscred/resource/source/daily-spark> ;
+    schema:url "https://daily-spark.example.org/articles/a23"^^xsd:anyURI ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/vericheck> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/health>,
+        <https://w3id.org/newscred/resource/topic/nutrition> .
+
+<https://w3id.org/newscred/resource/article/a24> a prov:Entity,
+        schema:NewsArticle,
+        nc:Article,
+        nc:FactCheckedArticle,
+        nc:TrustedSourceArticle ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/author/tarek-samir>,
+        <https://w3id.org/newscred/resource/source/nile-wire> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:about <https://w3id.org/newscred/resource/topic/artificial-intelligence> ;
+    schema:author <https://w3id.org/newscred/resource/author/tarek-samir> ;
+    schema:datePublished "2026-09-28T10:30:00+00:00"^^xsd:dateTime ;
+    schema:headline "Egypt launches national AI skills programme" ;
+    schema:inLanguage "en"^^xsd:language ;
+    schema:mentions <https://w3id.org/newscred/resource/location/egypt> ;
+    schema:publisher <https://w3id.org/newscred/resource/source/nile-wire> ;
+    schema:url "https://nile-wire.example.org/articles/a24"^^xsd:anyURI ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/artificial-intelligence>,
+        <https://w3id.org/newscred/resource/topic/technology> .
+
+<https://w3id.org/newscred/resource/author/amara-okafor> a prov:Agent,
+        prov:Entity ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    nc:authorOf <https://w3id.org/newscred/resource/article/a04>,
         <https://w3id.org/newscred/resource/article/a22> .
 
-<https://w3id.org/newscred/resource/author/daniel-ruiz> nc:authorOf <https://w3id.org/newscred/resource/article/a08>,
+<https://w3id.org/newscred/resource/author/daniel-ruiz> a prov:Agent,
+        prov:Entity ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    nc:authorOf <https://w3id.org/newscred/resource/article/a08>,
         <https://w3id.org/newscred/resource/article/a10> .
 
-<https://w3id.org/newscred/resource/author/eleanor-hughes> nc:authorOf <https://w3id.org/newscred/resource/article/a03>,
+<https://w3id.org/newscred/resource/author/eleanor-hughes> a prov:Agent,
+        prov:Entity ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    nc:authorOf <https://w3id.org/newscred/resource/article/a03>,
         <https://w3id.org/newscred/resource/article/a20> .
 
-<https://w3id.org/newscred/resource/author/grace-lin> nc:authorOf <https://w3id.org/newscred/resource/article/a09>,
+<https://w3id.org/newscred/resource/author/grace-lin> a prov:Agent,
+        prov:Entity ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    nc:authorOf <https://w3id.org/newscred/resource/article/a09>,
         <https://w3id.org/newscred/resource/article/a11> .
 
-<https://w3id.org/newscred/resource/author/hana-farouk> nc:authorOf <https://w3id.org/newscred/resource/article/a01>,
+<https://w3id.org/newscred/resource/author/hana-farouk> a prov:Agent,
+        prov:Entity ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    nc:authorOf <https://w3id.org/newscred/resource/article/a01>,
         <https://w3id.org/newscred/resource/article/a19> .
 
-<https://w3id.org/newscred/resource/author/lukas-weber> nc:authorOf <https://w3id.org/newscred/resource/article/a07> .
-
-<https://w3id.org/newscred/resource/author/mona-adel> nc:authorOf <https://w3id.org/newscred/resource/article/a15>,
+<https://w3id.org/newscred/resource/author/mona-adel> a prov:Agent,
+        prov:Entity ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    nc:authorOf <https://w3id.org/newscred/resource/article/a15>,
         <https://w3id.org/newscred/resource/article/a16> .
 
-<https://w3id.org/newscred/resource/author/rami-nabil> nc:authorOf <https://w3id.org/newscred/resource/article/a05>,
+<https://w3id.org/newscred/resource/author/sophie-brandt> a prov:Agent,
+        prov:Entity ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    nc:authorOf <https://w3id.org/newscred/resource/article/a17>,
+        <https://w3id.org/newscred/resource/article/a18> .
+
+<https://w3id.org/newscred/resource/author/tarek-samir> a prov:Agent,
+        prov:Entity ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    nc:authorOf <https://w3id.org/newscred/resource/article/a02>,
+        <https://w3id.org/newscred/resource/article/a24> .
+
+<https://w3id.org/newscred/resource/author/truthline-healthwatch> a prov:Agent,
+        prov:Entity ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    nc:authorOf <https://w3id.org/newscred/resource/article/a13>,
+        <https://w3id.org/newscred/resource/article/a14> .
+
+<https://w3id.org/newscred/resource/author/viralfeed-newsdrop> a prov:Agent,
+        prov:Entity ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    nc:authorOf <https://w3id.org/newscred/resource/article/a06>,
+        <https://w3id.org/newscred/resource/article/a21> .
+
+<https://w3id.org/newscred/resource/claim/c08> a prov:Entity,
+        schema:Claim,
+        nc:CheckedClaim,
+        nc:ContestedClaim,
+        nc:DisputedClaim,
+        nc:SupportedClaim ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:appearance <https://w3id.org/newscred/resource/article/a07> ;
+    schema:text "The ransomware attack disrupted the systems of twelve hospitals." ;
+    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a07> .
+
+<https://w3id.org/newscred/resource/location/united-kingdom> a dbo:Country,
+        dbo:Location,
+        dbo:Place,
+        dbo:PopulatedPlace,
+        schema:Place,
+        nc:Entity ;
+    dbo:populationTotal "68265209"^^xsd:nonNegativeInteger ;
+    schema:containedInPlace <https://w3id.org/newscred/resource/location/europe> .
+
+<https://w3id.org/newscred/resource/source/pharos-health> a prov:Agent,
+        prov:Entity,
+        nc:EgyptianSource,
+        nc:Source ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:location <https://w3id.org/newscred/resource/location/africa>,
+        <https://w3id.org/newscred/resource/location/alexandria>,
+        <https://w3id.org/newscred/resource/location/egypt> ;
+    schema:url "https://pharos-health.example.org"^^xsd:anyURI ;
+    nc:basedIn <https://w3id.org/newscred/resource/location/africa>,
+        <https://w3id.org/newscred/resource/location/egypt> ;
+    nc:hasTrustAssessment <https://w3id.org/newscred/resource/assessment/pharos-health--health>,
+        <https://w3id.org/newscred/resource/assessment/pharos-health--nutrition> ;
+    nc:publishes <https://w3id.org/newscred/resource/article/a15>,
+        <https://w3id.org/newscred/resource/article/a16> .
+
+<https://w3id.org/newscred/resource/source/truthline> a prov:Agent,
+        prov:Entity,
+        nc:Source ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:url "https://truthline.example.org"^^xsd:anyURI ;
+    nc:hasTrustAssessment <https://w3id.org/newscred/resource/assessment/truthline--health>,
+        <https://w3id.org/newscred/resource/assessment/truthline--politics>,
+        <https://w3id.org/newscred/resource/assessment/truthline--technology> ;
+    nc:publishes <https://w3id.org/newscred/resource/article/a13>,
+        <https://w3id.org/newscred/resource/article/a14> .
+
+<https://w3id.org/newscred/resource/source/viral-feed> a prov:Agent,
+        prov:Entity,
+        nc:LowTrustSource,
+        nc:Source ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:url "https://viral-feed.example.org"^^xsd:anyURI ;
+    nc:hasTrustAssessment <https://w3id.org/newscred/resource/assessment/viral-feed--climate>,
+        <https://w3id.org/newscred/resource/assessment/viral-feed--health>,
+        <https://w3id.org/newscred/resource/assessment/viral-feed--science>,
+        <https://w3id.org/newscred/resource/assessment/viral-feed--vaccines> ;
+    nc:publishes <https://w3id.org/newscred/resource/article/a06>,
+        <https://w3id.org/newscred/resource/article/a21> .
+
+<https://w3id.org/newscred/resource/location/germany> a dbo:Country,
+        dbo:Location,
+        dbo:Place,
+        dbo:PopulatedPlace,
+        schema:Place,
+        nc:Entity ;
+    dbo:populationTotal "83517030"^^xsd:nonNegativeInteger ;
+    schema:containedInPlace <https://w3id.org/newscred/resource/location/europe> .
+
+<https://w3id.org/newscred/resource/location/north-america> a dbo:Continent,
+        dbo:Location,
+        dbo:Place,
+        dbo:PopulatedPlace,
+        schema:Place,
+        nc:Entity ;
+    dbo:populationTotal "592296233"^^xsd:nonNegativeInteger .
+
+<https://w3id.org/newscred/resource/article/a05> a prov:Entity,
+        schema:NewsArticle,
+        nc:Article,
+        nc:FactCheckedArticle,
+        nc:FlaggedArticle,
+        nc:LowTrustArticle ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/author/rami-nabil>,
+        <https://w3id.org/newscred/resource/source/daily-spark> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:about <https://w3id.org/newscred/resource/topic/health> ;
+    schema:author <https://w3id.org/newscred/resource/author/rami-nabil> ;
+    schema:datePublished "2026-09-09T18:20:00+00:00"^^xsd:dateTime ;
+    schema:headline "Hot water cure for influenza goes viral" ;
+    schema:inLanguage "en"^^xsd:language ;
+    schema:mentions <https://w3id.org/newscred/resource/organization/who> ;
+    schema:publisher <https://w3id.org/newscred/resource/source/daily-spark> ;
+    schema:url "https://daily-spark.example.org/articles/a05"^^xsd:anyURI ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/factlens>,
+        <https://w3id.org/newscred/resource/factchecker/vericheck> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/health> .
+
+<https://w3id.org/newscred/resource/article/a06> a prov:Entity,
+        schema:NewsArticle,
+        nc:Article,
+        nc:FactCheckedArticle,
+        nc:FlaggedArticle,
+        nc:LowTrustArticle ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/author/viralfeed-newsdrop>,
+        <https://w3id.org/newscred/resource/source/viral-feed> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:about <https://w3id.org/newscred/resource/topic/vaccines> ;
+    schema:author <https://w3id.org/newscred/resource/author/viralfeed-newsdrop> ;
+    schema:datePublished "2026-09-10T21:05:00+00:00"^^xsd:dateTime ;
+    schema:headline "Post claims new vaccine makes people magnetic" ;
+    schema:inLanguage "en"^^xsd:language ;
+    schema:publisher <https://w3id.org/newscred/resource/source/viral-feed> ;
+    schema:url "https://viral-feed.example.org/articles/a06"^^xsd:anyURI ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/checkpoint>,
+        <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/health>,
+        <https://w3id.org/newscred/resource/topic/vaccines> .
+
+<https://w3id.org/newscred/resource/article/a11> a prov:Entity,
+        schema:NewsArticle,
+        nc:Article,
+        nc:FactCheckedArticle,
+        nc:TrustedSourceArticle ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/author/grace-lin>,
+        <https://w3id.org/newscred/resource/source/global-brief> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:about <https://w3id.org/newscred/resource/topic/economy>,
+        <https://w3id.org/newscred/resource/topic/energy> ;
+    schema:author <https://w3id.org/newscred/resource/author/grace-lin> ;
+    schema:datePublished "2026-09-15T08:00:00+00:00"^^xsd:dateTime ;
+    schema:headline "Oil prices and the energy transition outlook" ;
+    schema:inLanguage "en"^^xsd:language ;
+    schema:mentions <https://w3id.org/newscred/resource/organization/iea> ;
+    schema:publisher <https://w3id.org/newscred/resource/source/global-brief> ;
+    schema:url "https://global-brief.example.org/articles/a11"^^xsd:anyURI ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/economy>,
+        <https://w3id.org/newscred/resource/topic/energy> .
+
+<https://w3id.org/newscred/resource/article/a12> a prov:Entity,
+        schema:NewsArticle,
+        nc:Article,
+        nc:FactCheckedArticle,
+        nc:FlaggedArticle,
+        nc:LowTrustArticle ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/author/rami-nabil>,
+        <https://w3id.org/newscred/resource/source/daily-spark> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:about <https://w3id.org/newscred/resource/topic/elections> ;
+    schema:author <https://w3id.org/newscred/resource/author/rami-nabil> ;
+    schema:datePublished "2026-09-16T19:45:00+00:00"^^xsd:dateTime ;
+    schema:headline "Blog alleges election result was fixed before voting" ;
+    schema:inLanguage "en"^^xsd:language ;
+    schema:mentions <https://w3id.org/newscred/resource/person/karim-adel> ;
+    schema:publisher <https://w3id.org/newscred/resource/source/daily-spark> ;
+    schema:url "https://daily-spark.example.org/articles/a12"^^xsd:anyURI ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/checkpoint> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/elections>,
+        <https://w3id.org/newscred/resource/topic/politics> .
+
+<https://w3id.org/newscred/resource/article/a14> a prov:Entity,
+        schema:NewsArticle,
+        nc:Article,
+        nc:FactCheckedArticle,
+        nc:TrustedSourceArticle ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/author/truthline-healthwatch>,
+        <https://w3id.org/newscred/resource/source/truthline> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:about <https://w3id.org/newscred/resource/topic/politics> ;
+    schema:author <https://w3id.org/newscred/resource/author/truthline-healthwatch> ;
+    schema:datePublished "2026-09-18T10:05:00+00:00"^^xsd:dateTime ;
+    schema:headline "City council approves new bike lanes in Alexandria" ;
+    schema:inLanguage "en"^^xsd:language ;
+    schema:mentions <https://w3id.org/newscred/resource/location/alexandria>,
+        <https://w3id.org/newscred/resource/person/karim-adel> ;
+    schema:publisher <https://w3id.org/newscred/resource/source/truthline> ;
+    schema:url "https://truthline.example.org/articles/a14"^^xsd:anyURI ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/politics> .
+
+<https://w3id.org/newscred/resource/article/a19> a prov:Entity,
+        schema:NewsArticle,
+        nc:Article,
+        nc:FactCheckedArticle,
+        nc:TrustedSourceArticle ;
+    prov:wasAttributedTo <https://w3id.org/newscred/resource/author/hana-farouk>,
+        <https://w3id.org/newscred/resource/source/nile-wire> ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:about <https://w3id.org/newscred/resource/topic/cybersecurity>,
+        <https://w3id.org/newscred/resource/topic/politics> ;
+    schema:author <https://w3id.org/newscred/resource/author/hana-farouk> ;
+    schema:datePublished "2026-09-23T11:20:00+00:00"^^xsd:dateTime ;
+    schema:headline "Parliament debates data protection amendment" ;
+    schema:inLanguage "en"^^xsd:language ;
+    schema:mentions <https://w3id.org/newscred/resource/location/egypt> ;
+    schema:publisher <https://w3id.org/newscred/resource/source/nile-wire> ;
+    schema:url "https://nile-wire.example.org/articles/a19"^^xsd:anyURI ;
+    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    nc:coversTopic <https://w3id.org/newscred/resource/topic/cybersecurity>,
+        <https://w3id.org/newscred/resource/topic/politics>,
+        <https://w3id.org/newscred/resource/topic/technology> .
+
+<https://w3id.org/newscred/resource/author/rami-nabil> a prov:Agent,
+        prov:Entity ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    nc:authorOf <https://w3id.org/newscred/resource/article/a05>,
         <https://w3id.org/newscred/resource/article/a12>,
         <https://w3id.org/newscred/resource/article/a23> .
 
-<https://w3id.org/newscred/resource/author/sophie-brandt> nc:authorOf <https://w3id.org/newscred/resource/article/a17>,
-        <https://w3id.org/newscred/resource/article/a18> .
-
-<https://w3id.org/newscred/resource/author/tarek-samir> nc:authorOf <https://w3id.org/newscred/resource/article/a02>,
-        <https://w3id.org/newscred/resource/article/a24> .
-
-<https://w3id.org/newscred/resource/author/truthline-healthwatch> nc:authorOf <https://w3id.org/newscred/resource/article/a13>,
-        <https://w3id.org/newscred/resource/article/a14> .
-
-<https://w3id.org/newscred/resource/author/viralfeed-newsdrop> nc:authorOf <https://w3id.org/newscred/resource/article/a06>,
-        <https://w3id.org/newscred/resource/article/a21> .
-
-<https://w3id.org/newscred/resource/claim/c18> nc:claimMadeIn <https://w3id.org/newscred/resource/article/a17> .
-
-<https://w3id.org/newscred/resource/claim/c28> nc:claimMadeIn <https://w3id.org/newscred/resource/article/a19> .
-
-<https://w3id.org/newscred/resource/claim/c29> nc:claimMadeIn <https://w3id.org/newscred/resource/article/a11> .
-
-<https://w3id.org/newscred/resource/claim/c30> nc:claimMadeIn <https://w3id.org/newscred/resource/article/a14> .
-
-<https://w3id.org/newscred/resource/factcheck/f01> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c01> .
-
-<https://w3id.org/newscred/resource/factcheck/f02> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c02> .
-
-<https://w3id.org/newscred/resource/factcheck/f03> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c03> .
-
-<https://w3id.org/newscred/resource/factcheck/f04> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c04> .
-
-<https://w3id.org/newscred/resource/factcheck/f05> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c05> .
-
-<https://w3id.org/newscred/resource/factcheck/f06> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c06> .
-
-<https://w3id.org/newscred/resource/factcheck/f07> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c07> .
-
-<https://w3id.org/newscred/resource/factcheck/f08> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c08> .
-
-<https://w3id.org/newscred/resource/factcheck/f09> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c08> .
-
-<https://w3id.org/newscred/resource/factcheck/f10> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c09> .
-
-<https://w3id.org/newscred/resource/factcheck/f11> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c10> .
-
-<https://w3id.org/newscred/resource/factcheck/f12> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c11> .
-
-<https://w3id.org/newscred/resource/factcheck/f13> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c12> .
-
-<https://w3id.org/newscred/resource/factcheck/f14> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c13> .
-
-<https://w3id.org/newscred/resource/factcheck/f15> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c14> .
-
-<https://w3id.org/newscred/resource/factcheck/f16> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c15> .
-
-<https://w3id.org/newscred/resource/factcheck/f17> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c16> .
-
-<https://w3id.org/newscred/resource/factcheck/f18> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c17> .
-
-<https://w3id.org/newscred/resource/factcheck/f19> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c19> .
-
-<https://w3id.org/newscred/resource/factcheck/f20> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c21> .
-
-<https://w3id.org/newscred/resource/factcheck/f21> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c22> .
-
-<https://w3id.org/newscred/resource/factcheck/f22> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c23> .
-
-<https://w3id.org/newscred/resource/factcheck/f23> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c24> .
-
-<https://w3id.org/newscred/resource/factcheck/f24> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c26> .
-
-<https://w3id.org/newscred/resource/factcheck/f25> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c27> .
-
-<https://w3id.org/newscred/resource/factcheck/f26> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c25> .
-
-<https://w3id.org/newscred/resource/factcheck/f27> nc:reviewsClaim <https://w3id.org/newscred/resource/claim/c20> .
-
-<https://w3id.org/newscred/resource/location/addis-ababa> a nc:Entity ;
-    nc:locatedIn <https://w3id.org/newscred/resource/location/africa> .
-
-<https://w3id.org/newscred/resource/location/alexandria> a nc:Entity ;
-    nc:locatedIn <https://w3id.org/newscred/resource/location/africa> .
-
-<https://w3id.org/newscred/resource/location/aswan> a nc:Entity ;
-    nc:locatedIn <https://w3id.org/newscred/resource/location/africa> .
-
-<https://w3id.org/newscred/resource/location/berlin> a nc:Entity ;
-    nc:locatedIn <https://w3id.org/newscred/resource/location/europe> .
-
-<https://w3id.org/newscred/resource/location/cairo> a nc:Entity ;
-    nc:locatedIn <https://w3id.org/newscred/resource/location/africa> .
-
-<https://w3id.org/newscred/resource/location/ethiopia> a nc:Entity .
-
-<https://w3id.org/newscred/resource/location/giza> a nc:Entity ;
-    nc:locatedIn <https://w3id.org/newscred/resource/location/africa> .
-
-<https://w3id.org/newscred/resource/location/london> a nc:Entity ;
-    nc:locatedIn <https://w3id.org/newscred/resource/location/europe> .
-
-<https://w3id.org/newscred/resource/location/new-york-city> a nc:Entity ;
-    nc:locatedIn <https://w3id.org/newscred/resource/location/north-america> .
-
-<https://w3id.org/newscred/resource/organization/african-union> a nc:Entity .
-
-<https://w3id.org/newscred/resource/organization/central-bank-of-egypt> a nc:Entity .
-
-<https://w3id.org/newscred/resource/organization/european-union> a nc:Entity .
-
-<https://w3id.org/newscred/resource/organization/iea> a nc:Entity .
-
-<https://w3id.org/newscred/resource/organization/nasa> a nc:Entity .
-
-<https://w3id.org/newscred/resource/organization/who> a nc:Entity .
-
-<https://w3id.org/newscred/resource/person/karim-adel> a nc:Entity .
-
-<https://w3id.org/newscred/resource/person/laila-mansour> a nc:Entity .
-
-<https://w3id.org/newscred/resource/source/daily-spark> a nc:EgyptianSource,
+<https://w3id.org/newscred/resource/source/daily-spark> a prov:Agent,
+        prov:Entity,
+        nc:EgyptianSource,
         nc:LowTrustSource,
         nc:Source ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:location <https://w3id.org/newscred/resource/location/africa>,
+        <https://w3id.org/newscred/resource/location/egypt>,
+        <https://w3id.org/newscred/resource/location/giza> ;
+    schema:url "https://daily-spark.example.org"^^xsd:anyURI ;
     nc:basedIn <https://w3id.org/newscred/resource/location/africa>,
         <https://w3id.org/newscred/resource/location/egypt> ;
     nc:hasTrustAssessment <https://w3id.org/newscred/resource/assessment/daily-spark--elections>,
@@ -153,7 +1469,33 @@
         <https://w3id.org/newscred/resource/article/a12>,
         <https://w3id.org/newscred/resource/article/a23> .
 
-<https://w3id.org/newscred/resource/source/global-brief> a nc:Source ;
+<https://w3id.org/newscred/resource/source/techpulse> a prov:Agent,
+        prov:Entity,
+        nc:Source ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:location <https://w3id.org/newscred/resource/location/berlin>,
+        <https://w3id.org/newscred/resource/location/europe>,
+        <https://w3id.org/newscred/resource/location/germany> ;
+    schema:url "https://techpulse.example.org"^^xsd:anyURI ;
+    nc:basedIn <https://w3id.org/newscred/resource/location/europe>,
+        <https://w3id.org/newscred/resource/location/germany> ;
+    nc:hasTrustAssessment <https://w3id.org/newscred/resource/assessment/techpulse--cybersecurity>,
+        <https://w3id.org/newscred/resource/assessment/techpulse--health>,
+        <https://w3id.org/newscred/resource/assessment/techpulse--technology> ;
+    nc:publishes <https://w3id.org/newscred/resource/article/a07>,
+        <https://w3id.org/newscred/resource/article/a17>,
+        <https://w3id.org/newscred/resource/article/a18> .
+
+<https://w3id.org/newscred/resource/topic/energy> nc:relatedTopic <https://w3id.org/newscred/resource/topic/climate> .
+
+<https://w3id.org/newscred/resource/source/global-brief> a prov:Agent,
+        prov:Entity,
+        nc:Source ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:location <https://w3id.org/newscred/resource/location/new-york-city>,
+        <https://w3id.org/newscred/resource/location/north-america>,
+        <https://w3id.org/newscred/resource/location/united-states> ;
+    schema:url "https://global-brief.example.org"^^xsd:anyURI ;
     nc:basedIn <https://w3id.org/newscred/resource/location/north-america>,
         <https://w3id.org/newscred/resource/location/united-states> ;
     nc:hasTrustAssessment <https://w3id.org/newscred/resource/assessment/global-brief--economy>,
@@ -167,8 +1509,15 @@
         <https://w3id.org/newscred/resource/article/a10>,
         <https://w3id.org/newscred/resource/article/a11> .
 
-<https://w3id.org/newscred/resource/source/meridian-press> a nc:HighTrustSource,
+<https://w3id.org/newscred/resource/source/meridian-press> a prov:Agent,
+        prov:Entity,
+        nc:HighTrustSource,
         nc:Source ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:location <https://w3id.org/newscred/resource/location/europe>,
+        <https://w3id.org/newscred/resource/location/london>,
+        <https://w3id.org/newscred/resource/location/united-kingdom> ;
+    schema:url "https://meridian-press.example.org"^^xsd:anyURI ;
     nc:basedIn <https://w3id.org/newscred/resource/location/europe>,
         <https://w3id.org/newscred/resource/location/united-kingdom> ;
     nc:hasTrustAssessment <https://w3id.org/newscred/resource/assessment/meridian-press--artificial-intelligence>,
@@ -183,9 +1532,16 @@
         <https://w3id.org/newscred/resource/article/a20>,
         <https://w3id.org/newscred/resource/article/a22> .
 
-<https://w3id.org/newscred/resource/source/nile-wire> a nc:EgyptianSource,
+<https://w3id.org/newscred/resource/source/nile-wire> a prov:Agent,
+        prov:Entity,
+        nc:EgyptianSource,
         nc:HighTrustSource,
         nc:Source ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:location <https://w3id.org/newscred/resource/location/africa>,
+        <https://w3id.org/newscred/resource/location/cairo>,
+        <https://w3id.org/newscred/resource/location/egypt> ;
+    schema:url "https://nile-wire.example.org"^^xsd:anyURI ;
     nc:basedIn <https://w3id.org/newscred/resource/location/africa>,
         <https://w3id.org/newscred/resource/location/egypt> ;
     nc:hasTrustAssessment <https://w3id.org/newscred/resource/assessment/nile-wire--artificial-intelligence>,
@@ -200,339 +1556,54 @@
         <https://w3id.org/newscred/resource/article/a19>,
         <https://w3id.org/newscred/resource/article/a24> .
 
-<https://w3id.org/newscred/resource/source/pharos-health> a nc:EgyptianSource,
-        nc:Source ;
-    nc:basedIn <https://w3id.org/newscred/resource/location/africa>,
-        <https://w3id.org/newscred/resource/location/egypt> ;
-    nc:hasTrustAssessment <https://w3id.org/newscred/resource/assessment/pharos-health--health>,
-        <https://w3id.org/newscred/resource/assessment/pharos-health--nutrition> ;
-    nc:publishes <https://w3id.org/newscred/resource/article/a15>,
-        <https://w3id.org/newscred/resource/article/a16> .
+<https://w3id.org/newscred/resource/location/europe> a dbo:Continent,
+        dbo:Location,
+        dbo:Place,
+        dbo:PopulatedPlace,
+        schema:Place,
+        nc:Entity .
 
-<https://w3id.org/newscred/resource/source/techpulse> a nc:Source ;
-    nc:basedIn <https://w3id.org/newscred/resource/location/europe>,
-        <https://w3id.org/newscred/resource/location/germany> ;
-    nc:hasTrustAssessment <https://w3id.org/newscred/resource/assessment/techpulse--cybersecurity>,
-        <https://w3id.org/newscred/resource/assessment/techpulse--health>,
-        <https://w3id.org/newscred/resource/assessment/techpulse--technology> ;
-    nc:publishes <https://w3id.org/newscred/resource/article/a07>,
-        <https://w3id.org/newscred/resource/article/a17>,
-        <https://w3id.org/newscred/resource/article/a18> .
+<https://w3id.org/newscred/resource/factchecker/checkpoint> a dbo:Organisation,
+        prov:Agent,
+        prov:Entity,
+        schema:Organization ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:url "https://checkpoint-review.example.org"^^xsd:anyURI .
 
-<https://w3id.org/newscred/resource/source/truthline> a nc:Source ;
-    nc:hasTrustAssessment <https://w3id.org/newscred/resource/assessment/truthline--health>,
-        <https://w3id.org/newscred/resource/assessment/truthline--politics>,
-        <https://w3id.org/newscred/resource/assessment/truthline--technology> ;
-    nc:publishes <https://w3id.org/newscred/resource/article/a13>,
-        <https://w3id.org/newscred/resource/article/a14> .
+<https://w3id.org/newscred/resource/factchecker/claimwatch> a dbo:Organisation,
+        prov:Agent,
+        prov:Entity,
+        schema:Organization ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:url "https://claimwatch.example.org"^^xsd:anyURI .
 
-<https://w3id.org/newscred/resource/source/viral-feed> a nc:LowTrustSource,
-        nc:Source ;
-    nc:hasTrustAssessment <https://w3id.org/newscred/resource/assessment/viral-feed--climate>,
-        <https://w3id.org/newscred/resource/assessment/viral-feed--health>,
-        <https://w3id.org/newscred/resource/assessment/viral-feed--science>,
-        <https://w3id.org/newscred/resource/assessment/viral-feed--vaccines> ;
-    nc:publishes <https://w3id.org/newscred/resource/article/a06>,
-        <https://w3id.org/newscred/resource/article/a21> .
+<https://w3id.org/newscred/resource/location/africa> a dbo:Continent,
+        dbo:Location,
+        dbo:Place,
+        dbo:PopulatedPlace,
+        schema:Place,
+        nc:Entity .
 
-<https://w3id.org/newscred/resource/claim/c01> a nc:CheckedClaim,
-        nc:SupportedClaim ;
-    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a01> .
+<https://w3id.org/newscred/resource/location/egypt> a dbo:Country,
+        dbo:Location,
+        dbo:Place,
+        dbo:PopulatedPlace,
+        schema:Place,
+        nc:Entity ;
+    dbo:populationTotal "109450000"^^xsd:nonNegativeInteger ;
+    schema:containedInPlace <https://w3id.org/newscred/resource/location/africa> .
 
-<https://w3id.org/newscred/resource/claim/c02> a nc:CheckedClaim,
-        nc:SupportedClaim ;
-    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a02> .
+<https://w3id.org/newscred/resource/factchecker/vericheck> a dbo:Organisation,
+        prov:Agent,
+        prov:Entity,
+        schema:Organization ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:url "https://vericheck.example.org"^^xsd:anyURI .
 
-<https://w3id.org/newscred/resource/claim/c03> a nc:CheckedClaim,
-        nc:SupportedClaim ;
-    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a03> .
-
-<https://w3id.org/newscred/resource/claim/c04> a nc:CheckedClaim,
-        nc:SupportedClaim ;
-    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a04> .
-
-<https://w3id.org/newscred/resource/claim/c05> a nc:CheckedClaim,
-        nc:DisputedClaim ;
-    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a05> .
-
-<https://w3id.org/newscred/resource/claim/c06> a nc:CheckedClaim,
-        nc:DisputedClaim ;
-    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a05> .
-
-<https://w3id.org/newscred/resource/claim/c07> a nc:CheckedClaim,
-        nc:DisputedClaim ;
-    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a06> .
-
-<https://w3id.org/newscred/resource/claim/c09> a nc:CheckedClaim,
-        nc:SupportedClaim ;
-    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a08> .
-
-<https://w3id.org/newscred/resource/claim/c10> a nc:CheckedClaim,
-        nc:DisputedClaim ;
-    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a09> .
-
-<https://w3id.org/newscred/resource/claim/c11> a nc:CheckedClaim,
-        nc:SupportedClaim ;
-    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a10> .
-
-<https://w3id.org/newscred/resource/claim/c12> a nc:CheckedClaim,
-        nc:SupportedClaim ;
-    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a11> .
-
-<https://w3id.org/newscred/resource/claim/c13> a nc:CheckedClaim,
-        nc:DisputedClaim ;
-    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a12> .
-
-<https://w3id.org/newscred/resource/claim/c14> a nc:CheckedClaim,
-        nc:DisputedClaim ;
-    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a13> .
-
-<https://w3id.org/newscred/resource/claim/c15> a nc:CheckedClaim,
-        nc:SupportedClaim ;
-    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a14> .
-
-<https://w3id.org/newscred/resource/claim/c16> a nc:CheckedClaim,
-        nc:SupportedClaim ;
-    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a15> .
-
-<https://w3id.org/newscred/resource/claim/c17> a nc:CheckedClaim,
-        nc:DisputedClaim ;
-    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a16> .
-
-<https://w3id.org/newscred/resource/claim/c19> a nc:CheckedClaim ;
-    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a18> .
-
-<https://w3id.org/newscred/resource/claim/c20> a nc:CheckedClaim,
-        nc:SupportedClaim ;
-    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a19> .
-
-<https://w3id.org/newscred/resource/claim/c21> a nc:CheckedClaim,
-        nc:SupportedClaim ;
-    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a20> .
-
-<https://w3id.org/newscred/resource/claim/c22> a nc:CheckedClaim,
-        nc:DisputedClaim ;
-    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a21> .
-
-<https://w3id.org/newscred/resource/claim/c23> a nc:CheckedClaim,
-        nc:SupportedClaim ;
-    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a22> .
-
-<https://w3id.org/newscred/resource/claim/c24> a nc:CheckedClaim,
-        nc:DisputedClaim ;
-    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a23> .
-
-<https://w3id.org/newscred/resource/claim/c25> a nc:CheckedClaim,
-        nc:SupportedClaim ;
-    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a24> .
-
-<https://w3id.org/newscred/resource/claim/c26> a nc:CheckedClaim ;
-    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a12> .
-
-<https://w3id.org/newscred/resource/claim/c27> a nc:CheckedClaim,
-        nc:DisputedClaim ;
-    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a06> .
-
-<https://w3id.org/newscred/resource/location/germany> a nc:Entity .
-
-<https://w3id.org/newscred/resource/location/united-kingdom> a nc:Entity .
-
-<https://w3id.org/newscred/resource/location/united-states> a nc:Entity .
-
-<https://w3id.org/newscred/resource/claim/c08> a nc:CheckedClaim,
-        nc:ContestedClaim,
-        nc:DisputedClaim,
-        nc:SupportedClaim ;
-    nc:claimMadeIn <https://w3id.org/newscred/resource/article/a07> .
-
-<https://w3id.org/newscred/resource/location/north-america> a nc:Entity .
-
-<https://w3id.org/newscred/resource/article/a01> a nc:Article,
-        nc:FactCheckedArticle,
-        nc:TrustedSourceArticle ;
-    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
-    nc:coversTopic <https://w3id.org/newscred/resource/topic/economy> .
-
-<https://w3id.org/newscred/resource/article/a02> a nc:Article,
-        nc:FactCheckedArticle,
-        nc:TrustedSourceArticle ;
-    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/vericheck> ;
-    nc:coversTopic <https://w3id.org/newscred/resource/topic/health>,
-        <https://w3id.org/newscred/resource/topic/vaccines> .
-
-<https://w3id.org/newscred/resource/article/a03> a nc:Article,
-        nc:FactCheckedArticle,
-        nc:TrustedSourceArticle ;
-    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
-    nc:coversTopic <https://w3id.org/newscred/resource/topic/climate>,
-        <https://w3id.org/newscred/resource/topic/economy>,
-        <https://w3id.org/newscred/resource/topic/energy>,
-        <https://w3id.org/newscred/resource/topic/science> .
-
-<https://w3id.org/newscred/resource/article/a04> a nc:Article,
-        nc:FactCheckedArticle,
-        nc:TrustedSourceArticle ;
-    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
-    nc:coversTopic <https://w3id.org/newscred/resource/topic/artificial-intelligence>,
-        <https://w3id.org/newscred/resource/topic/politics>,
-        <https://w3id.org/newscred/resource/topic/technology> .
-
-<https://w3id.org/newscred/resource/article/a07> a nc:Article,
-        nc:ContestedArticle,
-        nc:FactCheckedArticle,
-        nc:FlaggedArticle,
-        nc:TrustedSourceArticle ;
-    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/claimwatch>,
-        <https://w3id.org/newscred/resource/factchecker/vericheck> ;
-    nc:coversTopic <https://w3id.org/newscred/resource/topic/cybersecurity>,
-        <https://w3id.org/newscred/resource/topic/health>,
-        <https://w3id.org/newscred/resource/topic/technology> .
-
-<https://w3id.org/newscred/resource/article/a08> a nc:Article,
-        nc:FactCheckedArticle,
-        nc:TrustedSourceArticle ;
-    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
-    nc:coversTopic <https://w3id.org/newscred/resource/topic/science>,
-        <https://w3id.org/newscred/resource/topic/space> .
-
-<https://w3id.org/newscred/resource/article/a09> a nc:Article,
-        nc:FactCheckedArticle,
-        nc:FlaggedArticle,
-        nc:TrustedSourceArticle ;
-    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/vericheck> ;
-    nc:coversTopic <https://w3id.org/newscred/resource/topic/health>,
-        <https://w3id.org/newscred/resource/topic/nutrition> .
-
-<https://w3id.org/newscred/resource/article/a10> a nc:Article,
-        nc:FactCheckedArticle,
-        nc:TrustedSourceArticle ;
-    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
-    nc:coversTopic <https://w3id.org/newscred/resource/topic/economy> .
-
-<https://w3id.org/newscred/resource/article/a13> a nc:Article,
-        nc:FactCheckedArticle,
-        nc:FlaggedArticle,
-        nc:TrustedSourceArticle ;
-    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/vericheck> ;
-    nc:coversTopic <https://w3id.org/newscred/resource/topic/health>,
-        <https://w3id.org/newscred/resource/topic/technology> .
-
-<https://w3id.org/newscred/resource/article/a15> a nc:Article,
-        nc:FactCheckedArticle,
-        nc:TrustedSourceArticle ;
-    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
-    nc:coversTopic <https://w3id.org/newscred/resource/topic/health>,
-        <https://w3id.org/newscred/resource/topic/nutrition> .
-
-<https://w3id.org/newscred/resource/article/a16> a nc:Article,
-        nc:FactCheckedArticle,
-        nc:FlaggedArticle,
-        nc:TrustedSourceArticle ;
-    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/vericheck> ;
-    nc:coversTopic <https://w3id.org/newscred/resource/topic/health>,
-        <https://w3id.org/newscred/resource/topic/nutrition> .
-
-<https://w3id.org/newscred/resource/article/a17> a nc:Article,
-        nc:TrustedSourceArticle ;
-    nc:coversTopic <https://w3id.org/newscred/resource/topic/artificial-intelligence>,
-        <https://w3id.org/newscred/resource/topic/technology> .
-
-<https://w3id.org/newscred/resource/article/a18> a nc:Article,
-        nc:FactCheckedArticle,
-        nc:TrustedSourceArticle ;
-    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/checkpoint> ;
-    nc:coversTopic <https://w3id.org/newscred/resource/topic/cybersecurity>,
-        <https://w3id.org/newscred/resource/topic/technology> .
-
-<https://w3id.org/newscred/resource/article/a20> a nc:Article,
-        nc:FactCheckedArticle,
-        nc:TrustedSourceArticle ;
-    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
-    nc:coversTopic <https://w3id.org/newscred/resource/topic/climate>,
-        <https://w3id.org/newscred/resource/topic/science> .
-
-<https://w3id.org/newscred/resource/article/a21> a nc:Article,
-        nc:FactCheckedArticle,
-        nc:FlaggedArticle,
-        nc:LowTrustArticle ;
-    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/checkpoint> ;
-    nc:coversTopic <https://w3id.org/newscred/resource/topic/climate>,
-        <https://w3id.org/newscred/resource/topic/science> .
-
-<https://w3id.org/newscred/resource/article/a22> a nc:Article,
-        nc:FactCheckedArticle,
-        nc:TrustedSourceArticle ;
-    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
-    nc:coversTopic <https://w3id.org/newscred/resource/topic/economy>,
-        <https://w3id.org/newscred/resource/topic/energy>,
-        <https://w3id.org/newscred/resource/topic/politics> .
-
-<https://w3id.org/newscred/resource/article/a23> a nc:Article,
-        nc:FactCheckedArticle,
-        nc:FlaggedArticle,
-        nc:LowTrustArticle ;
-    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/vericheck> ;
-    nc:coversTopic <https://w3id.org/newscred/resource/topic/health>,
-        <https://w3id.org/newscred/resource/topic/nutrition> .
-
-<https://w3id.org/newscred/resource/article/a24> a nc:Article,
-        nc:FactCheckedArticle,
-        nc:TrustedSourceArticle ;
-    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
-    nc:coversTopic <https://w3id.org/newscred/resource/topic/artificial-intelligence>,
-        <https://w3id.org/newscred/resource/topic/technology> .
-
-<https://w3id.org/newscred/resource/location/egypt> a nc:Entity .
-
-<https://w3id.org/newscred/resource/topic/energy> nc:relatedTopic <https://w3id.org/newscred/resource/topic/climate> .
-
-<https://w3id.org/newscred/resource/article/a05> a nc:Article,
-        nc:FactCheckedArticle,
-        nc:FlaggedArticle,
-        nc:LowTrustArticle ;
-    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/factlens>,
-        <https://w3id.org/newscred/resource/factchecker/vericheck> ;
-    nc:coversTopic <https://w3id.org/newscred/resource/topic/health> .
-
-<https://w3id.org/newscred/resource/article/a06> a nc:Article,
-        nc:FactCheckedArticle,
-        nc:FlaggedArticle,
-        nc:LowTrustArticle ;
-    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/checkpoint>,
-        <https://w3id.org/newscred/resource/factchecker/factlens> ;
-    nc:coversTopic <https://w3id.org/newscred/resource/topic/health>,
-        <https://w3id.org/newscred/resource/topic/vaccines> .
-
-<https://w3id.org/newscred/resource/article/a11> a nc:Article,
-        nc:FactCheckedArticle,
-        nc:TrustedSourceArticle ;
-    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
-    nc:coversTopic <https://w3id.org/newscred/resource/topic/economy>,
-        <https://w3id.org/newscred/resource/topic/energy> .
-
-<https://w3id.org/newscred/resource/article/a12> a nc:Article,
-        nc:FactCheckedArticle,
-        nc:FlaggedArticle,
-        nc:LowTrustArticle ;
-    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/checkpoint> ;
-    nc:coversTopic <https://w3id.org/newscred/resource/topic/elections>,
-        <https://w3id.org/newscred/resource/topic/politics> .
-
-<https://w3id.org/newscred/resource/article/a14> a nc:Article,
-        nc:FactCheckedArticle,
-        nc:TrustedSourceArticle ;
-    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
-    nc:coversTopic <https://w3id.org/newscred/resource/topic/politics> .
-
-<https://w3id.org/newscred/resource/article/a19> a nc:Article,
-        nc:FactCheckedArticle,
-        nc:TrustedSourceArticle ;
-    nc:checkedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
-    nc:coversTopic <https://w3id.org/newscred/resource/topic/cybersecurity>,
-        <https://w3id.org/newscred/resource/topic/politics>,
-        <https://w3id.org/newscred/resource/topic/technology> .
-
-<https://w3id.org/newscred/resource/location/europe> a nc:Entity .
-
-<https://w3id.org/newscred/resource/location/africa> a nc:Entity .
+<https://w3id.org/newscred/resource/factchecker/factlens> a dbo:Organisation,
+        prov:Agent,
+        prov:Entity,
+        schema:Organization ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    schema:url "https://factlens.example.org"^^xsd:anyURI .
 

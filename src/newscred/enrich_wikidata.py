@@ -25,13 +25,14 @@ import argparse
 import csv
 import os
 import time
+from datetime import datetime, timezone
 
 import httpx
 from rdflib import Graph, Literal, URIRef
-from rdflib.namespace import RDF, RDFS, XSD
+from rdflib.namespace import PROV, RDF, RDFS, XSD
 
 from . import config
-from .config import NC, SCHEMA, WD
+from .config import NC, RES, SCHEMA, WD
 
 API = "https://www.wikidata.org/w/api.php"
 # instance-of (P31) values accepted without review
@@ -109,7 +110,27 @@ def add_item(out: Graph, kg_has_ar: bool, node: URIRef, qid: str, entity: dict) 
         out.add((node, SCHEMA.longitude, Literal(coords[1], datatype=XSD.decimal)))
 
 
+def add_provenance(out: Graph, started: str | None, links: int) -> None:
+    """W3C PROV-O record of the enrichment run (the DBpedia step uses this linkset as its input)."""
+    linkset, activity, api = RES["linkset/wikidata"], RES["activity/wikidata-enrichment"], URIRef(API)
+    out.add((linkset, RDF.type, PROV.Entity))
+    out.add((linkset, RDFS.label, Literal(f"NewsCred → Wikidata matches ({links})", lang="en")))
+    out.add((linkset, PROV.wasGeneratedBy, activity))
+    out.add((linkset, PROV.wasDerivedFrom, api))
+    out.add((activity, RDF.type, PROV.Activity))
+    out.add((activity, RDFS.label, Literal("Wikidata enrichment: exact label + expected type + parent check", lang="en")))
+    out.add((activity, PROV.used, api))
+    out.add((activity, PROV.wasAssociatedWith, config.PIPELINE_AGENT))
+    if started:
+        out.add((activity, PROV.startedAtTime, Literal(started, datatype=XSD.dateTime)))
+        out.add((linkset, PROV.generatedAtTime, Literal(datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                                                        datatype=XSD.dateTime)))
+    out.add((api, RDF.type, PROV.Entity))
+    out.add((api, RDFS.label, Literal("Wikidata API (wbsearchentities, wbgetentities)", lang="en")))
+
+
 def run(accept_reviewed: bool = False) -> dict:
+    started = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     config.EXTERNAL_DIR.mkdir(parents=True, exist_ok=True)
     kg = Graph().parse(config.KG_FILE, format="turtle")
     out = Graph()
@@ -154,6 +175,7 @@ def run(accept_reviewed: bool = False) -> dict:
                                         "description": cand.get("description", ""), "accept": ""})
             time.sleep(0.2)
 
+    add_provenance(out, started, accepted)
     out.serialize(config.WIKIDATA_FILE, format="turtle", encoding="utf-8")
     with REVIEW_FILE.open("w", newline="", encoding="utf-8-sig") as handle:
         writer = csv.DictWriter(handle, fieldnames=["entity", "label", "class", "qid", "description", "accept"])

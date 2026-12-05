@@ -1,0 +1,32 @@
+# title: Publish articles as schema.org NewsArticle, linked to DBpedia (data transformation)
+# type: CONSTRUCT
+# features: CONSTRUCT, query written in schema.org terms answered through the alignment axioms and reasoning, OPTIONAL, COALESCE, BIND, owl:sameAs (Linked Open Data)
+# description: The WHERE clause uses only schema.org terms (schema:NewsArticle, schema:headline, schema:publisher,
+#              schema:about, schema:mentions). The graph never asserts them: the reasoner derives them from the
+#              rdfs:subClassOf / rdfs:subPropertyOf alignment. Mentioned places and organisations are replaced by
+#              their DBpedia resource where an owl:sameAs link exists, so the output joins the Linked Open Data cloud.
+CONSTRUCT {
+  ?article a schema:NewsArticle ;
+           schema:headline ?headline ;
+           schema:datePublished ?date ;
+           schema:publisher ?source ;
+           schema:author ?author ;
+           schema:about ?topic ;
+           schema:mentions ?linked .
+  ?source a schema:Organization ;
+          schema:name ?sourceName .
+}
+WHERE {
+  ?article a schema:NewsArticle ;
+           schema:headline ?headline ;
+           schema:datePublished ?date ;
+           schema:publisher ?source .
+  ?source rdfs:label ?sourceName .
+  OPTIONAL { ?article schema:author ?author }
+  OPTIONAL { ?article schema:about ?topic }
+  OPTIONAL {
+    ?article schema:mentions ?entity .
+    OPTIONAL { ?entity owl:sameAs ?dbpedia . FILTER (STRSTARTS(STR(?dbpedia), "http://dbpedia.org/resource/")) }
+    BIND (COALESCE(?dbpedia, ?entity) AS ?linked)
+  }
+}

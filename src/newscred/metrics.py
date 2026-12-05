@@ -29,6 +29,14 @@ SELECT ?source ?claim (AVG(?score) AS ?claimScore) WHERE {
 GROUP BY ?source ?claim
 """
 
+CLAIM_REPORTS = config.SPARQL_PREFIXES + """
+SELECT ?claim ?report WHERE {
+  ?claim nc:hasFactCheck ?report .
+  ?report nc:hasNormalizedVerdict ?verdict .
+  FILTER (?verdict != nc:Verdict_Unproven)
+}
+"""
+
 CLAIM_TOPICS = config.SPARQL_PREFIXES + """
 SELECT DISTINCT ?claim ?topic WHERE {
   ?article nc:makesClaim ?claim ;
@@ -56,17 +64,23 @@ def add_trust_metrics(abox: Graph, tbox: Graph) -> dict:
         claim_score[row.claim] = float(row.claimScore)
         claim_source[row.claim] = row.source
 
+    claim_reports = defaultdict(set)   # the reports each claim score was computed from (PROV-O derivation)
+    for row in work.query(CLAIM_REPORTS):
+        claim_reports[row.claim].add(row.report)
+
     claim_topics = defaultdict(set)
     for row in work.query(CLAIM_TOPICS):
         claim_topics[row.claim].add(row.topic)
 
     by_source = defaultdict(list)
     by_source_topic = defaultdict(list)
+    reports_by_source_topic = defaultdict(set)
     for claim, score in claim_score.items():
         source = claim_source[claim]
         by_source[source].append(score)
         for topic in claim_topics[claim]:
             by_source_topic[(source, topic)].append(score)
+            reports_by_source_topic[(source, topic)] |= claim_reports[claim]
 
     activity = METRIC_ACTIVITY
     abox.add((activity, RDF.type, OWL.NamedIndividual))
@@ -75,6 +89,8 @@ def add_trust_metrics(abox: Graph, tbox: Graph) -> dict:
     abox.add((activity, RDFS.comment, Literal(
         "trustScore = (sum of claim verdict scores + 1) / (number of scored claims + 2); "
         "topic scores use only articles covering the topic or one of its sub-topics.", lang="en")))
+    abox.add((activity, PROV.used, config.KG_DATASET_IRI))
+    abox.add((activity, PROV.wasAssociatedWith, config.PIPELINE_AGENT))
 
     for source in set(abox.subjects(RDF.type, NC.NewsAgency)) | set(abox.subjects(RDF.type, NC.Blog)) | set(
             abox.subjects(RDF.type, NC.SocialMediaPlatform)):
@@ -92,6 +108,8 @@ def add_trust_metrics(abox: Graph, tbox: Graph) -> dict:
         abox.add((node, NC.topicTrustScore, Literal(smoothed(scores), datatype=XSD.float)))
         abox.add((node, NC.assessmentBasis, Literal(len(scores), datatype=XSD.nonNegativeInteger)))
         abox.add((node, PROV.wasGeneratedBy, activity))
+        for report in sorted(reports_by_source_topic[(source, topic)]):
+            abox.add((node, PROV.wasDerivedFrom, report))
         abox.add((node, NC.isSynthetic, Literal(True)))
 
     return {"scored_claims": len(claim_score), "assessments": len(by_source_topic)}

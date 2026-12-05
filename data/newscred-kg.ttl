@@ -357,6 +357,7 @@
 <https://w3id.org/newscred/resource/assessment/daily-spark--elections> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of daily-spark on elections"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f14> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/daily-spark> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/elections> ;
@@ -367,6 +368,9 @@
 <https://w3id.org/newscred/resource/assessment/daily-spark--health> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of daily-spark on health"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f05>,
+        <https://w3id.org/newscred/resource/factcheck/f06>,
+        <https://w3id.org/newscred/resource/factcheck/f23> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/daily-spark> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/health> ;
@@ -377,6 +381,7 @@
 <https://w3id.org/newscred/resource/assessment/daily-spark--nutrition> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of daily-spark on nutrition"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f23> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/daily-spark> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/nutrition> ;
@@ -387,6 +392,7 @@
 <https://w3id.org/newscred/resource/assessment/daily-spark--politics> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of daily-spark on politics"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f14> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/daily-spark> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/politics> ;
@@ -397,6 +403,8 @@
 <https://w3id.org/newscred/resource/assessment/global-brief--economy> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of global-brief on economy"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f12>,
+        <https://w3id.org/newscred/resource/factcheck/f13> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/global-brief> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/economy> ;
@@ -407,6 +415,7 @@
 <https://w3id.org/newscred/resource/assessment/global-brief--energy> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of global-brief on energy"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f13> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/global-brief> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/energy> ;
@@ -417,6 +426,7 @@
 <https://w3id.org/newscred/resource/assessment/global-brief--health> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of global-brief on health"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f11> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/global-brief> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/health> ;
@@ -427,6 +437,7 @@
 <https://w3id.org/newscred/resource/assessment/global-brief--nutrition> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of global-brief on nutrition"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f11> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/global-brief> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/nutrition> ;
@@ -437,6 +448,7 @@
 <https://w3id.org/newscred/resource/assessment/global-brief--science> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of global-brief on science"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f10> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/global-brief> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/science> ;
@@ -447,6 +459,7 @@
 <https://w3id.org/newscred/resource/assessment/global-brief--space> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of global-brief on space"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f10> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/global-brief> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/space> ;
@@ -457,6 +470,7 @@
 <https://w3id.org/newscred/resource/assessment/meridian-press--artificial-intelligence> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of meridian-press on artificial-intelligence"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f04> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/meridian-press> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/artificial-intelligence> ;
@@ -467,6 +481,8 @@
 <https://w3id.org/newscred/resource/assessment/meridian-press--climate> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of meridian-press on climate"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f03>,
+        <https://w3id.org/newscred/resource/factcheck/f20> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/meridian-press> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/climate> ;
@@ -477,6 +493,8 @@
 <https://w3id.org/newscred/resource/assessment/meridian-press--economy> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of meridian-press on economy"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f03>,
+        <https://w3id.org/newscred/resource/factcheck/f22> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/meridian-press> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/economy> ;
@@ -487,6 +505,8 @@
 <https://w3id.org/newscred/resource/assessment/meridian-press--energy> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of meridian-press on energy"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f03>,
+        <https://w3id.org/newscred/resource/factcheck/f22> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/meridian-press> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/energy> ;
@@ -497,6 +517,8 @@
 <https://w3id.org/newscred/resource/assessment/meridian-press--politics> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of meridian-press on politics"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f04>,
+        <https://w3id.org/newscred/resource/factcheck/f22> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/meridian-press> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/politics> ;
@@ -507,6 +529,8 @@
 <https://w3id.org/newscred/resource/assessment/meridian-press--science> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of meridian-press on science"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f03>,
+        <https://w3id.org/newscred/resource/factcheck/f20> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/meridian-press> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/science> ;
@@ -517,6 +541,7 @@
 <https://w3id.org/newscred/resource/assessment/meridian-press--technology> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of meridian-press on technology"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f04> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/meridian-press> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/technology> ;
@@ -527,6 +552,7 @@
 <https://w3id.org/newscred/resource/assessment/nile-wire--artificial-intelligence> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of nile-wire on artificial-intelligence"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f26> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/nile-wire> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/artificial-intelligence> ;
@@ -537,6 +563,7 @@
 <https://w3id.org/newscred/resource/assessment/nile-wire--cybersecurity> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of nile-wire on cybersecurity"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f27> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/nile-wire> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/cybersecurity> ;
@@ -547,6 +574,7 @@
 <https://w3id.org/newscred/resource/assessment/nile-wire--economy> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of nile-wire on economy"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f01> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/nile-wire> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/economy> ;
@@ -557,6 +585,7 @@
 <https://w3id.org/newscred/resource/assessment/nile-wire--health> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of nile-wire on health"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f02> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/nile-wire> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/health> ;
@@ -567,6 +596,7 @@
 <https://w3id.org/newscred/resource/assessment/nile-wire--politics> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of nile-wire on politics"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f27> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/nile-wire> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/politics> ;
@@ -577,6 +607,8 @@
 <https://w3id.org/newscred/resource/assessment/nile-wire--technology> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of nile-wire on technology"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f26>,
+        <https://w3id.org/newscred/resource/factcheck/f27> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/nile-wire> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/technology> ;
@@ -587,6 +619,7 @@
 <https://w3id.org/newscred/resource/assessment/nile-wire--vaccines> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of nile-wire on vaccines"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f02> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/nile-wire> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/vaccines> ;
@@ -597,6 +630,8 @@
 <https://w3id.org/newscred/resource/assessment/pharos-health--health> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of pharos-health on health"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f17>,
+        <https://w3id.org/newscred/resource/factcheck/f18> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/pharos-health> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/health> ;
@@ -607,6 +642,8 @@
 <https://w3id.org/newscred/resource/assessment/pharos-health--nutrition> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of pharos-health on nutrition"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f17>,
+        <https://w3id.org/newscred/resource/factcheck/f18> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/pharos-health> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/nutrition> ;
@@ -617,6 +654,9 @@
 <https://w3id.org/newscred/resource/assessment/techpulse--cybersecurity> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of techpulse on cybersecurity"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f08>,
+        <https://w3id.org/newscred/resource/factcheck/f09>,
+        <https://w3id.org/newscred/resource/factcheck/f19> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/techpulse> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/cybersecurity> ;
@@ -627,6 +667,8 @@
 <https://w3id.org/newscred/resource/assessment/techpulse--health> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of techpulse on health"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f08>,
+        <https://w3id.org/newscred/resource/factcheck/f09> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/techpulse> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/health> ;
@@ -637,6 +679,9 @@
 <https://w3id.org/newscred/resource/assessment/techpulse--technology> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of techpulse on technology"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f08>,
+        <https://w3id.org/newscred/resource/factcheck/f09>,
+        <https://w3id.org/newscred/resource/factcheck/f19> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/techpulse> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/technology> ;
@@ -647,6 +692,7 @@
 <https://w3id.org/newscred/resource/assessment/truthline--health> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of truthline on health"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f15> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/truthline> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/health> ;
@@ -657,6 +703,7 @@
 <https://w3id.org/newscred/resource/assessment/truthline--politics> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of truthline on politics"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f16> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/truthline> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/politics> ;
@@ -667,6 +714,7 @@
 <https://w3id.org/newscred/resource/assessment/truthline--technology> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of truthline on technology"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f15> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/truthline> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/technology> ;
@@ -677,6 +725,7 @@
 <https://w3id.org/newscred/resource/assessment/viral-feed--climate> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of viral-feed on climate"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f21> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/viral-feed> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/climate> ;
@@ -687,6 +736,8 @@
 <https://w3id.org/newscred/resource/assessment/viral-feed--health> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of viral-feed on health"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f07>,
+        <https://w3id.org/newscred/resource/factcheck/f25> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/viral-feed> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/health> ;
@@ -697,6 +748,7 @@
 <https://w3id.org/newscred/resource/assessment/viral-feed--science> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of viral-feed on science"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f21> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/viral-feed> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/science> ;
@@ -707,6 +759,8 @@
 <https://w3id.org/newscred/resource/assessment/viral-feed--vaccines> a owl:NamedIndividual,
         nc:TrustAssessment ;
     rdfs:label "Trust of viral-feed on vaccines"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/factcheck/f07>,
+        <https://w3id.org/newscred/resource/factcheck/f25> ;
     prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/trust-metric-v1> ;
     nc:assessesSource <https://w3id.org/newscred/resource/source/viral-feed> ;
     nc:assessesTopic <https://w3id.org/newscred/resource/topic/vaccines> ;
@@ -764,6 +818,12 @@
     nc:userInterest <https://w3id.org/newscred/resource/topic/artificial-intelligence>,
         <https://w3id.org/newscred/resource/topic/cybersecurity> ;
     nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
+
+<https://w3id.org/newscred/resource/activity/kg-build> a owl:NamedIndividual,
+        prov:Activity ;
+    rdfs:label "Knowledge-graph build: clean data/raw and convert it to RDF"@en ;
+    prov:used <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    prov:wasAssociatedWith <https://w3id.org/newscred/resource/agent/newscred-pipeline> .
 
 <https://w3id.org/newscred/resource/article/a02> a owl:NamedIndividual,
         nc:NewsReport ;
@@ -1108,304 +1168,11 @@
     nc:sourceRecordID "claims:c30" ;
     nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
 
-<https://w3id.org/newscred/resource/factcheck/f01> a owl:NamedIndividual,
-        nc:FactCheckReport ;
-    rdfs:label "Fact-check f01: Correct"@en ;
-    nc:hasNormalizedVerdict nc:Verdict_True ;
-    nc:isSynthetic true ;
-    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
-    nc:reportedVerdict "Correct" ;
-    nc:reviewDate "2026-09-03T12:00:00+00:00"^^xsd:dateTime ;
-    nc:reviewURL "https://factlens.example.org/reviews/f01"^^xsd:anyURI ;
-    nc:reviewedClaimText "Cairo metro expansion added three stations." ;
-    nc:sourceRecordID "factchecks:f01" ;
-    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
-
-<https://w3id.org/newscred/resource/factcheck/f02> a owl:NamedIndividual,
-        nc:FactCheckReport ;
-    rdfs:label "Fact-check f02: Accurate"@en ;
-    nc:hasNormalizedVerdict nc:Verdict_True ;
-    nc:isSynthetic true ;
-    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/vericheck> ;
-    nc:reportedVerdict "Accurate" ;
-    nc:reviewDate "2026-09-06T12:00:00+00:00"^^xsd:dateTime ;
-    nc:reviewURL "https://vericheck.example.org/reviews/f02"^^xsd:anyURI ;
-    nc:reviewedClaimText "Flu vaccine uptake in Egypt increased this season." ;
-    nc:sourceRecordID "factchecks:f02" ;
-    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
-
-<https://w3id.org/newscred/resource/factcheck/f03> a owl:NamedIndividual,
-        nc:FactCheckReport ;
-    rdfs:label "Fact-check f03: Correct"@en ;
-    nc:hasNormalizedVerdict nc:Verdict_True ;
-    nc:isSynthetic true ;
-    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
-    nc:reportedVerdict "Correct" ;
-    nc:reviewDate "2026-09-08T12:00:00+00:00"^^xsd:dateTime ;
-    nc:reviewURL "https://factlens.example.org/reviews/f03"^^xsd:anyURI ;
-    nc:reviewedClaimText "Aswan solar plants connected to grid." ;
-    nc:sourceRecordID "factchecks:f03" ;
-    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
-
-<https://w3id.org/newscred/resource/factcheck/f04> a owl:NamedIndividual,
-        nc:FactCheckReport ;
-    rdfs:label "Fact-check f04: Mostly accurate"@en ;
-    nc:hasNormalizedVerdict nc:Verdict_MostlyTrue ;
-    nc:isSynthetic true ;
-    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
-    nc:reportedVerdict "Mostly accurate" ;
-    nc:reviewDate "2026-09-09T12:00:00+00:00"^^xsd:dateTime ;
-    nc:reviewURL "https://claimwatch.example.org/reviews/f04"^^xsd:anyURI ;
-    nc:reviewedClaimText "EU AI rules classify systems by risk." ;
-    nc:sourceRecordID "factchecks:f04" ;
-    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
-
-<https://w3id.org/newscred/resource/factcheck/f05> a owl:NamedIndividual,
-        nc:FactCheckReport ;
-    rdfs:label "Fact-check f05: False"@en ;
-    nc:hasNormalizedVerdict nc:Verdict_False ;
-    nc:isSynthetic true ;
-    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/vericheck> ;
-    nc:reportedVerdict "False" ;
-    nc:reviewDate "2026-09-10T12:00:00+00:00"^^xsd:dateTime ;
-    nc:reviewURL "https://vericheck.example.org/reviews/f05"^^xsd:anyURI ;
-    nc:reviewedClaimText "Hot water every 15 minutes kills flu virus." ;
-    nc:sourceRecordID "factchecks:f05" ;
-    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
-
-<https://w3id.org/newscred/resource/factcheck/f06> a owl:NamedIndividual,
-        nc:FactCheckReport ;
-    rdfs:label "Fact-check f06: Fabricated"@en ;
-    nc:hasNormalizedVerdict nc:Verdict_False ;
-    nc:isSynthetic true ;
-    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
-    nc:reportedVerdict "Fabricated" ;
-    nc:reviewDate "2026-09-10T15:00:00+00:00"^^xsd:dateTime ;
-    nc:reviewURL "https://factlens.example.org/reviews/f06"^^xsd:anyURI ;
-    nc:reviewedClaimText "WHO recommends hot water as flu cure." ;
-    nc:sourceRecordID "factchecks:f06" ;
-    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
-
-<https://w3id.org/newscred/resource/factcheck/f07> a owl:NamedIndividual,
-        nc:FactCheckReport ;
-    rdfs:label "Fact-check f07: Pants on fire"@en ;
-    nc:hasNormalizedVerdict nc:Verdict_False ;
-    nc:isSynthetic true ;
-    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/checkpoint> ;
-    nc:reportedVerdict "Pants on fire" ;
-    nc:reviewDate "2026-09-11T12:00:00+00:00"^^xsd:dateTime ;
-    nc:reviewURL "https://checkpoint-review.example.org/reviews/f07"^^xsd:anyURI ;
-    nc:reviewedClaimText "Vaccine makes skin magnetic." ;
-    nc:sourceRecordID "factchecks:f07" ;
-    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
-
-<https://w3id.org/newscred/resource/factcheck/f08> a owl:NamedIndividual,
-        nc:FactCheckReport ;
-    rdfs:label "Fact-check f08: Mostly accurate"@en ;
-    nc:hasNormalizedVerdict nc:Verdict_MostlyTrue ;
-    nc:isSynthetic true ;
-    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/vericheck> ;
-    nc:reportedVerdict "Mostly accurate" ;
-    nc:reviewDate "2026-09-12T12:00:00+00:00"^^xsd:dateTime ;
-    nc:reviewURL "https://vericheck.example.org/reviews/f08"^^xsd:anyURI ;
-    nc:reviewedClaimText "Ransomware disrupted twelve hospitals." ;
-    nc:sourceRecordID "factchecks:f08" ;
-    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
-
-<https://w3id.org/newscred/resource/factcheck/f09> a owl:NamedIndividual,
-        nc:FactCheckReport ;
-    rdfs:label "Fact-check f09: Exaggerated"@en ;
-    nc:hasNormalizedVerdict nc:Verdict_MostlyFalse ;
-    nc:isSynthetic true ;
-    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
-    nc:reportedVerdict "Exaggerated" ;
-    nc:reviewDate "2026-09-13T12:00:00+00:00"^^xsd:dateTime ;
-    nc:reviewURL "https://claimwatch.example.org/reviews/f09"^^xsd:anyURI ;
-    nc:reviewedClaimText "Ransomware attack disrupted 12 hospitals." ;
-    nc:sourceRecordID "factchecks:f09" ;
-    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
-
-<https://w3id.org/newscred/resource/factcheck/f10> a owl:NamedIndividual,
-        nc:FactCheckReport ;
-    rdfs:label "Fact-check f10: Mostly correct"@en ;
-    nc:hasNormalizedVerdict nc:Verdict_MostlyTrue ;
-    nc:isSynthetic true ;
-    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
-    nc:reportedVerdict "Mostly correct" ;
-    nc:reviewDate "2026-09-13T12:00:00+00:00"^^xsd:dateTime ;
-    nc:reviewURL "https://factlens.example.org/reviews/f10"^^xsd:anyURI ;
-    nc:reviewedClaimText "Lunar survey mapped ice near south pole." ;
-    nc:sourceRecordID "factchecks:f10" ;
-    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
-
-<https://w3id.org/newscred/resource/factcheck/f11> a owl:NamedIndividual,
-        nc:FactCheckReport ;
-    rdfs:label "Fact-check f11: False"@en ;
-    nc:hasNormalizedVerdict nc:Verdict_False ;
-    nc:isSynthetic true ;
-    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/vericheck> ;
-    nc:reportedVerdict "False" ;
-    nc:reviewDate "2026-09-14T12:00:00+00:00"^^xsd:dateTime ;
-    nc:reviewURL "https://vericheck.example.org/reviews/f11"^^xsd:anyURI ;
-    nc:reviewedClaimText "Coffee prevents all cancers." ;
-    nc:sourceRecordID "factchecks:f11" ;
-    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
-
-<https://w3id.org/newscred/resource/factcheck/f12> a owl:NamedIndividual,
-        nc:FactCheckReport ;
-    rdfs:label "Fact-check f12: Correct"@en ;
-    nc:hasNormalizedVerdict nc:Verdict_True ;
-    nc:isSynthetic true ;
-    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
-    nc:reportedVerdict "Correct" ;
-    nc:reviewDate "2026-09-15T12:00:00+00:00"^^xsd:dateTime ;
-    nc:reviewURL "https://factlens.example.org/reviews/f12"^^xsd:anyURI ;
-    nc:reviewedClaimText "Central bank held rates steady." ;
-    nc:sourceRecordID "factchecks:f12" ;
-    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
-
-<https://w3id.org/newscred/resource/factcheck/f13> a owl:NamedIndividual,
-        nc:FactCheckReport ;
-    rdfs:label "Fact-check f13: Mostly accurate"@en ;
-    nc:hasNormalizedVerdict nc:Verdict_MostlyTrue ;
-    nc:isSynthetic true ;
-    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
-    nc:reportedVerdict "Mostly accurate" ;
-    nc:reviewDate "2026-09-16T12:00:00+00:00"^^xsd:dateTime ;
-    nc:reviewURL "https://claimwatch.example.org/reviews/f13"^^xsd:anyURI ;
-    nc:reviewedClaimText "Oil demand growth slowing as EV sales rise." ;
-    nc:sourceRecordID "factchecks:f13" ;
-    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
-
-<https://w3id.org/newscred/resource/factcheck/f14> a owl:NamedIndividual,
-        nc:FactCheckReport ;
-    rdfs:label "Fact-check f14: False"@en ;
-    nc:hasNormalizedVerdict nc:Verdict_False ;
-    nc:isSynthetic true ;
-    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/checkpoint> ;
-    nc:reportedVerdict "False" ;
-    nc:reviewDate "2026-09-17T12:00:00+00:00"^^xsd:dateTime ;
-    nc:reviewURL "https://checkpoint-review.example.org/reviews/f14"^^xsd:anyURI ;
-    nc:reviewedClaimText "Election decided before voting." ;
-    nc:sourceRecordID "factchecks:f14" ;
-    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
-
-<https://w3id.org/newscred/resource/factcheck/f15> a owl:NamedIndividual,
-        nc:FactCheckReport ;
-    rdfs:label "Fact-check f15: No evidence; false"@en ;
-    nc:hasNormalizedVerdict nc:Verdict_False ;
-    nc:isSynthetic true ;
-    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/vericheck> ;
-    nc:reportedVerdict "No evidence; false" ;
-    nc:reviewDate "2026-09-18T12:00:00+00:00"^^xsd:dateTime ;
-    nc:reviewURL "https://vericheck.example.org/reviews/f15"^^xsd:anyURI ;
-    nc:reviewedClaimText "5G masts cause headaches." ;
-    nc:sourceRecordID "factchecks:f15" ;
-    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
-
-<https://w3id.org/newscred/resource/factcheck/f16> a owl:NamedIndividual,
-        nc:FactCheckReport ;
-    rdfs:label "Fact-check f16: Accurate"@en ;
-    nc:hasNormalizedVerdict nc:Verdict_True ;
-    nc:isSynthetic true ;
-    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
-    nc:reportedVerdict "Accurate" ;
-    nc:reviewDate "2026-09-19T12:00:00+00:00"^^xsd:dateTime ;
-    nc:reviewURL "https://claimwatch.example.org/reviews/f16"^^xsd:anyURI ;
-    nc:reviewedClaimText "Alexandria council approved bike lanes." ;
-    nc:sourceRecordID "factchecks:f16" ;
-    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
-
-<https://w3id.org/newscred/resource/factcheck/f17> a owl:NamedIndividual,
-        nc:FactCheckReport ;
-    rdfs:label "Fact-check f17: Mostly correct"@en ;
-    nc:hasNormalizedVerdict nc:Verdict_MostlyTrue ;
-    nc:isSynthetic true ;
-    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
-    nc:reportedVerdict "Mostly correct" ;
-    nc:reviewDate "2026-09-20T12:00:00+00:00"^^xsd:dateTime ;
-    nc:reviewURL "https://factlens.example.org/reviews/f17"^^xsd:anyURI ;
-    nc:reviewedClaimText "Mediterranean diet linked to lower heart risk." ;
-    nc:sourceRecordID "factchecks:f17" ;
-    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
-
-<https://w3id.org/newscred/resource/factcheck/f18> a owl:NamedIndividual,
-        nc:FactCheckReport ;
-    rdfs:label "Fact-check f18: False"@en ;
-    nc:hasNormalizedVerdict nc:Verdict_False ;
-    nc:isSynthetic true ;
-    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/vericheck> ;
-    nc:reportedVerdict "False" ;
-    nc:reviewDate "2026-09-21T12:00:00+00:00"^^xsd:dateTime ;
-    nc:reviewURL "https://vericheck.example.org/reviews/f18"^^xsd:anyURI ;
-    nc:reviewedClaimText "Vitamin C megadoses cure colds." ;
-    nc:sourceRecordID "factchecks:f18" ;
-    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
-
-<https://w3id.org/newscred/resource/factcheck/f19> a owl:NamedIndividual,
-        nc:FactCheckReport ;
-    rdfs:label "Fact-check f19: Half true"@en ;
-    nc:hasNormalizedVerdict nc:Verdict_Mixture ;
-    nc:isSynthetic true ;
-    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/checkpoint> ;
-    nc:reportedVerdict "Half true" ;
-    nc:reviewDate "2026-09-23T12:00:00+00:00"^^xsd:dateTime ;
-    nc:reviewURL "https://checkpoint-review.example.org/reviews/f19"^^xsd:anyURI ;
-    nc:reviewedClaimText "Phishing succeeds because of password reuse." ;
-    nc:sourceRecordID "factchecks:f19" ;
-    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
-
-<https://w3id.org/newscred/resource/factcheck/f20> a owl:NamedIndividual,
-        nc:FactCheckReport ;
-    rdfs:label "Fact-check f20: Correct"@en ;
-    nc:hasNormalizedVerdict nc:Verdict_True ;
-    nc:isSynthetic true ;
-    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
-    nc:reportedVerdict "Correct" ;
-    nc:reviewDate "2026-09-25T12:00:00+00:00"^^xsd:dateTime ;
-    nc:reviewURL "https://factlens.example.org/reviews/f20"^^xsd:anyURI ;
-    nc:reviewedClaimText "Southern European cities set heat records." ;
-    nc:sourceRecordID "factchecks:f20" ;
-    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
-
-<https://w3id.org/newscred/resource/factcheck/f21> a owl:NamedIndividual,
-        nc:FactCheckReport ;
-    rdfs:label "Fact-check f21: False"@en ;
-    nc:hasNormalizedVerdict nc:Verdict_False ;
-    nc:isSynthetic true ;
-    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/checkpoint> ;
-    nc:reportedVerdict "False" ;
-    nc:reviewDate "2026-09-26T12:00:00+00:00"^^xsd:dateTime ;
-    nc:reviewURL "https://checkpoint-review.example.org/reviews/f21"^^xsd:anyURI ;
-    nc:reviewedClaimText "Climate change is a hoax." ;
-    nc:sourceRecordID "factchecks:f21" ;
-    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
-
-<https://w3id.org/newscred/resource/factcheck/f22> a owl:NamedIndividual,
-        nc:FactCheckReport ;
-    rdfs:label "Fact-check f22: Mostly accurate"@en ;
-    nc:hasNormalizedVerdict nc:Verdict_MostlyTrue ;
-    nc:isSynthetic true ;
-    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
-    nc:reportedVerdict "Mostly accurate" ;
-    nc:reviewDate "2026-09-27T12:00:00+00:00"^^xsd:dateTime ;
-    nc:reviewURL "https://claimwatch.example.org/reviews/f22"^^xsd:anyURI ;
-    nc:reviewedClaimText "AU summit put energy access on agenda." ;
-    nc:sourceRecordID "factchecks:f22" ;
-    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
-
-<https://w3id.org/newscred/resource/factcheck/f23> a owl:NamedIndividual,
-        nc:FactCheckReport ;
-    rdfs:label "Fact-check f23: False"@en ;
-    nc:hasNormalizedVerdict nc:Verdict_False ;
-    nc:isSynthetic true ;
-    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/vericheck> ;
-    nc:reportedVerdict "False" ;
-    nc:reviewDate "2026-09-28T12:00:00+00:00"^^xsd:dateTime ;
-    nc:reviewURL "https://vericheck.example.org/reviews/f23"^^xsd:anyURI ;
-    nc:reviewedClaimText "Chocolate-only diet melts belly fat." ;
-    nc:sourceRecordID "factchecks:f23" ;
-    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
+<https://w3id.org/newscred/resource/dataset/newscred-kg> a owl:NamedIndividual,
+        prov:Entity ;
+    rdfs:label "NewsCred knowledge graph (data/newscred-kg.ttl)"@en ;
+    prov:wasDerivedFrom <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> ;
+    prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/kg-build> .
 
 <https://w3id.org/newscred/resource/factcheck/f24> a owl:NamedIndividual,
         nc:FactCheckReport ;
@@ -1418,45 +1185,6 @@
     nc:reviewURL "https://checkpoint-review.example.org/reviews/f24"^^xsd:anyURI ;
     nc:reviewedClaimText "Ballot boxes filled before polls opened." ;
     nc:sourceRecordID "factchecks:f24" ;
-    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
-
-<https://w3id.org/newscred/resource/factcheck/f25> a owl:NamedIndividual,
-        nc:FactCheckReport ;
-    rdfs:label "Fact-check f25: False"@en ;
-    nc:hasNormalizedVerdict nc:Verdict_False ;
-    nc:isSynthetic true ;
-    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
-    nc:reportedVerdict "False" ;
-    nc:reviewDate "2026-09-12T12:00:00+00:00"^^xsd:dateTime ;
-    nc:reviewURL "https://factlens.example.org/reviews/f25"^^xsd:anyURI ;
-    nc:reviewedClaimText "Vaccines contain tracking microchips." ;
-    nc:sourceRecordID "factchecks:f25" ;
-    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
-
-<https://w3id.org/newscred/resource/factcheck/f26> a owl:NamedIndividual,
-        nc:FactCheckReport ;
-    rdfs:label "Fact-check f26: Accurate"@en ;
-    nc:hasNormalizedVerdict nc:Verdict_True ;
-    nc:isSynthetic true ;
-    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
-    nc:reportedVerdict "Accurate" ;
-    nc:reviewDate "2026-09-29T00:00:00+00:00"^^xsd:dateTime ;
-    nc:reviewURL "https://claimwatch.example.org/reviews/f26"^^xsd:anyURI ;
-    nc:reviewedClaimText "Egypt launched a national programme to train people in AI skills." ;
-    nc:sourceRecordID "factchecks:f26" ;
-    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
-
-<https://w3id.org/newscred/resource/factcheck/f27> a owl:NamedIndividual,
-        nc:FactCheckReport ;
-    rdfs:label "Fact-check f27: correct"@en ;
-    nc:hasNormalizedVerdict nc:Verdict_True ;
-    nc:isSynthetic true ;
-    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
-    nc:reportedVerdict "correct" ;
-    nc:reviewDate "2026-09-24T09:00:00+00:00"^^xsd:dateTime ;
-    nc:reviewURL "https://factlens.example.org/reviews/f27"^^xsd:anyURI ;
-    nc:reviewedClaimText "Parliament debated an amendment to the data protection law." ;
-    nc:sourceRecordID "factchecks:f27" ;
     nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
 
 <https://w3id.org/newscred/resource/location/addis-ababa> a owl:NamedIndividual,
@@ -1520,6 +1248,10 @@
     nc:isSynthetic false ;
     nc:locatedIn <https://w3id.org/newscred/resource/location/north-america> ;
     nc:sourceRecordID "entities:united-states" .
+
+<https://w3id.org/newscred/resource/agent/newscred-pipeline> a owl:NamedIndividual,
+        prov:SoftwareAgent ;
+    rdfs:label "NewsCred pipeline (python -m newscred)"@en .
 
 <https://w3id.org/newscred/resource/author/amara-okafor> a owl:NamedIndividual,
         nc:Author ;
@@ -1601,6 +1333,71 @@
     nc:sourceRecordID "authors:viralfeed-newsdrop" ;
     nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
 
+<https://w3id.org/newscred/resource/factcheck/f01> a owl:NamedIndividual,
+        nc:FactCheckReport ;
+    rdfs:label "Fact-check f01: Correct"@en ;
+    nc:hasNormalizedVerdict nc:Verdict_True ;
+    nc:isSynthetic true ;
+    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    nc:reportedVerdict "Correct" ;
+    nc:reviewDate "2026-09-03T12:00:00+00:00"^^xsd:dateTime ;
+    nc:reviewURL "https://factlens.example.org/reviews/f01"^^xsd:anyURI ;
+    nc:reviewedClaimText "Cairo metro expansion added three stations." ;
+    nc:sourceRecordID "factchecks:f01" ;
+    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
+
+<https://w3id.org/newscred/resource/factcheck/f05> a owl:NamedIndividual,
+        nc:FactCheckReport ;
+    rdfs:label "Fact-check f05: False"@en ;
+    nc:hasNormalizedVerdict nc:Verdict_False ;
+    nc:isSynthetic true ;
+    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/vericheck> ;
+    nc:reportedVerdict "False" ;
+    nc:reviewDate "2026-09-10T12:00:00+00:00"^^xsd:dateTime ;
+    nc:reviewURL "https://vericheck.example.org/reviews/f05"^^xsd:anyURI ;
+    nc:reviewedClaimText "Hot water every 15 minutes kills flu virus." ;
+    nc:sourceRecordID "factchecks:f05" ;
+    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
+
+<https://w3id.org/newscred/resource/factcheck/f06> a owl:NamedIndividual,
+        nc:FactCheckReport ;
+    rdfs:label "Fact-check f06: Fabricated"@en ;
+    nc:hasNormalizedVerdict nc:Verdict_False ;
+    nc:isSynthetic true ;
+    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    nc:reportedVerdict "Fabricated" ;
+    nc:reviewDate "2026-09-10T15:00:00+00:00"^^xsd:dateTime ;
+    nc:reviewURL "https://factlens.example.org/reviews/f06"^^xsd:anyURI ;
+    nc:reviewedClaimText "WHO recommends hot water as flu cure." ;
+    nc:sourceRecordID "factchecks:f06" ;
+    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
+
+<https://w3id.org/newscred/resource/factcheck/f12> a owl:NamedIndividual,
+        nc:FactCheckReport ;
+    rdfs:label "Fact-check f12: Correct"@en ;
+    nc:hasNormalizedVerdict nc:Verdict_True ;
+    nc:isSynthetic true ;
+    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    nc:reportedVerdict "Correct" ;
+    nc:reviewDate "2026-09-15T12:00:00+00:00"^^xsd:dateTime ;
+    nc:reviewURL "https://factlens.example.org/reviews/f12"^^xsd:anyURI ;
+    nc:reviewedClaimText "Central bank held rates steady." ;
+    nc:sourceRecordID "factchecks:f12" ;
+    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
+
+<https://w3id.org/newscred/resource/factcheck/f16> a owl:NamedIndividual,
+        nc:FactCheckReport ;
+    rdfs:label "Fact-check f16: Accurate"@en ;
+    nc:hasNormalizedVerdict nc:Verdict_True ;
+    nc:isSynthetic true ;
+    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
+    nc:reportedVerdict "Accurate" ;
+    nc:reviewDate "2026-09-19T12:00:00+00:00"^^xsd:dateTime ;
+    nc:reviewURL "https://claimwatch.example.org/reviews/f16"^^xsd:anyURI ;
+    nc:reviewedClaimText "Alexandria council approved bike lanes." ;
+    nc:sourceRecordID "factchecks:f16" ;
+    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
+
 <https://w3id.org/newscred/resource/location/africa> a owl:NamedIndividual,
         nc:Location ;
     rdfs:label "Africa"@en ;
@@ -1673,6 +1470,201 @@
     nc:sourceRecordID "authors:rami-nabil" ;
     nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
 
+<https://w3id.org/newscred/resource/factcheck/f02> a owl:NamedIndividual,
+        nc:FactCheckReport ;
+    rdfs:label "Fact-check f02: Accurate"@en ;
+    nc:hasNormalizedVerdict nc:Verdict_True ;
+    nc:isSynthetic true ;
+    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/vericheck> ;
+    nc:reportedVerdict "Accurate" ;
+    nc:reviewDate "2026-09-06T12:00:00+00:00"^^xsd:dateTime ;
+    nc:reviewURL "https://vericheck.example.org/reviews/f02"^^xsd:anyURI ;
+    nc:reviewedClaimText "Flu vaccine uptake in Egypt increased this season." ;
+    nc:sourceRecordID "factchecks:f02" ;
+    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
+
+<https://w3id.org/newscred/resource/factcheck/f07> a owl:NamedIndividual,
+        nc:FactCheckReport ;
+    rdfs:label "Fact-check f07: Pants on fire"@en ;
+    nc:hasNormalizedVerdict nc:Verdict_False ;
+    nc:isSynthetic true ;
+    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/checkpoint> ;
+    nc:reportedVerdict "Pants on fire" ;
+    nc:reviewDate "2026-09-11T12:00:00+00:00"^^xsd:dateTime ;
+    nc:reviewURL "https://checkpoint-review.example.org/reviews/f07"^^xsd:anyURI ;
+    nc:reviewedClaimText "Vaccine makes skin magnetic." ;
+    nc:sourceRecordID "factchecks:f07" ;
+    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
+
+<https://w3id.org/newscred/resource/factcheck/f10> a owl:NamedIndividual,
+        nc:FactCheckReport ;
+    rdfs:label "Fact-check f10: Mostly correct"@en ;
+    nc:hasNormalizedVerdict nc:Verdict_MostlyTrue ;
+    nc:isSynthetic true ;
+    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    nc:reportedVerdict "Mostly correct" ;
+    nc:reviewDate "2026-09-13T12:00:00+00:00"^^xsd:dateTime ;
+    nc:reviewURL "https://factlens.example.org/reviews/f10"^^xsd:anyURI ;
+    nc:reviewedClaimText "Lunar survey mapped ice near south pole." ;
+    nc:sourceRecordID "factchecks:f10" ;
+    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
+
+<https://w3id.org/newscred/resource/factcheck/f11> a owl:NamedIndividual,
+        nc:FactCheckReport ;
+    rdfs:label "Fact-check f11: False"@en ;
+    nc:hasNormalizedVerdict nc:Verdict_False ;
+    nc:isSynthetic true ;
+    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/vericheck> ;
+    nc:reportedVerdict "False" ;
+    nc:reviewDate "2026-09-14T12:00:00+00:00"^^xsd:dateTime ;
+    nc:reviewURL "https://vericheck.example.org/reviews/f11"^^xsd:anyURI ;
+    nc:reviewedClaimText "Coffee prevents all cancers." ;
+    nc:sourceRecordID "factchecks:f11" ;
+    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
+
+<https://w3id.org/newscred/resource/factcheck/f13> a owl:NamedIndividual,
+        nc:FactCheckReport ;
+    rdfs:label "Fact-check f13: Mostly accurate"@en ;
+    nc:hasNormalizedVerdict nc:Verdict_MostlyTrue ;
+    nc:isSynthetic true ;
+    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
+    nc:reportedVerdict "Mostly accurate" ;
+    nc:reviewDate "2026-09-16T12:00:00+00:00"^^xsd:dateTime ;
+    nc:reviewURL "https://claimwatch.example.org/reviews/f13"^^xsd:anyURI ;
+    nc:reviewedClaimText "Oil demand growth slowing as EV sales rise." ;
+    nc:sourceRecordID "factchecks:f13" ;
+    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
+
+<https://w3id.org/newscred/resource/factcheck/f14> a owl:NamedIndividual,
+        nc:FactCheckReport ;
+    rdfs:label "Fact-check f14: False"@en ;
+    nc:hasNormalizedVerdict nc:Verdict_False ;
+    nc:isSynthetic true ;
+    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/checkpoint> ;
+    nc:reportedVerdict "False" ;
+    nc:reviewDate "2026-09-17T12:00:00+00:00"^^xsd:dateTime ;
+    nc:reviewURL "https://checkpoint-review.example.org/reviews/f14"^^xsd:anyURI ;
+    nc:reviewedClaimText "Election decided before voting." ;
+    nc:sourceRecordID "factchecks:f14" ;
+    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
+
+<https://w3id.org/newscred/resource/factcheck/f15> a owl:NamedIndividual,
+        nc:FactCheckReport ;
+    rdfs:label "Fact-check f15: No evidence; false"@en ;
+    nc:hasNormalizedVerdict nc:Verdict_False ;
+    nc:isSynthetic true ;
+    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/vericheck> ;
+    nc:reportedVerdict "No evidence; false" ;
+    nc:reviewDate "2026-09-18T12:00:00+00:00"^^xsd:dateTime ;
+    nc:reviewURL "https://vericheck.example.org/reviews/f15"^^xsd:anyURI ;
+    nc:reviewedClaimText "5G masts cause headaches." ;
+    nc:sourceRecordID "factchecks:f15" ;
+    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
+
+<https://w3id.org/newscred/resource/factcheck/f17> a owl:NamedIndividual,
+        nc:FactCheckReport ;
+    rdfs:label "Fact-check f17: Mostly correct"@en ;
+    nc:hasNormalizedVerdict nc:Verdict_MostlyTrue ;
+    nc:isSynthetic true ;
+    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    nc:reportedVerdict "Mostly correct" ;
+    nc:reviewDate "2026-09-20T12:00:00+00:00"^^xsd:dateTime ;
+    nc:reviewURL "https://factlens.example.org/reviews/f17"^^xsd:anyURI ;
+    nc:reviewedClaimText "Mediterranean diet linked to lower heart risk." ;
+    nc:sourceRecordID "factchecks:f17" ;
+    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
+
+<https://w3id.org/newscred/resource/factcheck/f18> a owl:NamedIndividual,
+        nc:FactCheckReport ;
+    rdfs:label "Fact-check f18: False"@en ;
+    nc:hasNormalizedVerdict nc:Verdict_False ;
+    nc:isSynthetic true ;
+    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/vericheck> ;
+    nc:reportedVerdict "False" ;
+    nc:reviewDate "2026-09-21T12:00:00+00:00"^^xsd:dateTime ;
+    nc:reviewURL "https://vericheck.example.org/reviews/f18"^^xsd:anyURI ;
+    nc:reviewedClaimText "Vitamin C megadoses cure colds." ;
+    nc:sourceRecordID "factchecks:f18" ;
+    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
+
+<https://w3id.org/newscred/resource/factcheck/f19> a owl:NamedIndividual,
+        nc:FactCheckReport ;
+    rdfs:label "Fact-check f19: Half true"@en ;
+    nc:hasNormalizedVerdict nc:Verdict_Mixture ;
+    nc:isSynthetic true ;
+    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/checkpoint> ;
+    nc:reportedVerdict "Half true" ;
+    nc:reviewDate "2026-09-23T12:00:00+00:00"^^xsd:dateTime ;
+    nc:reviewURL "https://checkpoint-review.example.org/reviews/f19"^^xsd:anyURI ;
+    nc:reviewedClaimText "Phishing succeeds because of password reuse." ;
+    nc:sourceRecordID "factchecks:f19" ;
+    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
+
+<https://w3id.org/newscred/resource/factcheck/f20> a owl:NamedIndividual,
+        nc:FactCheckReport ;
+    rdfs:label "Fact-check f20: Correct"@en ;
+    nc:hasNormalizedVerdict nc:Verdict_True ;
+    nc:isSynthetic true ;
+    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    nc:reportedVerdict "Correct" ;
+    nc:reviewDate "2026-09-25T12:00:00+00:00"^^xsd:dateTime ;
+    nc:reviewURL "https://factlens.example.org/reviews/f20"^^xsd:anyURI ;
+    nc:reviewedClaimText "Southern European cities set heat records." ;
+    nc:sourceRecordID "factchecks:f20" ;
+    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
+
+<https://w3id.org/newscred/resource/factcheck/f21> a owl:NamedIndividual,
+        nc:FactCheckReport ;
+    rdfs:label "Fact-check f21: False"@en ;
+    nc:hasNormalizedVerdict nc:Verdict_False ;
+    nc:isSynthetic true ;
+    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/checkpoint> ;
+    nc:reportedVerdict "False" ;
+    nc:reviewDate "2026-09-26T12:00:00+00:00"^^xsd:dateTime ;
+    nc:reviewURL "https://checkpoint-review.example.org/reviews/f21"^^xsd:anyURI ;
+    nc:reviewedClaimText "Climate change is a hoax." ;
+    nc:sourceRecordID "factchecks:f21" ;
+    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
+
+<https://w3id.org/newscred/resource/factcheck/f23> a owl:NamedIndividual,
+        nc:FactCheckReport ;
+    rdfs:label "Fact-check f23: False"@en ;
+    nc:hasNormalizedVerdict nc:Verdict_False ;
+    nc:isSynthetic true ;
+    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/vericheck> ;
+    nc:reportedVerdict "False" ;
+    nc:reviewDate "2026-09-28T12:00:00+00:00"^^xsd:dateTime ;
+    nc:reviewURL "https://vericheck.example.org/reviews/f23"^^xsd:anyURI ;
+    nc:reviewedClaimText "Chocolate-only diet melts belly fat." ;
+    nc:sourceRecordID "factchecks:f23" ;
+    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
+
+<https://w3id.org/newscred/resource/factcheck/f25> a owl:NamedIndividual,
+        nc:FactCheckReport ;
+    rdfs:label "Fact-check f25: False"@en ;
+    nc:hasNormalizedVerdict nc:Verdict_False ;
+    nc:isSynthetic true ;
+    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    nc:reportedVerdict "False" ;
+    nc:reviewDate "2026-09-12T12:00:00+00:00"^^xsd:dateTime ;
+    nc:reviewURL "https://factlens.example.org/reviews/f25"^^xsd:anyURI ;
+    nc:reviewedClaimText "Vaccines contain tracking microchips." ;
+    nc:sourceRecordID "factchecks:f25" ;
+    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
+
+<https://w3id.org/newscred/resource/factcheck/f26> a owl:NamedIndividual,
+        nc:FactCheckReport ;
+    rdfs:label "Fact-check f26: Accurate"@en ;
+    nc:hasNormalizedVerdict nc:Verdict_True ;
+    nc:isSynthetic true ;
+    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
+    nc:reportedVerdict "Accurate" ;
+    nc:reviewDate "2026-09-29T00:00:00+00:00"^^xsd:dateTime ;
+    nc:reviewURL "https://claimwatch.example.org/reviews/f26"^^xsd:anyURI ;
+    nc:reviewedClaimText "Egypt launched a national programme to train people in AI skills." ;
+    nc:sourceRecordID "factchecks:f26" ;
+    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
+
 <https://w3id.org/newscred/resource/location/cairo> a owl:NamedIndividual,
         nc:Location ;
     rdfs:label "Cairo"@en ;
@@ -1692,6 +1684,71 @@
     rdfs:label "Karim Adel"@en ;
     nc:isSynthetic true ;
     nc:sourceRecordID "entities:karim-adel" ;
+    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
+
+<https://w3id.org/newscred/resource/factcheck/f04> a owl:NamedIndividual,
+        nc:FactCheckReport ;
+    rdfs:label "Fact-check f04: Mostly accurate"@en ;
+    nc:hasNormalizedVerdict nc:Verdict_MostlyTrue ;
+    nc:isSynthetic true ;
+    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
+    nc:reportedVerdict "Mostly accurate" ;
+    nc:reviewDate "2026-09-09T12:00:00+00:00"^^xsd:dateTime ;
+    nc:reviewURL "https://claimwatch.example.org/reviews/f04"^^xsd:anyURI ;
+    nc:reviewedClaimText "EU AI rules classify systems by risk." ;
+    nc:sourceRecordID "factchecks:f04" ;
+    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
+
+<https://w3id.org/newscred/resource/factcheck/f08> a owl:NamedIndividual,
+        nc:FactCheckReport ;
+    rdfs:label "Fact-check f08: Mostly accurate"@en ;
+    nc:hasNormalizedVerdict nc:Verdict_MostlyTrue ;
+    nc:isSynthetic true ;
+    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/vericheck> ;
+    nc:reportedVerdict "Mostly accurate" ;
+    nc:reviewDate "2026-09-12T12:00:00+00:00"^^xsd:dateTime ;
+    nc:reviewURL "https://vericheck.example.org/reviews/f08"^^xsd:anyURI ;
+    nc:reviewedClaimText "Ransomware disrupted twelve hospitals." ;
+    nc:sourceRecordID "factchecks:f08" ;
+    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
+
+<https://w3id.org/newscred/resource/factcheck/f09> a owl:NamedIndividual,
+        nc:FactCheckReport ;
+    rdfs:label "Fact-check f09: Exaggerated"@en ;
+    nc:hasNormalizedVerdict nc:Verdict_MostlyFalse ;
+    nc:isSynthetic true ;
+    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
+    nc:reportedVerdict "Exaggerated" ;
+    nc:reviewDate "2026-09-13T12:00:00+00:00"^^xsd:dateTime ;
+    nc:reviewURL "https://claimwatch.example.org/reviews/f09"^^xsd:anyURI ;
+    nc:reviewedClaimText "Ransomware attack disrupted 12 hospitals." ;
+    nc:sourceRecordID "factchecks:f09" ;
+    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
+
+<https://w3id.org/newscred/resource/factcheck/f22> a owl:NamedIndividual,
+        nc:FactCheckReport ;
+    rdfs:label "Fact-check f22: Mostly accurate"@en ;
+    nc:hasNormalizedVerdict nc:Verdict_MostlyTrue ;
+    nc:isSynthetic true ;
+    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/claimwatch> ;
+    nc:reportedVerdict "Mostly accurate" ;
+    nc:reviewDate "2026-09-27T12:00:00+00:00"^^xsd:dateTime ;
+    nc:reviewURL "https://claimwatch.example.org/reviews/f22"^^xsd:anyURI ;
+    nc:reviewedClaimText "AU summit put energy access on agenda." ;
+    nc:sourceRecordID "factchecks:f22" ;
+    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
+
+<https://w3id.org/newscred/resource/factcheck/f27> a owl:NamedIndividual,
+        nc:FactCheckReport ;
+    rdfs:label "Fact-check f27: correct"@en ;
+    nc:hasNormalizedVerdict nc:Verdict_True ;
+    nc:isSynthetic true ;
+    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    nc:reportedVerdict "correct" ;
+    nc:reviewDate "2026-09-24T09:00:00+00:00"^^xsd:dateTime ;
+    nc:reviewURL "https://factlens.example.org/reviews/f27"^^xsd:anyURI ;
+    nc:reviewedClaimText "Parliament debated an amendment to the data protection law." ;
+    nc:sourceRecordID "factchecks:f27" ;
     nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
 
 <https://w3id.org/newscred/resource/location/alexandria> a owl:NamedIndividual,
@@ -1718,6 +1775,19 @@
     rdfs:label "World Health Organization"@en ;
     nc:isSynthetic false ;
     nc:sourceRecordID "entities:who" .
+
+<https://w3id.org/newscred/resource/factcheck/f03> a owl:NamedIndividual,
+        nc:FactCheckReport ;
+    rdfs:label "Fact-check f03: Correct"@en ;
+    nc:hasNormalizedVerdict nc:Verdict_True ;
+    nc:isSynthetic true ;
+    nc:issuedBy <https://w3id.org/newscred/resource/factchecker/factlens> ;
+    nc:reportedVerdict "Correct" ;
+    nc:reviewDate "2026-09-08T12:00:00+00:00"^^xsd:dateTime ;
+    nc:reviewURL "https://factlens.example.org/reviews/f03"^^xsd:anyURI ;
+    nc:reviewedClaimText "Aswan solar plants connected to grid." ;
+    nc:sourceRecordID "factchecks:f03" ;
+    nc:wasDerivedFromDataset <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> .
 
 <https://w3id.org/newscred/resource/factchecker/checkpoint> a owl:NamedIndividual,
         nc:FactChecker ;
@@ -1955,7 +2025,9 @@
 <https://w3id.org/newscred/resource/activity/trust-metric-v1> a owl:NamedIndividual,
         prov:Activity ;
     rdfs:label "Trust metric computation v1"@en ;
-    rdfs:comment "trustScore = (sum of claim verdict scores + 1) / (number of scored claims + 2); topic scores use only articles covering the topic or one of its sub-topics."@en .
+    rdfs:comment "trustScore = (sum of claim verdict scores + 1) / (number of scored claims + 2); topic scores use only articles covering the topic or one of its sub-topics."@en ;
+    prov:used <https://w3id.org/newscred/resource/dataset/newscred-kg> ;
+    prov:wasAssociatedWith <https://w3id.org/newscred/resource/agent/newscred-pipeline> .
 
 <https://w3id.org/newscred/resource/dataset/newscred-synthetic-v1> a owl:NamedIndividual,
         prov:Entity ;

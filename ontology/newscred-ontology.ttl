@@ -7,14 +7,16 @@
 @prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix owl:     <http://www.w3.org/2002/07/owl#> .
 @prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix dbo:     <http://dbpedia.org/ontology/> .
 
 #################################################################
 # Ontology header (Active Ontology annotations)
 #################################################################
 
 <https://w3id.org/newscred/ontology> a owl:Ontology ;
-    owl:versionIRI <https://w3id.org/newscred/ontology/1.0.0> ;
-    owl:versionInfo "1.0.0" ;
+    owl:versionIRI <https://w3id.org/newscred/ontology/1.1.0> ;
+    owl:priorVersion <https://w3id.org/newscred/ontology/1.0.0> ;
+    owl:versionInfo "1.1.0" ;
     rdfs:label "NewsCred Assistant ontology"@en , "أنطولوجيا مساعد NewsCred"@ar ;
     dcterms:title "NewsCred: an ontology for personalised news recommendation with traceable credibility evidence"@en ;
     dcterms:creator "Ummualkhair", "Nour" ;
@@ -27,7 +29,9 @@ The ontology is the semantic layer that an LLM-based assistant queries (via SPAR
 score and bias indicator can be traced back to an asserted or inferred graph path."""@en ;
     rdfs:comment "Context: coursework for ISM 601 (2026/27). Intended use: (1) recommend articles that match a reader's topics, (2) attach a credibility score and bias indicator to each recommendation, (3) avoid sources that are low-trust for the requested topic, and (4) ground LLM answers in the knowledge graph to reduce hallucination. Extends the Week 5 starter schema."@en ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    rdfs:seeAlso <https://schema.org/ClaimReview> , <https://www.w3.org/TR/prov-o/> , <https://www.w3.org/TR/skos-reference/> .
+    rdfs:seeAlso <https://schema.org/ClaimReview> , <https://www.w3.org/TR/prov-o/> , <https://www.w3.org/TR/skos-reference/> ,
+        <https://www.dbpedia.org/resources/ontology/> ;
+    skos:scopeNote "Version 1.1.0 aligns NewsCred with three external vocabularies: Schema.org (how publishers and fact-checkers publish news and ClaimReview markup), W3C PROV-O (where every trust score and verdict comes from) and the DBpedia ontology (real-world people, organisations and places, linked to DBpedia resources with owl:sameAs). Alignment axioms are rdfs:subClassOf / rdfs:subPropertyOf only, never owl:equivalentClass, because each NewsCred term is narrower than the external term it maps to. See the section \"Alignment to external vocabularies\"."@en .
 
 #################################################################
 # Annotation properties
@@ -85,7 +89,7 @@ nc:OpinionArticle a owl:Class ;
     skos:definition "An article that presents the author's argument or opinion rather than straight reporting."@en .
 
 nc:Claim a owl:Class ;
-    rdfs:subClassOf prov:Entity ,
+    rdfs:subClassOf prov:Entity , schema:Claim ,
         [ a owl:Restriction ; owl:onProperty nc:claimMadeIn ; owl:someValuesFrom nc:Article ] ,
         [ a owl:Restriction ; owl:onProperty nc:claimText ; owl:cardinality "1"^^xsd:nonNegativeInteger ] ;
     rdfs:label "Claim"@en , "ادعاء"@ar ;
@@ -210,11 +214,11 @@ nc:Topic a owl:Class ;
 nc:Entity a owl:Class ;
     rdfs:label "Named entity"@en , "كيان مسمّى"@ar ;
     skos:definition "A real-world person, organisation or place that an article mentions or a claim is about."@en .
-nc:Person a owl:Class ; rdfs:subClassOf nc:Entity , schema:Person ;
+nc:Person a owl:Class ; rdfs:subClassOf nc:Entity , schema:Person , dbo:Person ;
     rdfs:label "Person"@en , "شخص"@ar .
-nc:Organization a owl:Class ; rdfs:subClassOf nc:Entity , schema:Organization ;
+nc:Organization a owl:Class ; rdfs:subClassOf nc:Entity , schema:Organization , dbo:Organisation ;
     rdfs:label "Organization"@en , "منظمة"@ar .
-nc:Location a owl:Class ; rdfs:subClassOf nc:Entity , schema:Place ;
+nc:Location a owl:Class ; rdfs:subClassOf nc:Entity , schema:Place , dbo:Place ;
     rdfs:label "Location"@en , "موقع"@ar .
 
 [] a owl:AllDisjointClasses ; owl:members ( nc:Person nc:Organization nc:Location ) .
@@ -229,7 +233,7 @@ nc:FactCheckReport a owl:Class ;
     nc:competencyQuestion "CQ3, CQ6"@en .
 
 nc:FactChecker a owl:Class ;
-    rdfs:subClassOf prov:Agent ;
+    rdfs:subClassOf prov:Agent , schema:Organization , dbo:Organisation ;
     rdfs:label "Fact-checker"@en , "جهة تحقق"@ar ;
     skos:definition "An organisation that publishes fact-check reports."@en .
 
@@ -295,6 +299,7 @@ nc:Bias_Right a owl:NamedIndividual , nc:BiasCategory ; rdfs:label "Right"@en , 
 #################################################################
 
 nc:publishedBy a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:subPropertyOf schema:publisher , prov:wasAttributedTo ;
     rdfs:domain nc:Article ; rdfs:range nc:Source ;
     owl:inverseOf nc:publishes ;
     rdfs:label "published by"@en , "نشره"@ar ;
@@ -306,6 +311,7 @@ nc:publishes a owl:ObjectProperty ;
     rdfs:comment "Inverse of publishedBy; never asserted, always inferred."@en .
 
 nc:writtenBy a owl:ObjectProperty ;
+    rdfs:subPropertyOf schema:author , prov:wasAttributedTo ;
     rdfs:domain nc:Article ; rdfs:range nc:Author ;
     owl:inverseOf nc:authorOf ;
     rdfs:label "written by"@en , "كتبه"@ar .
@@ -352,6 +358,7 @@ nc:makesClaim a owl:ObjectProperty ;
     rdfs:label "makes claim"@en , "يطرح ادعاء"@ar .
 
 nc:claimMadeIn a owl:ObjectProperty ;
+    rdfs:subPropertyOf schema:appearance ;
     rdfs:domain nc:Claim ; rdfs:range nc:Article ;
     rdfs:label "claim made in"@en , "ورد الادعاء في"@ar .
 
@@ -366,11 +373,12 @@ nc:hasFactCheck a owl:ObjectProperty , owl:InverseFunctionalProperty ;
     rdfs:comment "Inverse-functional: a report reviews exactly one claim."@en .
 
 nc:reviewsClaim a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:subPropertyOf schema:itemReviewed ;
     rdfs:domain nc:FactCheckReport ; rdfs:range nc:Claim ;
     rdfs:label "reviews claim"@en , "يراجع ادعاء"@ar .
 
 nc:issuedBy a owl:ObjectProperty , owl:FunctionalProperty ;
-    rdfs:subPropertyOf prov:wasAttributedTo ;
+    rdfs:subPropertyOf prov:wasAttributedTo , schema:author ;
     rdfs:domain nc:FactCheckReport ; rdfs:range nc:FactChecker ;
     rdfs:label "issued by"@en , "صادر عن"@ar .
 
@@ -401,12 +409,14 @@ nc:hasBiasRating a owl:ObjectProperty , owl:FunctionalProperty ;
     rdfs:label "has bias rating"@en , "تصنيف الانحياز"@ar .
 
 nc:basedIn a owl:ObjectProperty ;
+    rdfs:subPropertyOf schema:location ;
     rdfs:domain nc:Source ; rdfs:range nc:Location ;
     owl:propertyChainAxiom ( nc:basedIn nc:locatedIn ) ;
     rdfs:label "based in"@en , "مقره في"@ar ;
     rdfs:comment "The chain basedIn ∘ locatedIn ⊑ basedIn lets a source based in Cairo be inferred as based in Egypt and in Africa."@en .
 
 nc:locatedIn a owl:ObjectProperty , owl:TransitiveProperty ;
+    rdfs:subPropertyOf schema:containedInPlace ;
     rdfs:domain nc:Location ; rdfs:range nc:Location ;
     rdfs:label "located in"@en , "يقع في"@ar .
 
@@ -438,6 +448,7 @@ nc:headline a owl:DatatypeProperty ;
     rdfs:label "headline"@en , "العنوان"@ar .
 
 nc:articleURL a owl:DatatypeProperty ;
+    rdfs:subPropertyOf schema:url ;
     rdfs:domain nc:Article ; rdfs:range xsd:anyURI ;
     rdfs:label "article URL"@en .
 
@@ -453,6 +464,7 @@ nc:inLanguage a owl:DatatypeProperty ;
     rdfs:comment "BCP 47 language code of an article, or the preferred language of a user profile."@en .
 
 nc:claimText a owl:DatatypeProperty ;
+    rdfs:subPropertyOf schema:text ;
     rdfs:domain nc:Claim ; rdfs:range xsd:string ;
     rdfs:label "claim text"@en , "نص الادعاء"@ar .
 
@@ -462,10 +474,12 @@ nc:reviewedClaimText a owl:DatatypeProperty ;
     rdfs:label "claim text as reviewed by the fact-checker"@en .
 
 nc:reviewURL a owl:DatatypeProperty ;
+    rdfs:subPropertyOf schema:url ;
     rdfs:domain nc:FactCheckReport ; rdfs:range xsd:anyURI ;
     rdfs:label "review URL"@en .
 
 nc:reviewDate a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:subPropertyOf schema:datePublished ;
     rdfs:domain nc:FactCheckReport ; rdfs:range xsd:dateTime ;
     rdfs:label "review date"@en , "تاريخ المراجعة"@ar .
 
@@ -495,6 +509,7 @@ nc:assessmentBasis a owl:DatatypeProperty , owl:FunctionalProperty ;
     rdfs:comment "How many fact-checked claims the assessment is based on; low values mean low confidence."@en .
 
 nc:homepage a owl:DatatypeProperty ;
+    rdfs:subPropertyOf schema:url ;
     rdfs:domain [ a owl:Class ; owl:unionOf ( nc:Source nc:FactChecker ) ] ; rdfs:range xsd:anyURI ;
     rdfs:label "homepage"@en .
 
@@ -507,3 +522,58 @@ nc:sourceRecordID a owl:DatatypeProperty ;
     rdfs:range xsd:string ;
     rdfs:label "source record identifier"@en ;
     rdfs:comment "Identifier of the row in the input dataset this resource was converted from."@en .
+
+#################################################################
+# Alignment to external vocabularies (v1.1.0)
+#
+# Declarations of the external terms that NewsCred maps to, so that Protégé and HermiT treat each one as the right
+# kind of entity (OWL 2 DL needs a property to be either an object or a datatype property, never both).
+# Mappings are made at the NewsCred term (rdfs:subClassOf / rdfs:subPropertyOf above), so the external vocabularies
+# do not have to be imported: a reasoner derives the Schema.org, PROV-O and DBpedia view of every NewsCred fact.
+#################################################################
+
+# --- Schema.org: the vocabulary publishers, fact-checkers and search engines use (ClaimReview markup) ---
+schema:NewsArticle a owl:Class ; rdfs:label "NewsArticle (schema.org)"@en ; rdfs:isDefinedBy <https://schema.org/> .
+schema:Claim a owl:Class ; rdfs:label "Claim (schema.org)"@en ; rdfs:isDefinedBy <https://schema.org/> .
+schema:ClaimReview a owl:Class ; rdfs:label "ClaimReview (schema.org)"@en ; rdfs:isDefinedBy <https://schema.org/> .
+schema:Person a owl:Class ; rdfs:label "Person (schema.org)"@en ; rdfs:isDefinedBy <https://schema.org/> .
+schema:Organization a owl:Class ; rdfs:label "Organization (schema.org)"@en ; rdfs:isDefinedBy <https://schema.org/> .
+schema:Place a owl:Class ; rdfs:label "Place (schema.org)"@en ; rdfs:isDefinedBy <https://schema.org/> .
+
+schema:publisher a owl:ObjectProperty ; rdfs:isDefinedBy <https://schema.org/> .
+schema:author a owl:ObjectProperty ; rdfs:isDefinedBy <https://schema.org/> .
+schema:about a owl:ObjectProperty ; rdfs:isDefinedBy <https://schema.org/> .
+schema:mentions a owl:ObjectProperty ; rdfs:isDefinedBy <https://schema.org/> .
+schema:appearance a owl:ObjectProperty ; rdfs:isDefinedBy <https://schema.org/> .
+schema:itemReviewed a owl:ObjectProperty ; rdfs:isDefinedBy <https://schema.org/> .
+schema:location a owl:ObjectProperty ; rdfs:isDefinedBy <https://schema.org/> .
+schema:containedInPlace a owl:ObjectProperty ; rdfs:isDefinedBy <https://schema.org/> .
+
+schema:headline a owl:DatatypeProperty ; rdfs:isDefinedBy <https://schema.org/> .
+schema:datePublished a owl:DatatypeProperty ; rdfs:isDefinedBy <https://schema.org/> .
+schema:inLanguage a owl:DatatypeProperty ; rdfs:isDefinedBy <https://schema.org/> .
+schema:claimReviewed a owl:DatatypeProperty ; rdfs:isDefinedBy <https://schema.org/> .
+schema:text a owl:DatatypeProperty ; rdfs:isDefinedBy <https://schema.org/> .
+schema:url a owl:DatatypeProperty ; rdfs:isDefinedBy <https://schema.org/> .
+
+# --- W3C PROV-O: provenance of every score, verdict and external link ---
+prov:Entity a owl:Class ; rdfs:label "Entity (PROV-O)"@en ; rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> .
+prov:Activity a owl:Class ; rdfs:label "Activity (PROV-O)"@en ; rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> .
+prov:Agent a owl:Class ; rdfs:label "Agent (PROV-O)"@en ; rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> .
+prov:SoftwareAgent a owl:Class ; rdfs:subClassOf prov:Agent ; rdfs:label "Software agent (PROV-O)"@en ;
+    rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> .
+
+prov:wasAttributedTo a owl:ObjectProperty ; rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> .
+prov:wasDerivedFrom a owl:ObjectProperty ; rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> .
+prov:wasGeneratedBy a owl:ObjectProperty ; rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> .
+prov:used a owl:ObjectProperty ; rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> .
+prov:wasAssociatedWith a owl:ObjectProperty ; rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> .
+prov:startedAtTime a owl:DatatypeProperty ; rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> .
+prov:generatedAtTime a owl:DatatypeProperty ; rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> .
+
+# --- DBpedia ontology: the class hierarchy behind DBpedia's linked open data ---
+dbo:Person a owl:Class ; rdfs:label "Person (DBpedia ontology)"@en ; rdfs:isDefinedBy <http://dbpedia.org/ontology/> .
+dbo:Organisation a owl:Class ; rdfs:label "Organisation (DBpedia ontology)"@en ; rdfs:isDefinedBy <http://dbpedia.org/ontology/> .
+dbo:Place a owl:Class ; rdfs:label "Place (DBpedia ontology)"@en ; rdfs:isDefinedBy <http://dbpedia.org/ontology/> .
+dbo:country a owl:ObjectProperty ; rdfs:isDefinedBy <http://dbpedia.org/ontology/> .
+dbo:populationTotal a owl:DatatypeProperty ; rdfs:isDefinedBy <http://dbpedia.org/ontology/> .

@@ -1,0 +1,27 @@
+# title: Linked Open Data cross-check: NewsCred entities vs. Wikidata and DBpedia
+# type: SELECT
+# features: owl:sameAs (Linked Open Data), subquery with aggregate MAX, nested OPTIONAL, property path nc:locatedIn+, BIND, IF, EXISTS, language FILTER, ORDER BY
+# description: Every real-world entity that is linked to both Wikidata (nc:wikidataMatch) and DBpedia (owl:sameAs), with
+#              its Wikipedia page and DBpedia's population figure (implausible DBpedia values are screened out by the
+#              linker and logged in data/external/dbpedia-conflicts.csv). For places, DBpedia's dbo:country is compared with the
+#              location hierarchy in NewsCred: 'agrees' is yes when the country DBpedia names is one of the entity's
+#              nc:locatedIn ancestors, so two independent sources confirm the graph's geography.
+SELECT ?entity ?label ?wikidata ?dbpedia ?dbpediaCountry ?agrees ?population ?wikipedia
+WHERE {
+  ?entity a nc:Entity ;
+          rdfs:label ?label ;
+          nc:wikidataMatch ?wikidata ;
+          owl:sameAs ?dbpedia .
+  FILTER (lang(?label) = "en" && STRSTARTS(STR(?dbpedia), "http://dbpedia.org/resource/"))
+  OPTIONAL { ?dbpedia foaf:isPrimaryTopicOf ?wikipedia }
+  OPTIONAL {
+    SELECT ?dbpedia (MAX(?pop) AS ?population) WHERE { ?dbpedia dbo:populationTotal ?pop } GROUP BY ?dbpedia
+  }
+  OPTIONAL {
+    ?dbpedia dbo:country ?dbpediaCountry .
+    OPTIONAL { ?newscredCountry owl:sameAs ?dbpediaCountry . FILTER (STRSTARTS(STR(?newscredCountry), "https://w3id.org/newscred/")) }
+  }
+  BIND (IF(!BOUND(?dbpediaCountry), "n/a",
+        IF(BOUND(?newscredCountry) && EXISTS { ?entity nc:locatedIn+ ?newscredCountry }, "yes", "no")) AS ?agrees)
+}
+ORDER BY ?label

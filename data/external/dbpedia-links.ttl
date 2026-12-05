@@ -1,0 +1,236 @@
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/newscred/resource/linkset/dbpedia> a prov:Entity ;
+    rdfs:label "NewsCred → DBpedia owl:sameAs links (20)"@en ;
+    prov:generatedAtTime "2026-12-04T23:18:50+00:00"^^xsd:dateTime ;
+    prov:wasDerivedFrom <https://dbpedia.org/sparql> ;
+    prov:wasGeneratedBy <https://w3id.org/newscred/resource/activity/dbpedia-linking> .
+
+<https://w3id.org/newscred/resource/location/addis-ababa> owl:sameAs dbr:Addis_Ababa .
+
+<https://w3id.org/newscred/resource/location/africa> owl:sameAs dbr:Africa .
+
+<https://w3id.org/newscred/resource/location/alexandria> owl:sameAs dbr:Alexandria .
+
+<https://w3id.org/newscred/resource/location/aswan> owl:sameAs dbr:Aswan .
+
+<https://w3id.org/newscred/resource/location/berlin> owl:sameAs dbr:Berlin .
+
+<https://w3id.org/newscred/resource/location/cairo> owl:sameAs dbr:Cairo .
+
+<https://w3id.org/newscred/resource/location/egypt> owl:sameAs dbr:Egypt .
+
+<https://w3id.org/newscred/resource/location/ethiopia> owl:sameAs dbr:Ethiopia .
+
+<https://w3id.org/newscred/resource/location/europe> owl:sameAs dbr:Europe .
+
+<https://w3id.org/newscred/resource/location/germany> owl:sameAs dbr:Germany .
+
+<https://w3id.org/newscred/resource/location/giza> owl:sameAs dbr:Giza .
+
+<https://w3id.org/newscred/resource/location/london> owl:sameAs dbr:London .
+
+<https://w3id.org/newscred/resource/location/north-america> owl:sameAs dbr:North_America .
+
+<https://w3id.org/newscred/resource/location/united-kingdom> owl:sameAs dbr:United_Kingdom .
+
+<https://w3id.org/newscred/resource/location/united-states> owl:sameAs dbr:United_States .
+
+<https://w3id.org/newscred/resource/organization/african-union> owl:sameAs dbr:African_Union .
+
+<https://w3id.org/newscred/resource/organization/central-bank-of-egypt> owl:sameAs dbr:Central_Bank_of_Egypt .
+
+<https://w3id.org/newscred/resource/organization/european-union> owl:sameAs dbr:European_Union .
+
+<https://w3id.org/newscred/resource/organization/iea> owl:sameAs dbr:International_Energy_Agency .
+
+<https://w3id.org/newscred/resource/organization/who> owl:sameAs dbr:World_Health_Organization .
+
+dbr:Addis_Ababa a dbo:City,
+        dbo:Location,
+        dbo:Place,
+        dbo:PopulatedPlace,
+        dbo:Settlement ;
+    rdfs:label "Addis Ababa"@en ;
+    dbo:country dbr:Ethiopia ;
+    owl:sameAs wd:Q3624 ;
+    foaf:isPrimaryTopicOf <http://en.wikipedia.org/wiki/Addis_Ababa> .
+
+dbr:Africa a dbo:Continent,
+        dbo:Location,
+        dbo:Place,
+        dbo:PopulatedPlace ;
+    rdfs:label "Africa"@en ;
+    owl:sameAs wd:Q15 ;
+    foaf:isPrimaryTopicOf <http://en.wikipedia.org/wiki/Africa> .
+
+dbr:African_Union rdfs:label "African Union"@en ;
+    dbo:populationTotal "1549867579"^^xsd:nonNegativeInteger ;
+    owl:sameAs wd:Q7159 ;
+    foaf:isPrimaryTopicOf <http://en.wikipedia.org/wiki/African_Union> .
+
+dbr:Alexandria a dbo:City,
+        dbo:Location,
+        dbo:Place,
+        dbo:PopulatedPlace,
+        dbo:Settlement ;
+    rdfs:label "Alexandria"@en ;
+    dbo:country dbr:Egypt ;
+    owl:sameAs wd:Q87 ;
+    foaf:isPrimaryTopicOf <http://en.wikipedia.org/wiki/Alexandria> .
+
+dbr:Aswan a dbo:City,
+        dbo:Location,
+        dbo:Place,
+        dbo:PopulatedPlace,
+        dbo:Settlement ;
+    rdfs:label "Aswan"@en ;
+    dbo:country dbr:Egypt ;
+    dbo:populationTotal "401890"^^xsd:nonNegativeInteger ;
+    owl:sameAs wd:Q29888 ;
+    foaf:isPrimaryTopicOf <http://en.wikipedia.org/wiki/Aswan> .
+
+dbr:Berlin a dbo:City,
+        dbo:Location,
+        dbo:Place,
+        dbo:PopulatedPlace,
+        dbo:Settlement ;
+    rdfs:label "Berlin"@en ;
+    dbo:country dbr:Germany ;
+    dbo:populationTotal "3596999"^^xsd:nonNegativeInteger ;
+    owl:sameAs wd:Q64 ;
+    foaf:isPrimaryTopicOf <http://en.wikipedia.org/wiki/Berlin> .
+
+dbr:Cairo a dbo:City,
+        dbo:Location,
+        dbo:Place,
+        dbo:PopulatedPlace,
+        dbo:Settlement ;
+    rdfs:label "Cairo"@en ;
+    dbo:country dbr:Egypt ;
+    dbo:populationTotal "9801536"^^xsd:nonNegativeInteger ;
+    owl:sameAs wd:Q85 ;
+    foaf:isPrimaryTopicOf <http://en.wikipedia.org/wiki/Cairo> .
+
+dbr:Central_Bank_of_Egypt rdfs:label "Central Bank of Egypt"@en ;
+    owl:sameAs wd:Q920699 ;
+    foaf:isPrimaryTopicOf <http://en.wikipedia.org/wiki/Central_Bank_of_Egypt> .
+
+dbr:Europe a dbo:Continent,
+        dbo:Location,
+        dbo:Place,
+        dbo:PopulatedPlace ;
+    rdfs:label "Europe"@en ;
+    owl:sameAs wd:Q46 ;
+    foaf:isPrimaryTopicOf <http://en.wikipedia.org/wiki/Europe> .
+
+dbr:European_Union rdfs:label "European Union"@en ;
+    dbo:populationTotal "449206579"^^xsd:nonNegativeInteger ;
+    owl:sameAs wd:Q458 ;
+    foaf:isPrimaryTopicOf <http://en.wikipedia.org/wiki/European_Union> .
+
+dbr:Giza a dbo:City,
+        dbo:Location,
+        dbo:Place,
+        dbo:PopulatedPlace,
+        dbo:Settlement ;
+    rdfs:label "Giza"@en ;
+    dbo:country dbr:Egypt ;
+    dbo:populationTotal "4458135"^^xsd:nonNegativeInteger ;
+    owl:sameAs wd:Q81788 ;
+    foaf:isPrimaryTopicOf <http://en.wikipedia.org/wiki/Giza> .
+
+dbr:International_Energy_Agency a dbo:Agent,
+        dbo:Organisation ;
+    rdfs:label "International Energy Agency"@en ;
+    owl:sameAs wd:Q826700 ;
+    foaf:isPrimaryTopicOf <http://en.wikipedia.org/wiki/International_Energy_Agency> .
+
+dbr:London a dbo:City,
+        dbo:Location,
+        dbo:Place,
+        dbo:PopulatedPlace,
+        dbo:Settlement ;
+    rdfs:label "London"@en ;
+    dbo:country dbr:United_Kingdom ;
+    dbo:populationTotal "9841000"^^xsd:nonNegativeInteger ;
+    owl:sameAs wd:Q84 ;
+    foaf:isPrimaryTopicOf <http://en.wikipedia.org/wiki/London> .
+
+dbr:North_America a dbo:Continent,
+        dbo:Location,
+        dbo:Place,
+        dbo:PopulatedPlace ;
+    rdfs:label "North America"@en ;
+    dbo:populationTotal "592296233"^^xsd:nonNegativeInteger ;
+    owl:sameAs wd:Q49 ;
+    foaf:isPrimaryTopicOf <http://en.wikipedia.org/wiki/North_America> .
+
+dbr:United_States a dbo:Country,
+        dbo:Location,
+        dbo:Place,
+        dbo:PopulatedPlace ;
+    rdfs:label "United States"@en ;
+    dbo:populationTotal "340110988"^^xsd:nonNegativeInteger ;
+    owl:sameAs wd:Q30 ;
+    foaf:isPrimaryTopicOf <http://en.wikipedia.org/wiki/United_States> .
+
+dbr:World_Health_Organization a dbo:Agent,
+        dbo:Organisation ;
+    rdfs:label "World Health Organization"@en ;
+    owl:sameAs wd:Q7817 ;
+    foaf:isPrimaryTopicOf <http://en.wikipedia.org/wiki/World_Health_Organization> .
+
+<https://w3id.org/newscred/resource/activity/dbpedia-linking> a prov:Activity ;
+    rdfs:label "DBpedia linking: Wikidata item → DBpedia resource (owl:sameAs)"@en ;
+    prov:startedAtTime "2026-12-04T23:18:50+00:00"^^xsd:dateTime ;
+    prov:used <https://dbpedia.org/sparql>,
+        <https://w3id.org/newscred/resource/linkset/wikidata> ;
+    prov:wasAssociatedWith <https://w3id.org/newscred/resource/agent/newscred-pipeline> .
+
+dbr:Ethiopia a dbo:Country,
+        dbo:Location,
+        dbo:Place,
+        dbo:PopulatedPlace ;
+    rdfs:label "Ethiopia"@en ;
+    dbo:populationTotal "109499000"^^xsd:nonNegativeInteger ;
+    owl:sameAs wd:Q115 ;
+    foaf:isPrimaryTopicOf <http://en.wikipedia.org/wiki/Ethiopia> .
+
+dbr:Germany a dbo:Country,
+        dbo:Location,
+        dbo:Place,
+        dbo:PopulatedPlace ;
+    rdfs:label "Germany"@en ;
+    dbo:populationTotal "83517030"^^xsd:nonNegativeInteger ;
+    owl:sameAs wd:Q183 ;
+    foaf:isPrimaryTopicOf <http://en.wikipedia.org/wiki/Germany> .
+
+dbr:United_Kingdom a dbo:Country,
+        dbo:Location,
+        dbo:Place,
+        dbo:PopulatedPlace ;
+    rdfs:label "United Kingdom"@en ;
+    dbo:populationTotal "68265209"^^xsd:nonNegativeInteger ;
+    owl:sameAs wd:Q145 ;
+    foaf:isPrimaryTopicOf <http://en.wikipedia.org/wiki/United_Kingdom> .
+
+<https://dbpedia.org/sparql> a prov:Entity ;
+    rdfs:label "DBpedia public SPARQL endpoint"@en .
+
+dbr:Egypt a dbo:Country,
+        dbo:Location,
+        dbo:Place,
+        dbo:PopulatedPlace ;
+    rdfs:label "Egypt"@en ;
+    dbo:populationTotal "109450000"^^xsd:nonNegativeInteger ;
+    owl:sameAs wd:Q79 ;
+    foaf:isPrimaryTopicOf <http://en.wikipedia.org/wiki/Egypt> .
+

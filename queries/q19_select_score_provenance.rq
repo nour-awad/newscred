@@ -1,0 +1,33 @@
+# title: Provenance of an article's credibility evidence (W3C PROV-O)
+# type: SELECT
+# features: PROV-O vocabulary only for the trace (prov:wasAttributedTo is inferred from nc:publishedBy / nc:issuedBy), VALUES, language FILTER, ORDER BY
+# description: Why does NewsCred trust (or distrust) the source of this article on its topic? Follows the W3C PROV-O
+#              chain: article → prov:wasAttributedTo → source; topic trust assessment → prov:wasGeneratedBy → metric
+#              activity → prov:wasAssociatedWith → software agent; assessment → prov:wasDerivedFrom → fact-check
+#              reports → prov:wasAttributedTo → fact-checker. No NewsCred property is needed for the provenance links,
+#              because the alignment axioms let the reasoner derive them.
+# param: article | nc:Article | res:article/a09
+SELECT ?sourceLabel ?topicLabel ?topicTrust ?activityLabel ?agentLabel ?report ?checkerLabel ?verdictLabel
+WHERE {
+  #PARAMS
+  ?article prov:wasAttributedTo ?source ;
+           nc:reportsOn ?topic .
+  ?source a nc:Source ;
+          rdfs:label ?sourceLabel .
+  ?assessment nc:assessesSource ?source ;
+              nc:assessesTopic ?topic ;
+              nc:topicTrustScore ?topicTrust ;
+              prov:wasGeneratedBy ?activity ;
+              prov:wasDerivedFrom ?report .
+  ?activity rdfs:label ?activityLabel ;
+            prov:wasAssociatedWith ?agent .
+  ?agent rdfs:label ?agentLabel .
+  ?report prov:wasAttributedTo ?checker ;
+          nc:hasNormalizedVerdict ?verdict .
+  ?checker a nc:FactChecker ;
+           rdfs:label ?checkerLabel .
+  ?verdict rdfs:label ?verdictLabel .
+  ?topic rdfs:label ?topicLabel .
+  FILTER (lang(?verdictLabel) = "en" && lang(?topicLabel) = "en")
+}
+ORDER BY ?topicLabel ?report

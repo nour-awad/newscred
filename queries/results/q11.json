@@ -39,7 +39,7 @@
     {
       "inferredClass": "https://w3id.org/newscred/ontology#EgyptianSource",
       "members": "3",
-      "example": "Daily Spark Blog"
+      "example": "Pharos Health Blog"
     },
     {
       "inferredClass": "https://w3id.org/newscred/ontology#HighTrustSource",
@@ -49,7 +49,7 @@
     {
       "inferredClass": "https://w3id.org/newscred/ontology#LowTrustSource",
       "members": "2",
-      "example": "Daily Spark Blog"
+      "example": "Viral Feed"
     },
     {
       "inferredClass": "https://w3id.org/newscred/ontology#ContestedArticle",

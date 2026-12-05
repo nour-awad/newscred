@@ -1,0 +1,1923 @@
+{
+  "kind": "CONSTRUCT",
+  "variables": [
+    "subject",
+    "predicate",
+    "object"
+  ],
+  "rows": [
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a20",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/NewsArticle"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a14",
+      "predicate": "https://schema.org/mentions",
+      "object": "http://dbpedia.org/resource/Alexandria"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a22",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/NewsArticle"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/viral-feed",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Organization"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a08",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/author/daniel-ruiz"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a07",
+      "predicate": "https://schema.org/about",
+      "object": "https://w3id.org/newscred/resource/topic/cybersecurity"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a17",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/author/sophie-brandt"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a06",
+      "predicate": "https://schema.org/about",
+      "object": "https://w3id.org/newscred/resource/topic/vaccines"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a09",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/NewsArticle"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/daily-spark",
+      "predicate": "https://schema.org/name",
+      "object": "Daily Spark Blog"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a13",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/NewsArticle"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/techpulse",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Organization"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a21",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-25T22:10:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a21",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/author/viralfeed-newsdrop"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a18",
+      "predicate": "https://schema.org/headline",
+      "object": "Password managers and phishing: what the risks really are"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a23",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://w3id.org/newscred/resource/source/daily-spark"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a02",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://w3id.org/newscred/resource/source/nile-wire"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a03",
+      "predicate": "https://schema.org/mentions",
+      "object": "http://dbpedia.org/resource/International_Energy_Agency"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a05",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-09T18:20:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a11",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/NewsArticle"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a05",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/author/rami-nabil"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a09",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-13T11:30:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a10",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/NewsArticle"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a16",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/author/mona-adel"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a23",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/author/rami-nabil"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a12",
+      "predicate": "https://schema.org/headline",
+      "object": "Blog alleges election result was fixed before voting"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a23",
+      "predicate": "https://schema.org/headline",
+      "object": "Chocolate-only diet said to melt belly fat"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a10",
+      "predicate": "https://schema.org/mentions",
+      "object": "http://dbpedia.org/resource/Central_Bank_of_Egypt"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a10",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/author/daniel-ruiz"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a03",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://w3id.org/newscred/resource/source/meridian-press"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a07",
+      "predicate": "https://schema.org/about",
+      "object": "https://w3id.org/newscred/resource/topic/health"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a19",
+      "predicate": "https://schema.org/mentions",
+      "object": "http://dbpedia.org/resource/Egypt"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a03",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/author/eleanor-hughes"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/techpulse",
+      "predicate": "https://schema.org/name",
+      "object": "TechPulse Blog"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a09",
+      "predicate": "https://schema.org/headline",
+      "object": "Study says coffee prevents all cancers"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a07",
+      "predicate": "https://schema.org/mentions",
+      "object": "http://dbpedia.org/resource/Germany"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a22",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://w3id.org/newscred/resource/source/meridian-press"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a19",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/NewsArticle"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a05",
+      "predicate": "https://schema.org/about",
+      "object": "https://w3id.org/newscred/resource/topic/health"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a20",
+      "predicate": "https://schema.org/mentions",
+      "object": "http://dbpedia.org/resource/Europe"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a21",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/NewsArticle"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a07",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/author/lukas-weber"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a13",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://w3id.org/newscred/resource/source/truthline"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a18",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://w3id.org/newscred/resource/source/techpulse"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a23",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/NewsArticle"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a22",
+      "predicate": "https://schema.org/headline",
+      "object": "African Union summit puts energy access on the agenda"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a16",
+      "predicate": "https://schema.org/headline",
+      "object": "Vitamin C megadoses said to cure the common cold"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a04",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-08T12:00:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a07",
+      "predicate": "https://schema.org/headline",
+      "object": "Ransomware attack disrupts regional hospital systems"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a03",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-07T07:15:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a15",
+      "predicate": "https://schema.org/mentions",
+      "object": "https://w3id.org/newscred/resource/person/laila-mansour"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a06",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://w3id.org/newscred/resource/source/viral-feed"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a14",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-18T10:05:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a05",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://w3id.org/newscred/resource/source/daily-spark"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a11",
+      "predicate": "https://schema.org/about",
+      "object": "https://w3id.org/newscred/resource/topic/economy"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a10",
+      "predicate": "https://schema.org/about",
+      "object": "https://w3id.org/newscred/resource/topic/economy"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a13",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/author/truthline-healthwatch"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a24",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-28T10:30:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a14",
+      "predicate": "https://schema.org/headline",
+      "object": "City council approves new bike lanes in Alexandria"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a18",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/author/sophie-brandt"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a22",
+      "predicate": "https://schema.org/about",
+      "object": "https://w3id.org/newscred/resource/topic/energy"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a10",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-14T16:10:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/daily-spark",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Organization"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a17",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/NewsArticle"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a07",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-11T09:40:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a04",
+      "predicate": "https://schema.org/mentions",
+      "object": "http://dbpedia.org/resource/European_Union"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a13",
+      "predicate": "https://schema.org/about",
+      "object": "https://w3id.org/newscred/resource/topic/technology"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a18",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/NewsArticle"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a18",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-22T08:50:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a21",
+      "predicate": "https://schema.org/headline",
+      "object": "Post calls climate change a hoax invented by scientists"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a14",
+      "predicate": "https://schema.org/about",
+      "object": "https://w3id.org/newscred/resource/topic/politics"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a17",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-21T12:45:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a04",
+      "predicate": "https://schema.org/about",
+      "object": "https://w3id.org/newscred/resource/topic/politics"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a04",
+      "predicate": "https://schema.org/headline",
+      "object": "Opinion: AI regulation needs real public oversight"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a24",
+      "predicate": "https://schema.org/headline",
+      "object": "Egypt launches national AI skills programme"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a16",
+      "predicate": "https://schema.org/about",
+      "object": "https://w3id.org/newscred/resource/topic/nutrition"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a21",
+      "predicate": "https://schema.org/about",
+      "object": "https://w3id.org/newscred/resource/topic/climate"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a08",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://w3id.org/newscred/resource/source/global-brief"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a11",
+      "predicate": "https://schema.org/about",
+      "object": "https://w3id.org/newscred/resource/topic/energy"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a20",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-24T06:30:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a24",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://w3id.org/newscred/resource/source/nile-wire"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a15",
+      "predicate": "https://schema.org/about",
+      "object": "https://w3id.org/newscred/resource/topic/nutrition"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a01",
+      "predicate": "https://schema.org/about",
+      "object": "https://w3id.org/newscred/resource/topic/economy"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a02",
+      "predicate": "https://schema.org/mentions",
+      "object": "http://dbpedia.org/resource/World_Health_Organization"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a14",
+      "predicate": "https://schema.org/mentions",
+      "object": "https://w3id.org/newscred/resource/person/karim-adel"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a01",
+      "predicate": "https://schema.org/mentions",
+      "object": "http://dbpedia.org/resource/Egypt"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a02",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/author/tarek-samir"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a17",
+      "predicate": "https://schema.org/about",
+      "object": "https://w3id.org/newscred/resource/topic/artificial-intelligence"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a04",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/author/amara-okafor"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a12",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://w3id.org/newscred/resource/source/daily-spark"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a15",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-19T09:00:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a19",
+      "predicate": "https://schema.org/headline",
+      "object": "Parliament debates data protection amendment"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a16",
+      "predicate": "https://schema.org/mentions",
+      "object": "https://w3id.org/newscred/resource/person/laila-mansour"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a11",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-15T08:00:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a13",
+      "predicate": "https://schema.org/about",
+      "object": "https://w3id.org/newscred/resource/topic/health"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a09",
+      "predicate": "https://schema.org/about",
+      "object": "https://w3id.org/newscred/resource/topic/nutrition"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a01",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/NewsArticle"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a15",
+      "predicate": "https://schema.org/headline",
+      "object": "Mediterranean diet linked to lower heart risk"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a05",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/NewsArticle"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a11",
+      "predicate": "https://schema.org/mentions",
+      "object": "http://dbpedia.org/resource/International_Energy_Agency"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a12",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-16T19:45:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a01",
+      "predicate": "https://schema.org/mentions",
+      "object": "http://dbpedia.org/resource/Cairo"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a08",
+      "predicate": "https://schema.org/mentions",
+      "object": "https://w3id.org/newscred/resource/organization/nasa"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a19",
+      "predicate": "https://schema.org/about",
+      "object": "https://w3id.org/newscred/resource/topic/cybersecurity"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a15",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://w3id.org/newscred/resource/source/pharos-health"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a11",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://w3id.org/newscred/resource/source/global-brief"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a01",
+      "predicate": "https://schema.org/headline",
+      "object": "Cairo metro expansion opens three new stations"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/meridian-press",
+      "predicate": "https://schema.org/name",
+      "object": "Meridian Press Agency"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a10",
+      "predicate": "https://schema.org/mentions",
+      "object": "http://dbpedia.org/resource/Egypt"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a22",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/author/amara-okafor"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a22",
+      "predicate": "https://schema.org/mentions",
+      "object": "http://dbpedia.org/resource/African_Union"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a12",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/author/rami-nabil"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a14",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://w3id.org/newscred/resource/source/truthline"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a01",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-02T08:30:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a11",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/author/grace-lin"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a02",
+      "predicate": "https://schema.org/mentions",
+      "object": "http://dbpedia.org/resource/Egypt"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a19",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/author/hana-farouk"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a21",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://w3id.org/newscred/resource/source/viral-feed"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a04",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://w3id.org/newscred/resource/source/meridian-press"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a14",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/NewsArticle"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a04",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/NewsArticle"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a10",
+      "predicate": "https://schema.org/headline",
+      "object": "Central bank holds key interest rates steady"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a02",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/NewsArticle"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/viral-feed",
+      "predicate": "https://schema.org/name",
+      "object": "Viral Feed"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a13",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-17T13:25:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a19",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://w3id.org/newscred/resource/source/nile-wire"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a03",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/NewsArticle"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a22",
+      "predicate": "https://schema.org/mentions",
+      "object": "http://dbpedia.org/resource/Addis_Ababa"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a08",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/NewsArticle"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a02",
+      "predicate": "https://schema.org/headline",
+      "object": "Seasonal influenza vaccine uptake rises in Egypt"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/pharos-health",
+      "predicate": "https://schema.org/name",
+      "object": "Pharos Health Blog"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a06",
+      "predicate": "https://schema.org/headline",
+      "object": "Post claims new vaccine makes people magnetic"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a07",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/NewsArticle"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a20",
+      "predicate": "https://schema.org/headline",
+      "object": "Heat records broken across southern Europe"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/truthline",
+      "predicate": "https://schema.org/name",
+      "object": "Truthline Social"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/nile-wire",
+      "predicate": "https://schema.org/name",
+      "object": "Nile Wire Agency"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a12",
+      "predicate": "https://schema.org/about",
+      "object": "https://w3id.org/newscred/resource/topic/elections"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a16",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-20T15:30:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a22",
+      "predicate": "https://schema.org/about",
+      "object": "https://w3id.org/newscred/resource/topic/politics"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a24",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/NewsArticle"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a15",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/NewsArticle"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a16",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://w3id.org/newscred/resource/source/pharos-health"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a10",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://w3id.org/newscred/resource/source/global-brief"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a09",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://w3id.org/newscred/resource/source/global-brief"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a06",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/author/viralfeed-newsdrop"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a05",
+      "predicate": "https://schema.org/mentions",
+      "object": "http://dbpedia.org/resource/World_Health_Organization"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a12",
+      "predicate": "https://schema.org/mentions",
+      "object": "https://w3id.org/newscred/resource/person/karim-adel"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a17",
+      "predicate": "https://schema.org/headline",
+      "object": "Open-source AI model tops reasoning benchmark"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a02",
+      "predicate": "https://schema.org/about",
+      "object": "https://w3id.org/newscred/resource/topic/vaccines"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a13",
+      "predicate": "https://schema.org/headline",
+      "object": "Post links 5G masts to headaches"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a04",
+      "predicate": "https://schema.org/about",
+      "object": "https://w3id.org/newscred/resource/topic/artificial-intelligence"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/global-brief",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Organization"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a08",
+      "predicate": "https://schema.org/headline",
+      "object": "Lunar south pole ice deposits mapped in new survey"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a22",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-26T09:15:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a08",
+      "predicate": "https://schema.org/about",
+      "object": "https://w3id.org/newscred/resource/topic/space"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a03",
+      "predicate": "https://schema.org/mentions",
+      "object": "http://dbpedia.org/resource/Aswan"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a24",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/author/tarek-samir"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a08",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-12T14:00:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a09",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/author/grace-lin"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a03",
+      "predicate": "https://schema.org/about",
+      "object": "https://w3id.org/newscred/resource/topic/climate"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/meridian-press",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Organization"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a19",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-23T11:20:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a07",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://w3id.org/newscred/resource/source/techpulse"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a15",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/author/mona-adel"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a14",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/author/truthline-healthwatch"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/global-brief",
+      "predicate": "https://schema.org/name",
+      "object": "Global Brief Agency"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a24",
+      "predicate": "https://schema.org/about",
+      "object": "https://w3id.org/newscred/resource/topic/artificial-intelligence"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/truthline",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Organization"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a23",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-27T17:00:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/nile-wire",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Organization"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a03",
+      "predicate": "https://schema.org/mentions",
+      "object": "http://dbpedia.org/resource/Egypt"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a11",
+      "predicate": "https://schema.org/headline",
+      "object": "Oil prices and the energy transition outlook"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a23",
+      "predicate": "https://schema.org/about",
+      "object": "https://w3id.org/newscred/resource/topic/nutrition"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a01",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/author/hana-farouk"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a06",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/NewsArticle"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a01",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://w3id.org/newscred/resource/source/nile-wire"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a24",
+      "predicate": "https://schema.org/mentions",
+      "object": "http://dbpedia.org/resource/Egypt"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/source/pharos-health",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/Organization"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a02",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-05T10:00:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a06",
+      "predicate": "https://schema.org/datePublished",
+      "object": "2026-09-10T21:05:00+00:00"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a18",
+      "predicate": "https://schema.org/about",
+      "object": "https://w3id.org/newscred/resource/topic/cybersecurity"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a19",
+      "predicate": "https://schema.org/about",
+      "object": "https://w3id.org/newscred/resource/topic/politics"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a12",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/NewsArticle"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a20",
+      "predicate": "https://schema.org/about",
+      "object": "https://w3id.org/newscred/resource/topic/climate"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a16",
+      "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "object": "https://schema.org/NewsArticle"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a05",
+      "predicate": "https://schema.org/headline",
+      "object": "Hot water cure for influenza goes viral"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a20",
+      "predicate": "https://schema.org/author",
+      "object": "https://w3id.org/newscred/resource/author/eleanor-hughes"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a17",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://w3id.org/newscred/resource/source/techpulse"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a20",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://w3id.org/newscred/resource/source/meridian-press"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a03",
+      "predicate": "https://schema.org/about",
+      "object": "https://w3id.org/newscred/resource/topic/energy"
+    },
+    {
+      "subject": "https://w3id.org/newscred/resource/article/a03",
+      "predicate": "https://schema.org/headline",
+      "object": "Solar capacity in Aswan grows as new plants connect to the grid"
+    }
+  ],
+  "turtle": "@prefix dbr: <http://dbpedia.org/resource/> .\n@prefix schema: <https://schema.org/> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n<https://w3id.org/newscred/resource/article/a01> a schema:NewsArticle ;\n    schema:about <https://w3id.org/newscred/resource/topic/economy> ;\n    schema:author <https://w3id.org/newscred/resource/author/hana-farouk> ;\n    schema:datePublished \"2026-09-02T08:30:00+00:00\"^^xsd:dateTime ;\n    schema:headline \"Cairo metro expansion opens three new stations\" ;\n    schema:mentions dbr:Cairo,\n        dbr:Egypt ;\n    schema:publisher <https://w3id.org/newscred/resource/source/nile-wire> .\n\n<https://w3id.org/newscred/resource/article/a02> a schema:NewsArticle ;\n    schema:about <https://w3id.org/newscred/resource/topic/vaccines> ;\n    schema:author <https://w3id.org/newscred/resource/author/tarek-samir> ;\n    schema:datePublished \"2026-09-05T10:00:00+00:00\"^^xsd:dateTime ;\n    schema:headline \"Seasonal influenza vaccine uptake rises in Egypt\" ;\n    schema:mentions dbr:Egypt,\n        dbr:World_Health_Organization ;\n    schema:publisher <https://w3id.org/newscred/resource/source/nile-wire> .\n\n<https://w3id.org/newscred/resource/article/a03> a schema:NewsArticle ;\n    schema:about <https://w3id.org/newscred/resource/topic/climate>,\n        <https://w3id.org/newscred/resource/topic/energy> ;\n    schema:author <https://w3id.org/newscred/resource/author/eleanor-hughes> ;\n    schema:datePublished \"2026-09-07T07:15:00+00:00\"^^xsd:dateTime ;\n    schema:headline \"Solar capacity in Aswan grows as new plants connect to the grid\" ;\n    schema:mentions dbr:Aswan,\n        dbr:Egypt,\n        dbr:International_Energy_Agency ;\n    schema:publisher <https://w3id.org/newscred/resource/source/meridian-press> .\n\n<https://w3id.org/newscred/resource/article/a04> a schema:NewsArticle ;\n    schema:about <https://w3id.org/newscred/resource/topic/artificial-intelligence>,\n        <https://w3id.org/newscred/resource/topic/politics> ;\n    schema:author <https://w3id.org/newscred/resource/author/amara-okafor> ;\n    schema:datePublished \"2026-09-08T12:00:00+00:00\"^^xsd:dateTime ;\n    schema:headline \"Opinion: AI regulation needs real public oversight\" ;\n    schema:mentions dbr:European_Union ;\n    schema:publisher <https://w3id.org/newscred/resource/source/meridian-press> .\n\n<https://w3id.org/newscred/resource/article/a05> a schema:NewsArticle ;\n    schema:about <https://w3id.org/newscred/resource/topic/health> ;\n    schema:author <https://w3id.org/newscred/resource/author/rami-nabil> ;\n    schema:datePublished \"2026-09-09T18:20:00+00:00\"^^xsd:dateTime ;\n    schema:headline \"Hot water cure for influenza goes viral\" ;\n    schema:mentions dbr:World_Health_Organization ;\n    schema:publisher <https://w3id.org/newscred/resource/source/daily-spark> .\n\n<https://w3id.org/newscred/resource/article/a06> a schema:NewsArticle ;\n    schema:about <https://w3id.org/newscred/resource/topic/vaccines> ;\n    schema:author <https://w3id.org/newscred/resource/author/viralfeed-newsdrop> ;\n    schema:datePublished \"2026-09-10T21:05:00+00:00\"^^xsd:dateTime ;\n    schema:headline \"Post claims new vaccine makes people magnetic\" ;\n    schema:publisher <https://w3id.org/newscred/resource/source/viral-feed> .\n\n<https://w3id.org/newscred/resource/article/a07> a schema:NewsArticle ;\n    schema:about <https://w3id.org/newscred/resource/topic/cybersecurity>,\n        <https://w3id.org/newscred/resource/topic/health> ;\n    schema:author <https://w3id.org/newscred/resource/author/lukas-weber> ;\n    schema:datePublished \"2026-09-11T09:40:00+00:00\"^^xsd:dateTime ;\n    schema:headline \"Ransomware attack disrupts regional hospital systems\" ;\n    schema:mentions dbr:Germany ;\n    schema:publisher <https://w3id.org/newscred/resource/source/techpulse> .\n\n<https://w3id.org/newscred/resource/article/a08> a schema:NewsArticle ;\n    schema:about <https://w3id.org/newscred/resource/topic/space> ;\n    schema:author <https://w3id.org/newscred/resource/author/daniel-ruiz> ;\n    schema:datePublished \"2026-09-12T14:00:00+00:00\"^^xsd:dateTime ;\n    schema:headline \"Lunar south pole ice deposits mapped in new survey\" ;\n    schema:mentions <https://w3id.org/newscred/resource/organization/nasa> ;\n    schema:publisher <https://w3id.org/newscred/resource/source/global-brief> .\n\n<https://w3id.org/newscred/resource/article/a09> a schema:NewsArticle ;\n    schema:about <https://w3id.org/newscred/resource/topic/nutrition> ;\n    schema:author <https://w3id.org/newscred/resource/author/grace-lin> ;\n    schema:datePublished \"2026-09-13T11:30:00+00:00\"^^xsd:dateTime ;\n    schema:headline \"Study says coffee prevents all cancers\" ;\n    schema:publisher <https://w3id.org/newscred/resource/source/global-brief> .\n\n<https://w3id.org/newscred/resource/article/a10> a schema:NewsArticle ;\n    schema:about <https://w3id.org/newscred/resource/topic/economy> ;\n    schema:author <https://w3id.org/newscred/resource/author/daniel-ruiz> ;\n    schema:datePublished \"2026-09-14T16:10:00+00:00\"^^xsd:dateTime ;\n    schema:headline \"Central bank holds key interest rates steady\" ;\n    schema:mentions dbr:Central_Bank_of_Egypt,\n        dbr:Egypt ;\n    schema:publisher <https://w3id.org/newscred/resource/source/global-brief> .\n\n<https://w3id.org/newscred/resource/article/a11> a schema:NewsArticle ;\n    schema:about <https://w3id.org/newscred/resource/topic/economy>,\n        <https://w3id.org/newscred/resource/topic/energy> ;\n    schema:author <https://w3id.org/newscred/resource/author/grace-lin> ;\n    schema:datePublished \"2026-09-15T08:00:00+00:00\"^^xsd:dateTime ;\n    schema:headline \"Oil prices and the energy transition outlook\" ;\n    schema:mentions dbr:International_Energy_Agency ;\n    schema:publisher <https://w3id.org/newscred/resource/source/global-brief> .\n\n<https://w3id.org/newscred/resource/article/a12> a schema:NewsArticle ;\n    schema:about <https://w3id.org/newscred/resource/topic/elections> ;\n    schema:author <https://w3id.org/newscred/resource/author/rami-nabil> ;\n    schema:datePublished \"2026-09-16T19:45:00+00:00\"^^xsd:dateTime ;\n    schema:headline \"Blog alleges election result was fixed before voting\" ;\n    schema:mentions <https://w3id.org/newscred/resource/person/karim-adel> ;\n    schema:publisher <https://w3id.org/newscred/resource/source/daily-spark> .\n\n<https://w3id.org/newscred/resource/article/a13> a schema:NewsArticle ;\n    schema:about <https://w3id.org/newscred/resource/topic/health>,\n        <https://w3id.org/newscred/resource/topic/technology> ;\n    schema:author <https://w3id.org/newscred/resource/author/truthline-healthwatch> ;\n    schema:datePublished \"2026-09-17T13:25:00+00:00\"^^xsd:dateTime ;\n    schema:headline \"Post links 5G masts to headaches\" ;\n    schema:publisher <https://w3id.org/newscred/resource/source/truthline> .\n\n<https://w3id.org/newscred/resource/article/a14> a schema:NewsArticle ;\n    schema:about <https://w3id.org/newscred/resource/topic/politics> ;\n    schema:author <https://w3id.org/newscred/resource/author/truthline-healthwatch> ;\n    schema:datePublished \"2026-09-18T10:05:00+00:00\"^^xsd:dateTime ;\n    schema:headline \"City council approves new bike lanes in Alexandria\" ;\n    schema:mentions dbr:Alexandria,\n        <https://w3id.org/newscred/resource/person/karim-adel> ;\n    schema:publisher <https://w3id.org/newscred/resource/source/truthline> .\n\n<https://w3id.org/newscred/resource/article/a15> a schema:NewsArticle ;\n    schema:about <https://w3id.org/newscred/resource/topic/nutrition> ;\n    schema:author <https://w3id.org/newscred/resource/author/mona-adel> ;\n    schema:datePublished \"2026-09-19T09:00:00+00:00\"^^xsd:dateTime ;\n    schema:headline \"Mediterranean diet linked to lower heart risk\" ;\n    schema:mentions <https://w3id.org/newscred/resource/person/laila-mansour> ;\n    schema:publisher <https://w3id.org/newscred/resource/source/pharos-health> .\n\n<https://w3id.org/newscred/resource/article/a16> a schema:NewsArticle ;\n    schema:about <https://w3id.org/newscred/resource/topic/nutrition> ;\n    schema:author <https://w3id.org/newscred/resource/author/mona-adel> ;\n    schema:datePublished \"2026-09-20T15:30:00+00:00\"^^xsd:dateTime ;\n    schema:headline \"Vitamin C megadoses said to cure the common cold\" ;\n    schema:mentions <https://w3id.org/newscred/resource/person/laila-mansour> ;\n    schema:publisher <https://w3id.org/newscred/resource/source/pharos-health> .\n\n<https://w3id.org/newscred/resource/article/a17> a schema:NewsArticle ;\n    schema:about <https://w3id.org/newscred/resource/topic/artificial-intelligence> ;\n    schema:author <https://w3id.org/newscred/resource/author/sophie-brandt> ;\n    schema:datePublished \"2026-09-21T12:45:00+00:00\"^^xsd:dateTime ;\n    schema:headline \"Open-source AI model tops reasoning benchmark\" ;\n    schema:publisher <https://w3id.org/newscred/resource/source/techpulse> .\n\n<https://w3id.org/newscred/resource/article/a18> a schema:NewsArticle ;\n    schema:about <https://w3id.org/newscred/resource/topic/cybersecurity> ;\n    schema:author <https://w3id.org/newscred/resource/author/sophie-brandt> ;\n    schema:datePublished \"2026-09-22T08:50:00+00:00\"^^xsd:dateTime ;\n    schema:headline \"Password managers and phishing: what the risks really are\" ;\n    schema:publisher <https://w3id.org/newscred/resource/source/techpulse> .\n\n<https://w3id.org/newscred/resource/article/a19> a schema:NewsArticle ;\n    schema:about <https://w3id.org/newscred/resource/topic/cybersecurity>,\n        <https://w3id.org/newscred/resource/topic/politics> ;\n    schema:author <https://w3id.org/newscred/resource/author/hana-farouk> ;\n    schema:datePublished \"2026-09-23T11:20:00+00:00\"^^xsd:dateTime ;\n    schema:headline \"Parliament debates data protection amendment\" ;\n    schema:mentions dbr:Egypt ;\n    schema:publisher <https://w3id.org/newscred/resource/source/nile-wire> .\n\n<https://w3id.org/newscred/resource/article/a20> a schema:NewsArticle ;\n    schema:about <https://w3id.org/newscred/resource/topic/climate> ;\n    schema:author <https://w3id.org/newscred/resource/author/eleanor-hughes> ;\n    schema:datePublished \"2026-09-24T06:30:00+00:00\"^^xsd:dateTime ;\n    schema:headline \"Heat records broken across southern Europe\" ;\n    schema:mentions dbr:Europe ;\n    schema:publisher <https://w3id.org/newscred/resource/source/meridian-press> .\n\n<https://w3id.org/newscred/resource/article/a21> a schema:NewsArticle ;\n    schema:about <https://w3id.org/newscred/resource/topic/climate> ;\n    schema:author <https://w3id.org/newscred/resource/author/viralfeed-newsdrop> ;\n    schema:datePublished \"2026-09-25T22:10:00+00:00\"^^xsd:dateTime ;\n    schema:headline \"Post calls climate change a hoax invented by scientists\" ;\n    schema:publisher <https://w3id.org/newscred/resource/source/viral-feed> .\n\n<https://w3id.org/newscred/resource/article/a22> a schema:NewsArticle ;\n    schema:about <https://w3id.org/newscred/resource/topic/energy>,\n        <https://w3id.org/newscred/resource/topic/politics> ;\n    schema:author <https://w3id.org/newscred/resource/author/amara-okafor> ;\n    schema:datePublished \"2026-09-26T09:15:00+00:00\"^^xsd:dateTime ;\n    schema:headline \"African Union summit puts energy access on the agenda\" ;\n    schema:mentions dbr:Addis_Ababa,\n        dbr:African_Union ;\n    schema:publisher <https://w3id.org/newscred/resource/source/meridian-press> .\n\n<https://w3id.org/newscred/resource/article/a23> a schema:NewsArticle ;\n    schema:about <https://w3id.org/newscred/resource/topic/nutrition> ;\n    schema:author <https://w3id.org/newscred/resource/author/rami-nabil> ;\n    schema:datePublished \"2026-09-27T17:00:00+00:00\"^^xsd:dateTime ;\n    schema:headline \"Chocolate-only diet said to melt belly fat\" ;\n    schema:publisher <https://w3id.org/newscred/resource/source/daily-spark> .\n\n<https://w3id.org/newscred/resource/article/a24> a schema:NewsArticle ;\n    schema:about <https://w3id.org/newscred/resource/topic/artificial-intelligence> ;\n    schema:author <https://w3id.org/newscred/resource/author/tarek-samir> ;\n    schema:datePublished \"2026-09-28T10:30:00+00:00\"^^xsd:dateTime ;\n    schema:headline \"Egypt launches national AI skills programme\" ;\n    schema:mentions dbr:Egypt ;\n    schema:publisher <https://w3id.org/newscred/resource/source/nile-wire> .\n\n<https://w3id.org/newscred/resource/source/pharos-health> a schema:Organization ;\n    schema:name \"Pharos Health Blog\"@en .\n\n<https://w3id.org/newscred/resource/source/truthline> a schema:Organization ;\n    schema:name \"Truthline Social\"@en .\n\n<https://w3id.org/newscred/resource/source/viral-feed> a schema:Organization ;\n    schema:name \"Viral Feed\"@en .\n\n<https://w3id.org/newscred/resource/source/daily-spark> a schema:Organization ;\n    schema:name \"Daily Spark Blog\"@en .\n\n<https://w3id.org/newscred/resource/source/techpulse> a schema:Organization ;\n    schema:name \"TechPulse Blog\"@en .\n\n<https://w3id.org/newscred/resource/source/global-brief> a schema:Organization ;\n    schema:name \"Global Brief Agency\"@en .\n\n<https://w3id.org/newscred/resource/source/meridian-press> a schema:Organization ;\n    schema:name \"Meridian Press Agency\"@en .\n\n<https://w3id.org/newscred/resource/source/nile-wire> a schema:Organization ;\n    schema:name \"Nile Wire Agency\"@en .\n\n",
+  "triples": [
+    [
+      "https://w3id.org/newscred/resource/article/a20",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/NewsArticle"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a14",
+      "https://schema.org/mentions",
+      "http://dbpedia.org/resource/Alexandria"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a22",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/NewsArticle"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/viral-feed",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Organization"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a08",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/author/daniel-ruiz"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a07",
+      "https://schema.org/about",
+      "https://w3id.org/newscred/resource/topic/cybersecurity"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a17",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/author/sophie-brandt"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a06",
+      "https://schema.org/about",
+      "https://w3id.org/newscred/resource/topic/vaccines"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a09",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/NewsArticle"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/daily-spark",
+      "https://schema.org/name",
+      "Daily Spark Blog"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a13",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/NewsArticle"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/techpulse",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Organization"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a21",
+      "https://schema.org/datePublished",
+      "2026-09-25T22:10:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a21",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/author/viralfeed-newsdrop"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a18",
+      "https://schema.org/headline",
+      "Password managers and phishing: what the risks really are"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a23",
+      "https://schema.org/publisher",
+      "https://w3id.org/newscred/resource/source/daily-spark"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a02",
+      "https://schema.org/publisher",
+      "https://w3id.org/newscred/resource/source/nile-wire"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a03",
+      "https://schema.org/mentions",
+      "http://dbpedia.org/resource/International_Energy_Agency"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a05",
+      "https://schema.org/datePublished",
+      "2026-09-09T18:20:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a11",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/NewsArticle"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a05",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/author/rami-nabil"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a09",
+      "https://schema.org/datePublished",
+      "2026-09-13T11:30:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a10",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/NewsArticle"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a16",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/author/mona-adel"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a23",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/author/rami-nabil"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a12",
+      "https://schema.org/headline",
+      "Blog alleges election result was fixed before voting"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a23",
+      "https://schema.org/headline",
+      "Chocolate-only diet said to melt belly fat"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a10",
+      "https://schema.org/mentions",
+      "http://dbpedia.org/resource/Central_Bank_of_Egypt"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a10",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/author/daniel-ruiz"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a03",
+      "https://schema.org/publisher",
+      "https://w3id.org/newscred/resource/source/meridian-press"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a07",
+      "https://schema.org/about",
+      "https://w3id.org/newscred/resource/topic/health"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a19",
+      "https://schema.org/mentions",
+      "http://dbpedia.org/resource/Egypt"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a03",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/author/eleanor-hughes"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/techpulse",
+      "https://schema.org/name",
+      "TechPulse Blog"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a09",
+      "https://schema.org/headline",
+      "Study says coffee prevents all cancers"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a07",
+      "https://schema.org/mentions",
+      "http://dbpedia.org/resource/Germany"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a22",
+      "https://schema.org/publisher",
+      "https://w3id.org/newscred/resource/source/meridian-press"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a19",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/NewsArticle"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a05",
+      "https://schema.org/about",
+      "https://w3id.org/newscred/resource/topic/health"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a20",
+      "https://schema.org/mentions",
+      "http://dbpedia.org/resource/Europe"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a21",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/NewsArticle"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a07",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/author/lukas-weber"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a13",
+      "https://schema.org/publisher",
+      "https://w3id.org/newscred/resource/source/truthline"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a18",
+      "https://schema.org/publisher",
+      "https://w3id.org/newscred/resource/source/techpulse"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a23",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/NewsArticle"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a22",
+      "https://schema.org/headline",
+      "African Union summit puts energy access on the agenda"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a16",
+      "https://schema.org/headline",
+      "Vitamin C megadoses said to cure the common cold"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a04",
+      "https://schema.org/datePublished",
+      "2026-09-08T12:00:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a07",
+      "https://schema.org/headline",
+      "Ransomware attack disrupts regional hospital systems"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a03",
+      "https://schema.org/datePublished",
+      "2026-09-07T07:15:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a15",
+      "https://schema.org/mentions",
+      "https://w3id.org/newscred/resource/person/laila-mansour"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a06",
+      "https://schema.org/publisher",
+      "https://w3id.org/newscred/resource/source/viral-feed"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a14",
+      "https://schema.org/datePublished",
+      "2026-09-18T10:05:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a05",
+      "https://schema.org/publisher",
+      "https://w3id.org/newscred/resource/source/daily-spark"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a11",
+      "https://schema.org/about",
+      "https://w3id.org/newscred/resource/topic/economy"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a10",
+      "https://schema.org/about",
+      "https://w3id.org/newscred/resource/topic/economy"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a13",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/author/truthline-healthwatch"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a24",
+      "https://schema.org/datePublished",
+      "2026-09-28T10:30:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a14",
+      "https://schema.org/headline",
+      "City council approves new bike lanes in Alexandria"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a18",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/author/sophie-brandt"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a22",
+      "https://schema.org/about",
+      "https://w3id.org/newscred/resource/topic/energy"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a10",
+      "https://schema.org/datePublished",
+      "2026-09-14T16:10:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/daily-spark",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Organization"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a17",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/NewsArticle"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a07",
+      "https://schema.org/datePublished",
+      "2026-09-11T09:40:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a04",
+      "https://schema.org/mentions",
+      "http://dbpedia.org/resource/European_Union"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a13",
+      "https://schema.org/about",
+      "https://w3id.org/newscred/resource/topic/technology"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a18",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/NewsArticle"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a18",
+      "https://schema.org/datePublished",
+      "2026-09-22T08:50:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a21",
+      "https://schema.org/headline",
+      "Post calls climate change a hoax invented by scientists"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a14",
+      "https://schema.org/about",
+      "https://w3id.org/newscred/resource/topic/politics"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a17",
+      "https://schema.org/datePublished",
+      "2026-09-21T12:45:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a04",
+      "https://schema.org/about",
+      "https://w3id.org/newscred/resource/topic/politics"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a04",
+      "https://schema.org/headline",
+      "Opinion: AI regulation needs real public oversight"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a24",
+      "https://schema.org/headline",
+      "Egypt launches national AI skills programme"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a16",
+      "https://schema.org/about",
+      "https://w3id.org/newscred/resource/topic/nutrition"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a21",
+      "https://schema.org/about",
+      "https://w3id.org/newscred/resource/topic/climate"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a08",
+      "https://schema.org/publisher",
+      "https://w3id.org/newscred/resource/source/global-brief"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a11",
+      "https://schema.org/about",
+      "https://w3id.org/newscred/resource/topic/energy"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a20",
+      "https://schema.org/datePublished",
+      "2026-09-24T06:30:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a24",
+      "https://schema.org/publisher",
+      "https://w3id.org/newscred/resource/source/nile-wire"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a15",
+      "https://schema.org/about",
+      "https://w3id.org/newscred/resource/topic/nutrition"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a01",
+      "https://schema.org/about",
+      "https://w3id.org/newscred/resource/topic/economy"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a02",
+      "https://schema.org/mentions",
+      "http://dbpedia.org/resource/World_Health_Organization"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a14",
+      "https://schema.org/mentions",
+      "https://w3id.org/newscred/resource/person/karim-adel"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a01",
+      "https://schema.org/mentions",
+      "http://dbpedia.org/resource/Egypt"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a02",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/author/tarek-samir"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a17",
+      "https://schema.org/about",
+      "https://w3id.org/newscred/resource/topic/artificial-intelligence"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a04",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/author/amara-okafor"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a12",
+      "https://schema.org/publisher",
+      "https://w3id.org/newscred/resource/source/daily-spark"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a15",
+      "https://schema.org/datePublished",
+      "2026-09-19T09:00:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a19",
+      "https://schema.org/headline",
+      "Parliament debates data protection amendment"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a16",
+      "https://schema.org/mentions",
+      "https://w3id.org/newscred/resource/person/laila-mansour"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a11",
+      "https://schema.org/datePublished",
+      "2026-09-15T08:00:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a13",
+      "https://schema.org/about",
+      "https://w3id.org/newscred/resource/topic/health"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a09",
+      "https://schema.org/about",
+      "https://w3id.org/newscred/resource/topic/nutrition"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a01",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/NewsArticle"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a15",
+      "https://schema.org/headline",
+      "Mediterranean diet linked to lower heart risk"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a05",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/NewsArticle"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a11",
+      "https://schema.org/mentions",
+      "http://dbpedia.org/resource/International_Energy_Agency"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a12",
+      "https://schema.org/datePublished",
+      "2026-09-16T19:45:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a01",
+      "https://schema.org/mentions",
+      "http://dbpedia.org/resource/Cairo"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a08",
+      "https://schema.org/mentions",
+      "https://w3id.org/newscred/resource/organization/nasa"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a19",
+      "https://schema.org/about",
+      "https://w3id.org/newscred/resource/topic/cybersecurity"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a15",
+      "https://schema.org/publisher",
+      "https://w3id.org/newscred/resource/source/pharos-health"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a11",
+      "https://schema.org/publisher",
+      "https://w3id.org/newscred/resource/source/global-brief"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a01",
+      "https://schema.org/headline",
+      "Cairo metro expansion opens three new stations"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/meridian-press",
+      "https://schema.org/name",
+      "Meridian Press Agency"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a10",
+      "https://schema.org/mentions",
+      "http://dbpedia.org/resource/Egypt"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a22",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/author/amara-okafor"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a22",
+      "https://schema.org/mentions",
+      "http://dbpedia.org/resource/African_Union"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a12",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/author/rami-nabil"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a14",
+      "https://schema.org/publisher",
+      "https://w3id.org/newscred/resource/source/truthline"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a01",
+      "https://schema.org/datePublished",
+      "2026-09-02T08:30:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a11",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/author/grace-lin"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a02",
+      "https://schema.org/mentions",
+      "http://dbpedia.org/resource/Egypt"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a19",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/author/hana-farouk"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a21",
+      "https://schema.org/publisher",
+      "https://w3id.org/newscred/resource/source/viral-feed"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a04",
+      "https://schema.org/publisher",
+      "https://w3id.org/newscred/resource/source/meridian-press"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a14",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/NewsArticle"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a04",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/NewsArticle"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a10",
+      "https://schema.org/headline",
+      "Central bank holds key interest rates steady"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a02",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/NewsArticle"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/viral-feed",
+      "https://schema.org/name",
+      "Viral Feed"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a13",
+      "https://schema.org/datePublished",
+      "2026-09-17T13:25:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a19",
+      "https://schema.org/publisher",
+      "https://w3id.org/newscred/resource/source/nile-wire"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a03",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/NewsArticle"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a22",
+      "https://schema.org/mentions",
+      "http://dbpedia.org/resource/Addis_Ababa"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a08",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/NewsArticle"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a02",
+      "https://schema.org/headline",
+      "Seasonal influenza vaccine uptake rises in Egypt"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/pharos-health",
+      "https://schema.org/name",
+      "Pharos Health Blog"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a06",
+      "https://schema.org/headline",
+      "Post claims new vaccine makes people magnetic"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a07",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/NewsArticle"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a20",
+      "https://schema.org/headline",
+      "Heat records broken across southern Europe"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/truthline",
+      "https://schema.org/name",
+      "Truthline Social"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/nile-wire",
+      "https://schema.org/name",
+      "Nile Wire Agency"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a12",
+      "https://schema.org/about",
+      "https://w3id.org/newscred/resource/topic/elections"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a16",
+      "https://schema.org/datePublished",
+      "2026-09-20T15:30:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a22",
+      "https://schema.org/about",
+      "https://w3id.org/newscred/resource/topic/politics"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a24",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/NewsArticle"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a15",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/NewsArticle"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a16",
+      "https://schema.org/publisher",
+      "https://w3id.org/newscred/resource/source/pharos-health"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a10",
+      "https://schema.org/publisher",
+      "https://w3id.org/newscred/resource/source/global-brief"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a09",
+      "https://schema.org/publisher",
+      "https://w3id.org/newscred/resource/source/global-brief"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a06",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/author/viralfeed-newsdrop"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a05",
+      "https://schema.org/mentions",
+      "http://dbpedia.org/resource/World_Health_Organization"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a12",
+      "https://schema.org/mentions",
+      "https://w3id.org/newscred/resource/person/karim-adel"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a17",
+      "https://schema.org/headline",
+      "Open-source AI model tops reasoning benchmark"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a02",
+      "https://schema.org/about",
+      "https://w3id.org/newscred/resource/topic/vaccines"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a13",
+      "https://schema.org/headline",
+      "Post links 5G masts to headaches"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a04",
+      "https://schema.org/about",
+      "https://w3id.org/newscred/resource/topic/artificial-intelligence"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/global-brief",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Organization"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a08",
+      "https://schema.org/headline",
+      "Lunar south pole ice deposits mapped in new survey"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a22",
+      "https://schema.org/datePublished",
+      "2026-09-26T09:15:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a08",
+      "https://schema.org/about",
+      "https://w3id.org/newscred/resource/topic/space"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a03",
+      "https://schema.org/mentions",
+      "http://dbpedia.org/resource/Aswan"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a24",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/author/tarek-samir"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a08",
+      "https://schema.org/datePublished",
+      "2026-09-12T14:00:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a09",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/author/grace-lin"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a03",
+      "https://schema.org/about",
+      "https://w3id.org/newscred/resource/topic/climate"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/meridian-press",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Organization"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a19",
+      "https://schema.org/datePublished",
+      "2026-09-23T11:20:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a07",
+      "https://schema.org/publisher",
+      "https://w3id.org/newscred/resource/source/techpulse"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a15",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/author/mona-adel"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a14",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/author/truthline-healthwatch"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/global-brief",
+      "https://schema.org/name",
+      "Global Brief Agency"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a24",
+      "https://schema.org/about",
+      "https://w3id.org/newscred/resource/topic/artificial-intelligence"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/truthline",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Organization"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a23",
+      "https://schema.org/datePublished",
+      "2026-09-27T17:00:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/nile-wire",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Organization"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a03",
+      "https://schema.org/mentions",
+      "http://dbpedia.org/resource/Egypt"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a11",
+      "https://schema.org/headline",
+      "Oil prices and the energy transition outlook"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a23",
+      "https://schema.org/about",
+      "https://w3id.org/newscred/resource/topic/nutrition"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a01",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/author/hana-farouk"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a06",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/NewsArticle"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a01",
+      "https://schema.org/publisher",
+      "https://w3id.org/newscred/resource/source/nile-wire"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a24",
+      "https://schema.org/mentions",
+      "http://dbpedia.org/resource/Egypt"
+    ],
+    [
+      "https://w3id.org/newscred/resource/source/pharos-health",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/Organization"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a02",
+      "https://schema.org/datePublished",
+      "2026-09-05T10:00:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a06",
+      "https://schema.org/datePublished",
+      "2026-09-10T21:05:00+00:00"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a18",
+      "https://schema.org/about",
+      "https://w3id.org/newscred/resource/topic/cybersecurity"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a19",
+      "https://schema.org/about",
+      "https://w3id.org/newscred/resource/topic/politics"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a12",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/NewsArticle"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a20",
+      "https://schema.org/about",
+      "https://w3id.org/newscred/resource/topic/climate"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a16",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://schema.org/NewsArticle"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a05",
+      "https://schema.org/headline",
+      "Hot water cure for influenza goes viral"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a20",
+      "https://schema.org/author",
+      "https://w3id.org/newscred/resource/author/eleanor-hughes"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a17",
+      "https://schema.org/publisher",
+      "https://w3id.org/newscred/resource/source/techpulse"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a20",
+      "https://schema.org/publisher",
+      "https://w3id.org/newscred/resource/source/meridian-press"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a03",
+      "https://schema.org/about",
+      "https://w3id.org/newscred/resource/topic/energy"
+    ],
+    [
+      "https://w3id.org/newscred/resource/article/a03",
+      "https://schema.org/headline",
+      "Solar capacity in Aswan grows as new plants connect to the grid"
+    ]
+  ]
+}

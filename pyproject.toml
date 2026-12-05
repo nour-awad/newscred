@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "newscred"
-version = "1.0.0"
+version = "1.1.0"
 description = "Ontology-grounded news recommendation with traceable credibility evidence (ISM 601 coursework)"
 requires-python = ">=3.11"
 dependencies = [

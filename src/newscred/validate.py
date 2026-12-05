@@ -18,6 +18,10 @@ from .config import NC
 def shacl(data_file: Path | None = None) -> tuple[bool, str]:
     data = Graph()
     data.parse(data_file or config.KG_FILE, format="turtle")
+    if data_file is None:  # the Wikidata / DBpedia link files are validated together with the KG they link
+        for path in config.EXTERNAL_LINK_FILES:
+            if path.exists():
+                data.parse(path, format="turtle")
     ontology = Graph().parse(config.ONTOLOGY_FILE, format="turtle")
     shapes = Graph().parse(config.SHAPES_FILE, format="turtle")
     conforms, _, text = validate(

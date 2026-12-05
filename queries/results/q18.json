@@ -1,0 +1,215 @@
+{
+  "kind": "SELECT",
+  "variables": [
+    "entity",
+    "label",
+    "wikidata",
+    "dbpedia",
+    "dbpediaCountry",
+    "agrees",
+    "population",
+    "wikipedia"
+  ],
+  "rows": [
+    {
+      "entity": "https://w3id.org/newscred/resource/location/addis-ababa",
+      "label": "Addis Ababa",
+      "wikidata": "http://www.wikidata.org/entity/Q3624",
+      "dbpedia": "http://dbpedia.org/resource/Addis_Ababa",
+      "dbpediaCountry": "http://dbpedia.org/resource/Ethiopia",
+      "agrees": "yes",
+      "population": "",
+      "wikipedia": "http://en.wikipedia.org/wiki/Addis_Ababa"
+    },
+    {
+      "entity": "https://w3id.org/newscred/resource/location/africa",
+      "label": "Africa",
+      "wikidata": "http://www.wikidata.org/entity/Q15",
+      "dbpedia": "http://dbpedia.org/resource/Africa",
+      "dbpediaCountry": "",
+      "agrees": "n/a",
+      "population": "",
+      "wikipedia": "http://en.wikipedia.org/wiki/Africa"
+    },
+    {
+      "entity": "https://w3id.org/newscred/resource/organization/african-union",
+      "label": "African Union",
+      "wikidata": "http://www.wikidata.org/entity/Q7159",
+      "dbpedia": "http://dbpedia.org/resource/African_Union",
+      "dbpediaCountry": "",
+      "agrees": "n/a",
+      "population": "1549867579",
+      "wikipedia": "http://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+      "entity": "https://w3id.org/newscred/resource/location/alexandria",
+      "label": "Alexandria",
+      "wikidata": "http://www.wikidata.org/entity/Q87",
+      "dbpedia": "http://dbpedia.org/resource/Alexandria",
+      "dbpediaCountry": "http://dbpedia.org/resource/Egypt",
+      "agrees": "yes",
+      "population": "",
+      "wikipedia": "http://en.wikipedia.org/wiki/Alexandria"
+    },
+    {
+      "entity": "https://w3id.org/newscred/resource/location/aswan",
+      "label": "Aswan",
+      "wikidata": "http://www.wikidata.org/entity/Q29888",
+      "dbpedia": "http://dbpedia.org/resource/Aswan",
+      "dbpediaCountry": "http://dbpedia.org/resource/Egypt",
+      "agrees": "yes",
+      "population": "401890",
+      "wikipedia": "http://en.wikipedia.org/wiki/Aswan"
+    },
+    {
+      "entity": "https://w3id.org/newscred/resource/location/berlin",
+      "label": "Berlin",
+      "wikidata": "http://www.wikidata.org/entity/Q64",
+      "dbpedia": "http://dbpedia.org/resource/Berlin",
+      "dbpediaCountry": "http://dbpedia.org/resource/Germany",
+      "agrees": "yes",
+      "population": "3596999",
+      "wikipedia": "http://en.wikipedia.org/wiki/Berlin"
+    },
+    {
+      "entity": "https://w3id.org/newscred/resource/location/cairo",
+      "label": "Cairo",
+      "wikidata": "http://www.wikidata.org/entity/Q85",
+      "dbpedia": "http://dbpedia.org/resource/Cairo",
+      "dbpediaCountry": "http://dbpedia.org/resource/Egypt",
+      "agrees": "yes",
+      "population": "9801536",
+      "wikipedia": "http://en.wikipedia.org/wiki/Cairo"
+    },
+    {
+      "entity": "https://w3id.org/newscred/resource/organization/central-bank-of-egypt",
+      "label": "Central Bank of Egypt",
+      "wikidata": "http://www.wikidata.org/entity/Q920699",
+      "dbpedia": "http://dbpedia.org/resource/Central_Bank_of_Egypt",
+      "dbpediaCountry": "",
+      "agrees": "n/a",
+      "population": "",
+      "wikipedia": "http://en.wikipedia.org/wiki/Central_Bank_of_Egypt"
+    },
+    {
+      "entity": "https://w3id.org/newscred/resource/location/egypt",
+      "label": "Egypt",
+      "wikidata": "http://www.wikidata.org/entity/Q79",
+      "dbpedia": "http://dbpedia.org/resource/Egypt",
+      "dbpediaCountry": "",
+      "agrees": "n/a",
+      "population": "109450000",
+      "wikipedia": "http://en.wikipedia.org/wiki/Egypt"
+    },
+    {
+      "entity": "https://w3id.org/newscred/resource/location/ethiopia",
+      "label": "Ethiopia",
+      "wikidata": "http://www.wikidata.org/entity/Q115",
+      "dbpedia": "http://dbpedia.org/resource/Ethiopia",
+      "dbpediaCountry": "",
+      "agrees": "n/a",
+      "population": "109499000",
+      "wikipedia": "http://en.wikipedia.org/wiki/Ethiopia"
+    },
+    {
+      "entity": "https://w3id.org/newscred/resource/location/europe",
+      "label": "Europe",
+      "wikidata": "http://www.wikidata.org/entity/Q46",
+      "dbpedia": "http://dbpedia.org/resource/Europe",
+      "dbpediaCountry": "",
+      "agrees": "n/a",
+      "population": "",
+      "wikipedia": "http://en.wikipedia.org/wiki/Europe"
+    },
+    {
+      "entity": "https://w3id.org/newscred/resource/organization/european-union",
+      "label": "European Union",
+      "wikidata": "http://www.wikidata.org/entity/Q458",
+      "dbpedia": "http://dbpedia.org/resource/European_Union",
+      "dbpediaCountry": "",
+      "agrees": "n/a",
+      "population": "449206579",
+      "wikipedia": "http://en.wikipedia.org/wiki/European_Union"
+    },
+    {
+      "entity": "https://w3id.org/newscred/resource/location/germany",
+      "label": "Germany",
+      "wikidata": "http://www.wikidata.org/entity/Q183",
+      "dbpedia": "http://dbpedia.org/resource/Germany",
+      "dbpediaCountry": "",
+      "agrees": "n/a",
+      "population": "83517030",
+      "wikipedia": "http://en.wikipedia.org/wiki/Germany"
+    },
+    {
+      "entity": "https://w3id.org/newscred/resource/location/giza",
+      "label": "Giza",
+      "wikidata": "http://www.wikidata.org/entity/Q81788",
+      "dbpedia": "http://dbpedia.org/resource/Giza",
+      "dbpediaCountry": "http://dbpedia.org/resource/Egypt",
+      "agrees": "yes",
+      "population": "4458135",
+      "wikipedia": "http://en.wikipedia.org/wiki/Giza"
+    },
+    {
+      "entity": "https://w3id.org/newscred/resource/organization/iea",
+      "label": "International Energy Agency",
+      "wikidata": "http://www.wikidata.org/entity/Q826700",
+      "dbpedia": "http://dbpedia.org/resource/International_Energy_Agency",
+      "dbpediaCountry": "",
+      "agrees": "n/a",
+      "population": "",
+      "wikipedia": "http://en.wikipedia.org/wiki/International_Energy_Agency"
+    },
+    {
+      "entity": "https://w3id.org/newscred/resource/location/london",
+      "label": "London",
+      "wikidata": "http://www.wikidata.org/entity/Q84",
+      "dbpedia": "http://dbpedia.org/resource/London",
+      "dbpediaCountry": "http://dbpedia.org/resource/United_Kingdom",
+      "agrees": "yes",
+      "population": "9841000",
+      "wikipedia": "http://en.wikipedia.org/wiki/London"
+    },
+    {
+      "entity": "https://w3id.org/newscred/resource/location/north-america",
+      "label": "North America",
+      "wikidata": "http://www.wikidata.org/entity/Q49",
+      "dbpedia": "http://dbpedia.org/resource/North_America",
+      "dbpediaCountry": "",
+      "agrees": "n/a",
+      "population": "592296233",
+      "wikipedia": "http://en.wikipedia.org/wiki/North_America"
+    },
+    {
+      "entity": "https://w3id.org/newscred/resource/location/united-kingdom",
+      "label": "United Kingdom",
+      "wikidata": "http://www.wikidata.org/entity/Q145",
+      "dbpedia": "http://dbpedia.org/resource/United_Kingdom",
+      "dbpediaCountry": "",
+      "agrees": "n/a",
+      "population": "68265209",
+      "wikipedia": "http://en.wikipedia.org/wiki/United_Kingdom"
+    },
+    {
+      "entity": "https://w3id.org/newscred/resource/location/united-states",
+      "label": "United States",
+      "wikidata": "http://www.wikidata.org/entity/Q30",
+      "dbpedia": "http://dbpedia.org/resource/United_States",
+      "dbpediaCountry": "",
+      "agrees": "n/a",
+      "population": "340110988",
+      "wikipedia": "http://en.wikipedia.org/wiki/United_States"
+    },
+    {
+      "entity": "https://w3id.org/newscred/resource/organization/who",
+      "label": "World Health Organization",
+      "wikidata": "http://www.wikidata.org/entity/Q7817",
+      "dbpedia": "http://dbpedia.org/resource/World_Health_Organization",
+      "dbpediaCountry": "",
+      "agrees": "n/a",
+      "population": "",
+      "wikipedia": "http://en.wikipedia.org/wiki/World_Health_Organization"
+    }
+  ]
+}

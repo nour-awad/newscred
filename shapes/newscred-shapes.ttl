@@ -5,6 +5,7 @@
 @prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
 @prefix owl:    <http://www.w3.org/2002/07/owl#> .
+@prefix prov:   <http://www.w3.org/ns/prov#> .
 
 # SHACL closes the world that OWL leaves open: OWL cardinality restrictions never flag a MISSING value
 # (it may exist somewhere), so required fields, formats and value ranges are checked here.
@@ -95,7 +96,56 @@ nsh:TrustAssessmentShape a sh:NodeShape ;
         sh:path nc:topicTrustScore ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:float ;
         sh:minInclusive 0.0 ; sh:maxInclusive 1.0 ] ;
     sh:property [
-        sh:path nc:assessmentBasis ; sh:minCount 1 ; sh:datatype xsd:nonNegativeInteger ] .
+        sh:path nc:assessmentBasis ; sh:minCount 1 ; sh:datatype xsd:nonNegativeInteger ] ;
+    sh:property [
+        sh:path prov:wasGeneratedBy ; sh:minCount 1 ; sh:class prov:Activity ;
+        sh:message "A trust assessment must name the PROV-O activity that computed it." ] ;
+    sh:property [
+        sh:path prov:wasDerivedFrom ; sh:minCount 1 ; sh:class nc:FactCheckReport ;
+        sh:message "A trust assessment must list the fact-check reports it was derived from (prov:wasDerivedFrom)." ] ;
+    sh:sparql [
+        a sh:SPARQLConstraint ;
+        sh:message "assessmentBasis must equal the number of distinct claims reviewed by the reports the assessment was derived from." ;
+        sh:prefixes nsh:prefixes ;
+        sh:select """
+            SELECT $this ?basis ?derivedClaims WHERE {
+              $this nc:assessmentBasis ?basis .
+              {
+                SELECT $this (COUNT(DISTINCT ?claim) AS ?derivedClaims) WHERE {
+                  $this prov:wasDerivedFrom ?report .
+                  ?claim nc:hasFactCheck ?report .
+                }
+                GROUP BY $this
+              }
+              FILTER (?derivedClaims != ?basis)
+            }""" ] .
+
+# W3C PROV-O accountability: every computation in the graph names the agent that ran it.
+nsh:ProvActivityShape a sh:NodeShape ;
+    sh:targetClass prov:Activity ;
+    sh:property [ sh:path rdfs:label ; sh:minCount 1 ] ;
+    sh:property [
+        sh:path prov:wasAssociatedWith ; sh:minCount 1 ; sh:class prov:Agent ;
+        sh:message "Every PROV-O activity must name the agent responsible for it (prov:wasAssociatedWith)." ] .
+
+# Linked Open Data: owl:sameAs on a NewsCred entity may only point to one DBpedia resource, and that resource must
+# not contradict the Wikidata match (DBpedia publishes its own owl:sameAs to Wikidata; the two must agree).
+nsh:LinkedEntityShape a sh:NodeShape ;
+    sh:targetClass nc:Entity ;
+    sh:property [
+        sh:path owl:sameAs ; sh:maxCount 1 ; sh:nodeKind sh:IRI ; sh:pattern "^http://dbpedia\\.org/resource/" ;
+        sh:message "owl:sameAs on a NewsCred entity must be a single DBpedia resource." ] ;
+    sh:sparql [
+        a sh:SPARQLConstraint ;
+        sh:message "The DBpedia resource linked with owl:sameAs points to a different Wikidata item than nc:wikidataMatch." ;
+        sh:prefixes nsh:prefixes ;
+        sh:select """
+            SELECT $this ?value WHERE {
+              $this nc:wikidataMatch ?wikidata ;
+                    owl:sameAs ?dbpedia .
+              ?dbpedia owl:sameAs ?value .
+              FILTER (STRSTARTS(STR(?value), "http://www.wikidata.org/entity/") && ?value != ?wikidata)
+            }""" ] .
 
 nsh:UserProfileShape a sh:NodeShape ;
     sh:targetClass nc:UserProfile ;
@@ -118,5 +168,7 @@ nsh:TopicShape a sh:NodeShape ;
         sh:select "SELECT $this WHERE { $this nc:subTopicOf+ $this . }" ] .
 
 nsh:prefixes a owl:Ontology ;
-    sh:declare [ sh:prefix "nc" ; sh:namespace "https://w3id.org/newscred/ontology#"^^xsd:anyURI ] .
+    sh:declare [ sh:prefix "nc" ; sh:namespace "https://w3id.org/newscred/ontology#"^^xsd:anyURI ] ,
+               [ sh:prefix "prov" ; sh:namespace "http://www.w3.org/ns/prov#"^^xsd:anyURI ] ,
+               [ sh:prefix "owl" ; sh:namespace "http://www.w3.org/2002/07/owl#"^^xsd:anyURI ] .
 

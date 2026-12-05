@@ -1,9 +1,9 @@
 {
   "kg_file": "data/newscred-kg.ttl",
-  "abox_triples": 1772,
-  "tbox_triples": 852,
-  "full_ontology_triples": 2723,
-  "individuals": 185,
+  "abox_triples": 1841,
+  "tbox_triples": 961,
+  "full_ontology_triples": 3095,
+  "individuals": 188,
   "blank_nodes_in_abox": 0,
   "cleaning": {
     "accepted": {
